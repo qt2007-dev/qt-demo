@@ -111,7 +111,10 @@ thead th{font-size:15px}
 .tw.hl tbody td:not(:nth-child(2)){color:var(--mute)}
 @media (max-width:760px){.tw.hl{box-shadow:none;border:0}.tw.hl tbody td:nth-child(2){border:0;border-left:3px solid #f2bd3a;border-right:0;background:rgba(242,189,58,.13)}.tw.hl tbody tr:last-child td:nth-child(2){border-bottom:0}.tw.hl tbody td:nth-child(2)::before{color:#f2bd3a}}
 html[data-eff=light] .tw.hl tbody td:nth-child(2){color:var(--text)}
-html[data-eff=light] :is(.cfg,.bxw,.scada,.hero) .cr{background:rgba(15,22,29,.82)}
+/* example screens follow the light theme: inverted (hue kept), pictures and 3D re-inverted */
+html[data-eff=light] :is(.fxv,.nrd,.oplv,#sbrView,.hav,.aldw,.scada):not(:is(.fxv,.nrd,.oplv,#sbrView,.hav,.aldw,.scada) *){filter:invert(1) hue-rotate(180deg)}
+html[data-eff=light] :is(.fxv,.nrd,.oplv,#sbrView,.hav,.aldw,.scada):not(:is(.fxv,.nrd,.oplv,#sbrView,.hav,.aldw,.scada) *) :is(img,video,canvas,iframe,svg image){filter:invert(1) hue-rotate(180deg)}
+html[data-eff=light] :is(.cfg,.scada,.hero) .cr{background:rgba(15,22,29,.82)}
 html[data-eff=light] .req{background:#f2bd3a}html[data-eff=light] .req .btn{background:#0a0c10;color:#f2bd3a}
 html[data-eff=light] .rbar{background:none!important;padding:6px 0;pointer-events:none}html[data-eff=light] .rbar .btn{pointer-events:auto;background-color:#fff}html[data-eff=light] .rbar .btn:not(.ghost){background-color:#f2bd3a}
 html[data-eff=light] .pricebar{background:#fffaf0}html[data-eff=light] .pricebar *{color:#2b3640}html[data-eff=light] .pricebar .pv{color:#8a5a00}html[data-eff=light] .pricebar small{color:#2b3640}
@@ -354,7 +357,7 @@ html[data-eff=light] .btn.ghost{background:transparent;color:var(--text);border-
 .thbtn{font:inherit;font-size:13px;border:1px solid var(--line);background:transparent;color:var(--text);border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap}
 .thbtn:hover{border-color:var(--gold)}
 
-html[data-eff=light] :is(.hero,.fxv,.nrd,.oplv,#sbrView,.hav,.bxw,.scada,.aldw,.stage,.cfg,.rail3d,.bx3,.hero3d,.tcp){--ink:#07090c;--panel:#0f161d;--line:#1f2933;--text:#e9edf2;--mute:#9aa6b4;--gold:#f2bd3a;--blue:#2aa5e0;color:var(--text)}
+html[data-eff=light] :is(.hero,.fxv,.nrd,.oplv,#sbrView,.hav,.scada,.aldw,.stage,.cfg,.rail3d,.bx3,.hero3d,.tcp){--ink:#07090c;--panel:#0f161d;--line:#1f2933;--text:#e9edf2;--mute:#9aa6b4;--gold:#f2bd3a;--blue:#2aa5e0;color:var(--text)}
 html[data-eff=light] .seg button{color:var(--text)}html[data-eff=light] .seg button.on{color:#0a0c10}
 html[data-eff=light] .pagehead{background:linear-gradient(180deg,rgba(255,255,255,.4),transparent)}html[data-eff=light] .pagehead p,html[data-eff=light] .pricebar p{color:var(--mute)}
 html[data-eff=light] .tag.b{border-color:#9fc9de}html[data-eff=light] .chip{color:var(--text)}html[data-eff=light] .chip.on{color:#0a0c10}
@@ -370,7 +373,7 @@ html[data-eff=light] .hero{background:#07090c}html[data-eff=light] .cfg{backgrou
 html[data-eff=light] .draftlab{color:#7a5200;border-color:#c9a23a}html[data-eff=light] .draft{background:rgba(242,189,58,.12)}
 html[data-eff=light] th[style*="8fd18f"]{color:#1f7a3a!important}html[data-eff=light] th[style*="#8fa0b2"],html[data-eff=light] th[style*="#9aa5b1"]{color:var(--mute)!important}
 
-html[data-eff=light] .bxw{background:#0b1118}html[data-eff=light] :is(.cfg,.bxw,.scada,.hero) .card{background:rgba(15,22,29,.78)}html[data-eff=light] :is(.cfg,.bxw,.scada,.hero) :is(details,.tw){background:rgba(15,22,29,.82)}
+html[data-eff=light] .bxw{background:#e9eef5;border:1px solid var(--line)}html[data-eff=light] .bxt button{background:#fff;color:#141a21}html[data-eff=light] .bxd{background:#fff;border-color:var(--line);color:var(--text)}html[data-eff=light] :is(.cfg,.scada,.hero) .card{background:rgba(15,22,29,.78)}html[data-eff=light] :is(.cfg,.scada,.hero) :is(details,.tw){background:rgba(15,22,29,.82)}
 
 .thbtn{width:36px;height:36px;padding:0;font-size:17px;line-height:1;display:inline-flex;align-items:center;justify-content:center}
 html[data-eff=light] .seg button.on,html[data-eff=light] .csubnav a.on{background:#f2bd3a;border-color:#f2bd3a}
@@ -1588,7 +1591,7 @@ function buildForm(kind){
   else if(kind==='micro'){h+='<div class="full">'+MQ.map(function(g,gi){return '<details'+(gi===0?' open':'')+'><summary>'+g[0]+'</summary><div class="in" style="display:grid;gap:10px">'+g[1].map(function(q,qi){return fld(n+'m'+gi+'_'+qi,q[0],q[1])}).join('')+'</div></details>'}).join('')+'</div>'}
   else{h+=fld(n+'g0','Ваш вопрос','t')}
   h+='<div class="hp" aria-hidden="true"><label>Сайт<input type="text" name="hp" tabindex="-1" autocomplete="off"></label></div>';
-  h+='<label class="full chk"><input type="checkbox" name="ok"> Согласен на обработку персональных данных в соответствии с Федеральным законом № 152‑ФЗ</label>';
+  h+='<label class="full chk"><input type="checkbox" name="ok"> Согласен на обработку персональных данных в соответствии с Федеральным законом № 152‑ФЗ</label>';
   h+='<button class="btn full" type="submit">Отправить запрос</button><div class="full fmsg" role="status"></div></form>';
   return h;
 }
