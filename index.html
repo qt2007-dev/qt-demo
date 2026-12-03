@@ -456,6 +456,17 @@ dialog#prDlg .cta{display:flex;gap:10px;margin-top:14px}
   <!-- indicators confirmed by customer -->
 </div></section>
 <section style="padding-top:0"><div class="wrap">
+  <h2>С какими задачами к нам приходят</h2>
+  <p class="sub">Десятки наших изделий выпускаются серийно и работают в России, Казахстане, Киргизии и странах Европы.</p>
+  <div class="g3">
+    <div class="card"><h3>Есть идея или ТЗ, но нет своего отдела разработки</h3><p>Берём задачу под ключ: от технического задания до изделия.</p></div>
+    <div class="card"><h3>Отдел разработки перегружен</h3><p>Выступаем командой на аутсорсе под конкретный проект.</p></div>
+    <div class="card"><h3>Нужно довести устройство до серии</h3><p>От прототипа до серийного производства, включая поиск завода-изготовителя и сопровождение.</p></div>
+    <div class="card"><h3>Нужно доработать готовое изделие</h3><p>Доработка или реинжиниринг существующего изделия, в том числе переход на отечественную элементную базу.</p></div>
+    <div class="card"><h3>Ищете партнёра для совместных НИОКР</h3><p>Гибкие модели по правам на интеллектуальную собственность: ИС заказчика, ИС исполнителя или смешанная.</p></div>
+  </div>
+</div></section>
+<section style="padding-top:0"><div class="wrap">
   <h2>Как идёт проект</h2><p class="sub">Типовые блоки работ. Любой этап можно заказать отдельно.</p>
   <div class="steps">
     <div><b>Предпроект</b><p>Обсуждение задачи, ТЗ, выбор корпуса, блок-схема, технический проект, себестоимость.</p></div>
@@ -1539,7 +1550,7 @@ var RND=[
   ['Радиолокация с фазированной антенной решёткой','Радар X-диапазона с ЛЧМ-модуляцией, размером с ноутбук, массой 2,5–7 кг. Обнаружение и сопровождение объектов в воздухе, на земле и на воде.','Дальность от 25 м до 2 или 5 км (два варианта) · 16 каналов · скорость 0,5–200 м/с · разрешение по дальности для групп 1–1,5 м','Прототип 25–28 нед. · опытный образец 48–56 нед.']]]
 ];
 var RIMG={'0-0':'assets/nioks/n11.webp','0-1':'assets/nioks/n12.webp','1-0':'assets/nioks/n21.webp','1-1':'assets/nioks/n22.webp','1-2':'assets/nioks/n23.webp','1-3':'assets/nioks/n24.webp','2-0':'assets/nioks/n31.webp','2-1':'assets/nioks/n32.webp'};
-$('rndList').innerHTML='<div class="rbar"><button class="btn ghost sm" type="button" id="rndOpen">Развернуть все</button><button class="btn sm" type="button" id="rndClose">Свернуть все</button></div>'+RND.map(function(g,gi){return '<h2 style="margin-top:24px;font-size:26px">'+g[0]+'</h2><div style="margin-top:12px">'+g[1].map(function(p,pi){var im=RIMG[gi+'-'+pi];return '<details><summary><span>'+p[0]+'</span></summary><div class="in">'+(im?'<img class="fig" loading="lazy" src="'+im+'" alt="">':'')+'<p>'+p[1]+'</p><h4 data-r="e">Характеристики</h4><p data-r="e">'+p[2]+'</p><h4>Сроки, от начала работ</h4><p>'+p[3]+'</p></div></details>'}).join('')+'</div>'}).join('');
+$('rndList').innerHTML='<div class="rbar"><button class="btn ghost sm" type="button" id="rndOpen">Развернуть все</button><button class="btn sm" type="button" id="rndClose">Свернуть все</button></div>'+RND.map(function(g,gi){return '<h2 style="margin-top:24px;font-size:26px">'+g[0]+'</h2>'+(gi===2?'<p class="sub" style="margin-top:8px">Подробности по проектам радиолокации предоставляем по запросу.</p>':'')+'<div style="margin-top:12px">'+g[1].map(function(p,pi){var im=RIMG[gi+'-'+pi];return '<details><summary><span>'+p[0]+'</span></summary><div class="in">'+(im?'<img class="fig" loading="lazy" src="'+im+'" alt="">':'')+'<p>'+p[1]+'</p><h4 data-r="e">Характеристики</h4><p data-r="e">'+p[2]+'</p><h4>Сроки, от начала работ</h4><p>'+p[3]+'</p></div></details>'}).join('')+'</div>'}).join('');
 addEventListener('DOMContentLoaded',function(){var b=document.getElementById('zmBox'),im=document.getElementById('zmImg'),op=document.getElementById('zmOpen'),L=document.getElementById('rndList'),last=null;if(!b||!L)return;
 function open(t){last=t;im.src=t.currentSrc||t.src;im.alt=t.alt||'';op.href=im.src;b.hidden=false;document.body.style.overflow='hidden';b.querySelector('.zmc').focus()}
 function close(){b.hidden=true;document.body.style.overflow='';im.removeAttribute('src');if(last&&last.focus)last.focus()}
