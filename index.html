@@ -98,6 +98,9 @@ pre{margin:14px 0 0;padding:16px 18px;border-radius:10px;background:#05080b;bord
 table{border-collapse:collapse;width:100%;min-width:700px}
 th,td{padding:12px 15px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:14px}
 thead th{font-size:15px}
+/* body text justified to the column width; headings, labels, tables, forms and centred blocks stay as they are */
+.page p,.page li,.csub p,.csub li{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+.page :is(.eyebrow,.tag,.p,.mleg,.draftlab,.need,.gap) ,.page :is(.eyebrow,.tag,.p,.mleg) *,.page :is(table,pre,form,button,.csubnav,nav,.scada,.bxw,.cfg) p,.page :is(table,pre,form,.csubnav,nav,.scada,.bxw,.cfg) li,.page [style*="center"] p,.page [style*="center"] li,.page [style*="right"] p{text-align:left;hyphens:manual}
 /* QT-BoX column highlight in the analogue comparison */
 .tw.hl{border-color:rgba(242,189,58,.45);box-shadow:0 0 0 1px rgba(242,189,58,.15),0 18px 50px -24px rgba(242,189,58,.35)}
 .tw.hl thead th:nth-child(2){background:#f2bd3a;color:#0a0c10!important;font-size:18px;font-weight:800;border-bottom:0;padding-top:16px;padding-bottom:14px}
@@ -107,6 +110,13 @@ thead th{font-size:15px}
 .tw.hl tbody td:not(:nth-child(2)){color:var(--mute)}
 @media (max-width:760px){.tw.hl{box-shadow:none;border:0}.tw.hl tbody td:nth-child(2){border:0;border-left:3px solid #f2bd3a;border-right:0;background:rgba(242,189,58,.13)}.tw.hl tbody tr:last-child td:nth-child(2){border-bottom:0}.tw.hl tbody td:nth-child(2)::before{color:#f2bd3a}}
 html[data-eff=light] .tw.hl tbody td:nth-child(2){color:var(--text)}
+.tw.hl td[data-m]::after{display:block;margin-top:4px;font-size:12px;font-weight:700;letter-spacing:.01em}
+.tw.hl td[data-m=w]::after{content:"\25BC  хуже";color:#e8707a}
+.tw.hl td[data-m=e]::after{content:"=  так же";color:#9aa8b6}
+.tw.hl td[data-m=b]::after{content:"\25B2  лучше";color:#5fcf93}
+.mleg{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 2px 0;font-size:13px;color:var(--mute)}
+.mleg .mk::before{font-weight:700;margin-right:6px}.mleg .b::before{content:"\25B2";color:#5fcf93}.mleg .e::before{content:"=";color:#9aa8b6}.mleg .w::before{content:"\25BC";color:#e8707a}.mleg .n::before{content:"\2013";color:#9aa8b6}
+html[data-eff=light] .tw.hl td[data-m=w]::after{color:#b3303c}html[data-eff=light] .tw.hl td[data-m=b]::after{color:#1c7a4a}html[data-eff=light] .tw.hl td[data-m=e]::after{color:#5b6773}html[data-eff=light] .mleg .w::before{color:#b3303c}html[data-eff=light] .mleg .b::before{color:#1c7a4a}
 tbody th{color:var(--mute);font-weight:600;width:22%}
 tr:last-child th,tr:last-child td{border-bottom:0}
 .ph{height:176px;display:flex;align-items:center;justify-content:center;background:#0b1118;border:1px solid var(--line);border-radius:10px;margin:0 0 14px;overflow:hidden}.ph img{max-width:100%;max-height:100%;object-fit:contain;display:block}.dimg{display:block;background:#0b1118;width:100%;max-width:440px;border-radius:10px;border:1px solid var(--line);margin:4px 0 12px}.fig{display:block;width:100%;max-height:360px;object-fit:contain;border-radius:12px;border:1px solid var(--line);background:#0b1118;padding:10px;margin:4px 0 16px}.alrow{display:grid;grid-template-columns:280px 1fr;gap:6px 24px;align-items:start}.aimg{width:100%;height:230px;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:#0b1118;margin:2px 0 8px}.aimg.tall{height:380px;object-position:50% 60%}.altx>p:first-child{margin-top:0}@media (max-width:760px){.alrow{grid-template-columns:1fr}.aimg{height:200px}.aimg.tall{height:320px}}.aldw{border:1px solid var(--line);border-radius:16px;background:radial-gradient(900px 360px at 50% 30%,#13202b,#07090c);padding:14px 14px 16px;overflow:hidden}
@@ -1358,14 +1368,14 @@ document.addEventListener('visibilitychange',run);
     <tr><th>Производитель</th><td>КвинтТех, Россия</td><td>ОВЕН, Россия</td><td>Серебрум, Россия</td><td>Opto 22, США</td></tr>
     <tr><th>Серия контроллеров</th><td>Узел NODE</td><td>ПЛК2xx</td><td>IRIS OLED</td><td>GRV-EPIC-PR1</td></tr>
     <tr><th>Серия модулей ввода и вывода</th><td>Модули расширения QT-BoX</td><td>Мх210</td><td>YART</td><td>groov I/O modules</td></tr>
-    <tr><th>Тип</th><td>ПКА</td><td>ПКА</td><td>ПКА</td><td>ПКА</td></tr>
+    <tr><th>Тип</th><td>ПКА</td><td data-m="e">ПКА</td><td data-m="e">ПКА</td><td data-m="e">ПКА</td></tr>
     <tr><th>Полевая шина</th><td>CAN, Ethernet</td><td>Ethernet</td><td>YART BUS, RS-485</td><td>Собственная</td></tr>
-    <tr><th>Отечественная элементная база</th><td>До 70 %, в отдельной линейке по запросу</td><td>Нет</td><td>Нет</td><td>Нет</td></tr>
-    <tr><th>MQTT</th><td>Да</td><td>Да</td><td>Да</td><td>Да</td></tr>
-    <tr><th>MQTT Sparkplug</th><td>Да</td><td>Нет</td><td>Нет</td><td>Да</td></tr>
-    <tr><th>Прогнозное обслуживание</th><td>Да, на узле</td><td>Частично</td><td>Нет</td><td>Да, через Ignition</td></tr>
-    <tr><th>Открытая SCADA</th><td>Да (FUXA, Node-RED)</td><td>Частично</td><td>Нет</td><td>Да (Node-RED)</td></tr>
-  </tbody></table></div>
+    <tr><th>Отечественная элементная база</th><td>До 70 %, в отдельной линейке по запросу</td><td data-m="w">Нет</td><td data-m="w">Нет</td><td data-m="w">Нет</td></tr>
+    <tr><th>MQTT</th><td>Да</td><td data-m="e">Да</td><td data-m="e">Да</td><td data-m="e">Да</td></tr>
+    <tr><th>MQTT Sparkplug</th><td>Да</td><td data-m="w">Нет</td><td data-m="w">Нет</td><td data-m="e">Да</td></tr>
+    <tr><th>Прогнозное обслуживание</th><td>Да, на узле</td><td data-m="w">Частично</td><td data-m="w">Нет</td><td data-m="e">Да, через Ignition</td></tr>
+    <tr><th>Открытая SCADA</th><td>Да (FUXA, Node-RED)</td><td data-m="w">Частично</td><td data-m="w">Нет</td><td data-m="e">Да (Node-RED)</td></tr>
+  </tbody></table></div><p class="mleg"><span class="mk b">лучше QT-BoX</span><span class="mk e">так же</span><span class="mk w">хуже QT-BoX</span><span class="mk n">без оценки: описательные строки</span></p>
 </div></section>
 </div><section style="padding-top:0"><div class="wrap"><div class="req"><div><h2>Запрос на контроллер</h2><p>Расскажите, что нужно автоматизировать, и мы подберём состав модулей.</p></div><div data-form="ctrl"></div></div></div></section>
 </div>
