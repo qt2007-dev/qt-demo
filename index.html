@@ -81,6 +81,7 @@ section h2{font-size:clamp(25px,3vw,36px);font-weight:800;margin-bottom:12px}
 .dir{display:flex;flex-direction:column;gap:12px;min-height:200px;text-decoration:none;color:var(--text)}
 .dir:hover{border-color:var(--gold)}
 .dir h3{font-size:19px;margin:0}
+.dir .dirimg{display:block;width:100%;height:auto;aspect-ratio:2/1;border-radius:8px;background:#0b1218}
 .dir .p{margin-top:auto;font-weight:700;font-size:14px;color:var(--gold)}
 /* 3D */
 .stage{position:relative;height:560px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:radial-gradient(900px 400px at 50% 40%,#13202b,#07090c)}
@@ -388,7 +389,7 @@ dialog#prDlg .cta{display:flex;gap:10px;margin-top:14px}
 <header><div class="hd">
   <a class="logo" href="#home" aria-label="КвинтТех, на главную"><img class="mark" src="assets/img/logo.svg" alt="" width="58" height="40"><span class="lt">КвинтТех</span></a>
   <nav aria-label="Разделы" id="nav">
-    <a href="#dev" data-p="dev">Разработка электроники</a><a href="#ctrl" data-p="ctrl">Контроллер QT-BoX</a><a href="#micro" data-p="micro">Микроэлектроника</a><a href="#rnd" data-p="rnd">НИОКР</a><a href="#docs" data-p="docs">Материалы</a><a href="#about" data-p="about">О компании</a><a href="#req" data-p="req" style="color:var(--gold);font-weight:700">Запрос</a>
+    <a href="#dev" data-p="dev">Разработка электроники</a><a href="#ctrl" data-p="ctrl">Контроллер QT-BoX</a><a href="#micro" data-p="micro">Микроэлектроника</a><a href="#rnd" data-p="rnd">НИОКР</a><a href="#about" data-p="about">О компании</a><a href="#req" data-p="req" style="color:var(--gold);font-weight:700">Запрос</a>
   </nav>
   <div class="seg" role="group" aria-label="Режим"><button id="rEng" class="on">Я инженер</button><button id="rMgr">Я руководитель</button><button id="thBtn" class="thbtn" type="button" aria-label="Тема оформления"></button></div>
 </div></header>
@@ -426,12 +427,11 @@ dialog#prDlg .cta{display:flex;gap:10px;margin-top:14px}
   <h2>Чем мы занимаемся</h2>
   <p class="sub">Выберите свою задачу, и мы покажем только нужное. Переключатель «Я инженер» / «Я руководитель» в шапке меняет подачу: протоколы и характеристики или сроки, права и модели сотрудничества.</p>
   <div class="g4">
-    <a class="card dir" href="#dev"><h3>Разработка электроники</h3><p>Схемотехника, платы, встроенное ПО, прототипы и серия под ключ. Четыре модели сотрудничества.</p><span class="p">от 2 млн ₽ в месяц</span></a>
-    <a class="card dir" href="#ctrl"><h3>Контроллер QT-BoX и SCADA</h3><p>Модульный программируемый контроллер автоматизации с MQTT Sparkplug B. Поддерживает FUXA, Node-RED, OpenPLC и другие открытые системы.</p><span class="p">Смотреть в 3D</span></a>
-    <a class="card dir" href="#micro"><h3>Оснащение предприятий микроэлектроники</h3><p>Установки атомно-слоевого осаждения под заказ, вакуумные узлы, поставки оборудования консорциумом.</p><span class="p">Портфолио установок</span></a>
-    <a class="card dir" href="#rnd"><h3>НИОКР. Проработанные пакеты и заказные разработки</h3><p>Навигация, связь и радиолокация. Восемь проработанных направлений, условия обсуждаются индивидуально.</p><span class="p">Условия по запросу</span></a>
+    <a class="card dir" href="#dev"><img class="dirimg" src="assets/img/dir-dev.svg" alt="" width="400" height="200" loading="lazy"><h3>Разработка электроники</h3><p>Схемотехника, платы, встроенное ПО, прототипы и серия под ключ. Четыре модели сотрудничества.</p><span class="p">от 2 млн ₽ в месяц</span></a>
+    <a class="card dir" href="#ctrl"><img class="dirimg" src="assets/img/dir-ctrl.svg" alt="" width="400" height="200" loading="lazy"><h3>Контроллер QT-BoX и SCADA</h3><p>Модульный программируемый контроллер автоматизации с MQTT Sparkplug B. Поддерживает FUXA, Node-RED, OpenPLC и другие открытые системы.</p><span class="p">Смотреть в 3D</span></a>
+    <a class="card dir" href="#micro"><img class="dirimg" src="assets/img/dir-micro.svg" alt="" width="400" height="200" loading="lazy"><h3>Оснащение предприятий микроэлектроники</h3><p>Установки атомно-слоевого осаждения под заказ, вакуумные узлы, поставки оборудования консорциумом.</p><span class="p">Портфолио установок</span></a>
+    <a class="card dir" href="#rnd"><img class="dirimg" src="assets/img/dir-rnd.svg" alt="" width="400" height="200" loading="lazy"><h3>НИОКР. Проработанные пакеты и заказные разработки</h3><p>Навигация, связь и радиолокация. Восемь проработанных направлений, условия обсуждаются индивидуально.</p><span class="p">Условия по запросу</span></a>
   </div>
-  <div class="need"><b>Нужно от вас:</b> подтвердить порядок направлений на главной (какое основное по выручке) и дать фото или рендеры для карточек вместо текстовых.</div>
 </div></section>
 <section style="padding-top:0"><div class="wrap">
   <div class="req" style="grid-template-columns:1fr auto;align-items:center"><div><h2>Расскажите о задаче</h2><p>Почта на сайте не публикуется. Запрос уходит через форму, отвечаем в рабочие дни.</p></div><a class="btn" href="#req">Отправить запрос</a></div>
@@ -453,7 +453,7 @@ dialog#prDlg .cta{display:flex;gap:10px;margin-top:14px}
     <div class="card"><h3>1 год</h3><p>поддержки и приоритетная доработка изделия</p></div>
   </div>
   <p style="margin-top:14px">Компания основана в 2007 году.</p>
-  <div class="need"><b>Нужно от вас:</b> эти показатели взяты из портфолио 2014–2018 гг. Подтвердите, что они актуальны, или дайте свежие.</div>
+  <!-- indicators confirmed by customer -->
 </div></section>
 <section style="padding-top:0"><div class="wrap">
   <h2>Как идёт проект</h2><p class="sub">Типовые блоки работ. Любой этап можно заказать отдельно.</p>
@@ -476,7 +476,7 @@ dialog#prDlg .cta{display:flex;gap:10px;margin-top:14px}
 <section id="dev-works" style="padding-top:0"><div class="wrap">
   <h2>Примеры работ</h2><p class="sub">Устройства, которые мы разработали и довели до выпуска. Сроки указаны до готовой документации.</p>
   <div class="g3" id="works"></div>
-  <div class="dlrow"><a href="https://qtsolar.com/wp-content/uploads/2019/04/portfolio-quinttech.pdf" target="_blank" rel="noopener">Примеры выполненных работ (PDF)</a><a href="#docs">Все материалы</a></div>
+  <div class="dlrow"><a href="https://qtsolar.com/wp-content/uploads/2019/04/portfolio-quinttech.pdf" target="_blank" rel="noopener">Примеры выполненных работ (PDF)</a></div>
   <div class="need"><b>Нужно от вас:</b> фото или рендеры каждого изделия, актуальные кейсы за 2019–2026 годы и разрешение называть заказчиков. Сейчас заказчики описаны обезличенно.</div>
 </div></section>
 <section data-r="m" style="padding-top:0"><div class="wrap">
@@ -505,7 +505,7 @@ dialog#prDlg .cta{display:flex;gap:10px;margin-top:14px}
 <section id="dev-form" style="padding-top:0"><div class="wrap"><div class="req">
   <div><h2>Анкета на разработку электроники</h2><p>Ответьте на вопросы, и мы подготовим предварительную оценку. Если не знаете ответа, оставьте поле пустым.</p></div>
   <div data-form="dev"></div></div>
-  <div class="need"><b>Нужно от вас:</b> финальный список вопросов анкеты. Сейчас он составлен по типовому брифу на электронику.</div>
+  
 </div></section>
 </div>
 
@@ -592,7 +592,7 @@ dialog#prDlg .cta{display:flex;gap:10px;margin-top:14px}
   <div class="g3 ctz"><a class="card dir" href="#ctrl/cases"><h3>Кейсы использования</h3><p>Освещение, СКУД, установки ALD, учёт энергии, нагрев, связь: задача, состав модулей, результат.</p><span class="tag b">8 кейсов</span> <span class="p">Открыть</span></a><a class="card dir" href="#ctrl/modules"><h3>Модули и характеристики</h3><p>Таблица модулей и ссылка на схему подключения с техническими характеристиками.</p><span class="tag b">11 типов модулей</span> <span class="p">Открыть</span></a><a class="card dir" href="#ctrl/protocol"><h3>Протокол BOX</h3><p>Узел публикует данные по Sparkplug B 3.0 поверх MQTT: каждый модуль виден как отдельное устройство.</p><span class="tag b">Sparkplug B 3.0</span> <span class="p">Открыть</span></a><a class="card dir" href="#ctrl/integr"><h3>Интеграции и SCADA</h3><p>Что подключается к контроллеру, лицензии, примеры экранов в FUXA, Node-RED, OpenPLC, ScadaBR и Home Assistant.</p><span class="tag b">5 примеров</span> <span class="p">Открыть</span></a><a class="card dir" href="#ctrl/ai"><h3>Искусственный интеллект</h3><p>Модели запускаются на узле, без облака: прогноз состояния, рекомендации оператору, автонастройка.</p><span class="tag b">на узле</span> <span class="p">Открыть</span></a><a class="card dir" href="#ctrl/compare"><h3>Сравнение с аналогами</h3><p>Сопоставление по возможностям для промышленного интернета вещей.</p><span class="tag b">таблица</span> <span class="p">Открыть</span></a></div>
 </div></section></div><div class="csub" data-sub="cases"><div class="pagehead"><div class="wrap"><div class="eyebrow">QT-BOX</div><h1>Кейсы использования</h1><p>Где контроллер уже применяется или может применяться: задача, состав модулей, результат.</p></div></div><section style="padding-top:0"><div class="wrap">
   <h2>Кейсы</h2><p class="sub">Типовые задачи и состав модулей. Результаты и презентации указаны там, где они есть.</p>
-  <div class="g2"><div class="card case" id="case-street"><span class="tag b">Освещение</span><h3>Уличное освещение, шкафы ШУНО</h3><dl><dt>Задача</dt><dd>Управлять контакторами и вести учёт электроэнергии по каждой фазе. Связь по 2G/3G/LTE/NB-IoT и Ethernet.</dd><dt>Модули</dt><dd>NODE, RO, EM, IF (счётчики по RS-485)</dd><dt>Что получилось</dt><dd>Контроллер для шкафов уличного освещения: серия 1000 шт., 6 месяцев до готовой документации.</dd></dl><div class="dlrow"><a href="https://dropbox.com/s/sm3qitfpsvddm03/C%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%20%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BE%D1%81%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20QT.pdf?dl=0" target="_blank" rel="noopener">Презентация (PDF)</a><a href="#dev" data-scroll="dev-works">Примеры работ</a></div></div><div class="card case" id="case-office"><span class="tag b">Освещение</span><h3>Офисное освещение, DALI</h3><dl><dt>Задача</dt><dd>Управлять светильниками DALI, включая DALI Type 8 (RGB и регулируемая цветовая температура).</dd><dt>Модули</dt><dd>NODE, DALI (2 канала DALI-2)</dd><dt>Что получилось</dt><dd>Контроллер офисного освещения DALI: опытная партия 200 шт. Система автоматизации офисного освещения: собственный проект, 4 месяца.</dd></dl><div class="dlrow"><a href="https://dropbox.com/s/sm3qitfpsvddm03/C%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%20%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BE%D1%81%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20QT.pdf?dl=0" target="_blank" rel="noopener">Презентация (PDF)</a><a href="#dev" data-scroll="dev-works">Примеры работ</a></div></div><div class="card case" id="case-warehouse"><span class="tag b">Освещение</span><h3>Складское и промышленное освещение</h3><dl><dt>Задача</dt><dd>Автоматизировать освещение промышленных помещений.</dd><dt>Модули</dt><dd>NODE, DALI или IO (по типу светильников)</dd><dt>Что получилось</dt><dd>Описание решения есть в презентации.</dd></dl><div class="dlrow"><a href="https://dropbox.com/s/h96uvyogeso5n59/%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BE%D1%81%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%81%D0%BA%D0%BB%D0%B0%D0%B4%D0%B5%2C%20QT.pdf?dl=0" target="_blank" rel="noopener">Презентация (PDF)</a></div></div><div class="card case" id="case-acs"><span class="tag b">СКУД</span><h3>СКУД и умное здание</h3><dl><dt>Задача</dt><dd>Подключить считыватели и передать события в систему контроля доступа.</dd><dt>Модули</dt><dd>NODE, Wiegand, IF (RS-485, OSDP по запросу)</dd><dt>Что получилось</dt><dd>Коммуникационный модуль для СКУД: пилот 50 шт., 2 месяца.</dd></dl><div class="dlrow"><a href="#docs">Материалы</a></div></div><div class="card case" id="case-ald"><span class="tag b">Установки ALD</span><h3>Управление установкой ALD</h3><dl><dt>Задача</dt><dd>Управлять циклом осаждения: клапаны прекурсоров, нагрев, давление и порядок шагов.</dd><dt>Модули</dt><dd>NODE, DO, IO, TC (состав зависит от установки)</dd><dt>Что получилось</dt><dd>Собственный интерфейс с анимацией цикла (выше на странице). ПАК для новой установки ALD разработан при поддержке фонда в 2023 году, четыре установки изготовлены.</dd></dl><div class="dlrow"><a href="https://qtsolar.com/wp-content/uploads/2025/05/ald-quinttech-portfolio.pdf" target="_blank" rel="noopener">Портфолио установок (PDF)</a><a href="#micro">Установки ALD</a><a href="#about">Проекты с фондом</a></div></div><div class="card case" id="case-energy"><span class="tag b">Энергия</span><h3>Учёт электроэнергии</h3><dl><dt>Задача</dt><dd>Измерять напряжение, ток и мощность по трём фазам и передавать данные в MQTT.</dd><dt>Модули</dt><dd>NODE, EM</dd><dt>Что получилось</dt><dd>Экран «Энергия» в нашем интерфейсе показывает фазы, мощность и накопленную энергию.</dd></dl><div class="dlrow"><a href="#docs">Материалы</a><a href="#ctrl" data-scroll="scAld">Смотреть экран</a></div></div><div class="card case" id="case-heat"><span class="tag b">Нагрев</span><h3>Термоконтроль и нагрев</h3><dl><dt>Задача</dt><dd>Поддерживать температуру с ПИД-регулированием: датчики Pt100 или термопары, твердотельные реле.</dd><dt>Модули</dt><dd>NODE, TC или IO</dd><dt>Что получилось</dt><dd>Экран «Нагрев» в нашем интерфейсе: уставка, выход регулятора и график.</dd></dl><div class="dlrow"><a href="#ctrl" data-scroll="scAld">Смотреть экран</a></div></div><div class="card case" id="case-lora"><span class="tag b">Связь</span><h3>Базовая станция LoRa и Thread</h3><dl><dt>Задача</dt><dd>Принимать данные до 1000 устройств и администрировать сеть через веб-интерфейс.</dd><dt>Модули</dt><dd>NODE, IF</dd><dt>Что получилось</dt><dd>Офисное или всепогодное исполнение.</dd></dl><div class="dlrow"><a href="#dev" data-scroll="dev-works">Примеры работ</a></div></div></div>
+  <div class="g2"><div class="card case" id="case-street"><span class="tag b">Освещение</span><h3>Уличное освещение, шкафы ШУНО</h3><dl><dt>Задача</dt><dd>Управлять контакторами и вести учёт электроэнергии по каждой фазе. Связь по 2G/3G/LTE/NB-IoT и Ethernet.</dd><dt>Модули</dt><dd>NODE, RO, EM, IF (счётчики по RS-485)</dd><dt>Что получилось</dt><dd>Контроллер для шкафов уличного освещения: серия 1000 шт., 6 месяцев до готовой документации.</dd></dl><div class="dlrow"><a href="https://dropbox.com/s/sm3qitfpsvddm03/C%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%20%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BE%D1%81%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20QT.pdf?dl=0" target="_blank" rel="noopener">Презентация (PDF)</a><a href="#dev" data-scroll="dev-works">Примеры работ</a></div></div><div class="card case" id="case-office"><span class="tag b">Освещение</span><h3>Офисное освещение, DALI</h3><dl><dt>Задача</dt><dd>Управлять светильниками DALI, включая DALI Type 8 (RGB и регулируемая цветовая температура).</dd><dt>Модули</dt><dd>NODE, DALI (2 канала DALI-2)</dd><dt>Что получилось</dt><dd>Контроллер офисного освещения DALI: опытная партия 200 шт. Система автоматизации офисного освещения: собственный проект, 4 месяца.</dd></dl><div class="dlrow"><a href="https://dropbox.com/s/sm3qitfpsvddm03/C%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%20%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BE%D1%81%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20QT.pdf?dl=0" target="_blank" rel="noopener">Презентация (PDF)</a><a href="#dev" data-scroll="dev-works">Примеры работ</a></div></div><div class="card case" id="case-warehouse"><span class="tag b">Освещение</span><h3>Складское и промышленное освещение</h3><dl><dt>Задача</dt><dd>Автоматизировать освещение промышленных помещений.</dd><dt>Модули</dt><dd>NODE, DALI или IO (по типу светильников)</dd><dt>Что получилось</dt><dd>Описание решения есть в презентации.</dd></dl><div class="dlrow"><a href="https://dropbox.com/s/h96uvyogeso5n59/%D0%90%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BE%D1%81%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%81%D0%BA%D0%BB%D0%B0%D0%B4%D0%B5%2C%20QT.pdf?dl=0" target="_blank" rel="noopener">Презентация (PDF)</a></div></div><div class="card case" id="case-acs"><span class="tag b">СКУД</span><h3>СКУД и умное здание</h3><dl><dt>Задача</dt><dd>Подключить считыватели и передать события в систему контроля доступа.</dd><dt>Модули</dt><dd>NODE, Wiegand, IF (RS-485, OSDP по запросу)</dd><dt>Что получилось</dt><dd>Коммуникационный модуль для СКУД: пилот 50 шт., 2 месяца.</dd></dl></div><div class="card case" id="case-ald"><span class="tag b">Установки ALD</span><h3>Управление установкой ALD</h3><dl><dt>Задача</dt><dd>Управлять циклом осаждения: клапаны прекурсоров, нагрев, давление и порядок шагов.</dd><dt>Модули</dt><dd>NODE, DO, IO, TC (состав зависит от установки)</dd><dt>Что получилось</dt><dd>Собственный интерфейс с анимацией цикла (выше на странице). ПАК для новой установки ALD разработан при поддержке фонда в 2023 году.</dd></dl><div class="dlrow"><a href="https://qtsolar.com/wp-content/uploads/2025/05/ald-quinttech-portfolio.pdf" target="_blank" rel="noopener">Портфолио установок (PDF)</a><a href="#micro">Установки ALD</a><a href="#about">Проекты с фондом</a></div></div><div class="card case" id="case-energy"><span class="tag b">Энергия</span><h3>Учёт электроэнергии</h3><dl><dt>Задача</dt><dd>Измерять напряжение, ток и мощность по трём фазам и передавать данные в MQTT.</dd><dt>Модули</dt><dd>NODE, EM</dd><dt>Что получилось</dt><dd>Экран «Энергия» в нашем интерфейсе показывает фазы, мощность и накопленную энергию.</dd></dl><div class="dlrow"><a href="#ctrl" data-scroll="scAld">Смотреть экран</a></div></div><div class="card case" id="case-heat"><span class="tag b">Нагрев</span><h3>Термоконтроль и нагрев</h3><dl><dt>Задача</dt><dd>Поддерживать температуру с ПИД-регулированием: датчики Pt100 или термопары, твердотельные реле.</dd><dt>Модули</dt><dd>NODE, TC или IO</dd><dt>Что получилось</dt><dd>Экран «Нагрев» в нашем интерфейсе: уставка, выход регулятора и график.</dd></dl><div class="dlrow"><a href="#ctrl" data-scroll="scAld">Смотреть экран</a></div></div><div class="card case" id="case-lora"><span class="tag b">Связь</span><h3>Базовая станция LoRa и Thread</h3><dl><dt>Задача</dt><dd>Принимать данные до 1000 устройств и администрировать сеть через веб-интерфейс.</dd><dt>Модули</dt><dd>NODE, IF</dd><dt>Что получилось</dt><dd>Офисное или всепогодное исполнение.</dd></dl><div class="dlrow"><a href="#dev" data-scroll="dev-works">Примеры работ</a></div></div></div>
   <div class="need"><b>Нужно от вас:</b> по каждому кейсу название заказчика (если его можно показывать), результат в цифрах (экономия, число объектов, серия) и какую презентацию ставить. Состав модулей в кейсах «Склад», «Установка ALD» и «Нагрев» собран по описанию возможностей, проверьте его. Названия заказчиков из презентаций (Яндекс.Такси, Микрон, Спринт, ОЭК) решите заранее: не забыть решить, показывать ли их.</div>
 </div></section><section style="padding-top:0"><div class="wrap">
   <h2>Где применяется</h2>
@@ -613,7 +613,7 @@ dialog#prDlg .cta{display:flex;gap:10px;margin-top:14px}
     <tr><th>EM</th><td>Трёхфазный счётчик электроэнергии</td></tr><tr><th>STEP</th><td>2 шаговых двигателя</td></tr><tr><th>TC</th><td>2 входа Pt100 или термопары, 2 твердотельных реле (SSR), ПИД</td></tr>
     <tr><th>Wiegand</th><td>Подключение считывателей СКУД. В 3D-сборку пока не добавлен.</td></tr>
   </tbody></table></div>
-  <div class="dlrow"><a href="https://qtsolar.com/wp-content/uploads/2025/12/qt-box-technical-information.pdf" target="_blank" rel="noopener">Схема подключения и характеристики (PDF)</a><a href="#docs">Все материалы по контроллеру</a></div>
+  <div class="dlrow"><a href="https://qtsolar.com/wp-content/uploads/2025/12/qt-box-technical-information.pdf" target="_blank" rel="noopener">Схема подключения и характеристики (PDF)</a></div>
   <div class="need"><b>Нужно от вас:</b> правила совместимости модулей для конфигуратора (сколько модулей каждого типа, питание, ограничения шины) и что из линейки серийное, а что в разработке.</div>
   </div></section></div><div class="csub" data-sub="protocol"><div class="pagehead"><div class="wrap"><div class="eyebrow">QT-BOX</div><h1>Протокол BOX</h1><p>Как узел описывает модули и публикует данные. Живой эмулятор с документацией на главной странице раздела.</p></div></div><section data-r="m" style="padding-top:0"><div class="wrap"><div class="card"><h3>Технические подробности для инженеров</h3><p>На этой странице таблицы и описание протокола. Переключитесь в режим «Я инженер», чтобы их увидеть.</p><div class="cta"><button class="btn" type="button" onclick="setRole('e')">Показать для инженера</button></div></div></div></section><section id="c-proto" style="padding-top:0"><div class="wrap">
   <div data-r="e"><h2>Протокол BOX</h2>
@@ -1313,7 +1313,7 @@ document.addEventListener('visibilitychange',run);
   <p class="sub">Главный модуль NODE работает на Linux, поэтому модели запускаются прямо на узле, без облака.</p>
   <div class="aihl"><span class="tagp">Идея на проверку</span>
     <h3>Программирование и настройка контроллера диалогом</h3>
-    <p>Инженер описывает задачу словами, а модель собирает решение для выбранного инструмента. Так можно работать с любым интерфейсом заказчика: приборная панель настраивается разговором, как это сделано у Liquid Instruments.</p>
+    <p>Инженер описывает задачу словами, а модель собирает решение для выбранного инструмента. Так можно работать с любым интерфейсом заказчика: приборная панель настраивается разговором, как это сделано у <a href="https://www.liquidinstruments.com/" target="_blank" rel="noopener">Liquid Instruments</a>.</p>
     <div class="ex">«Включай вытяжку, когда CO₂ выше 800 ppm, и записывай каждое включение в журнал.»</div>
     <div class="cols">
       <div><b>Что получается на выходе</b>Сценарий и событие для узла NODE, программа для OpenPLC (МЭК 61131-3), поток Node-RED, мнемосхема FUXA, настройка Home Assistant.</div>
@@ -1335,14 +1335,17 @@ document.addEventListener('visibilitychange',run);
 </div><div class="csub" data-sub="compare"><div class="pagehead"><div class="wrap"><div class="eyebrow">QT-BOX</div><h1>Сравнение с аналогами</h1><p>Сопоставление по возможностям для промышленного интернета вещей.</p></div></div><section style="padding-top:0"><div class="wrap">
   <h2>Сравнение с аналогами</h2><p class="sub">Сопоставление по возможностям для промышленного интернета вещей.</p>
   <div class="tw"><table><thead><tr><th></th><th style="color:var(--gold)">QT-BoX</th><th>ОВЕН ПЛК2xx</th><th>Серебрум IRIS</th><th>Opto 22 groov EPIC</th></tr></thead><tbody>
+    <tr><th>Производитель</th><td>КвинтТех, Россия</td><td>ОВЕН, Россия</td><td>Серебрум, Россия</td><td>Opto 22, США</td></tr>
+    <tr><th>Серия контроллеров</th><td>Узел NODE</td><td>ПЛК2xx</td><td>IRIS OLED</td><td>GRV-EPIC-PR1</td></tr>
+    <tr><th>Серия модулей ввода и вывода</th><td>Модули расширения QT-BoX</td><td>Мх210</td><td>YART</td><td>groov I/O modules</td></tr>
     <tr><th>Тип</th><td>ПКА</td><td>ПКА</td><td>ПКА</td><td>ПКА</td></tr>
     <tr><th>Полевая шина</th><td>CAN, Ethernet</td><td>Ethernet</td><td>YART BUS, RS-485</td><td>Собственная</td></tr>
     <tr><th>Отечественная элементная база более 70 %</th><td>Да, в отдельной линейке по запросу</td><td>Нет</td><td>Нет</td><td>Нет</td></tr>
+    <tr><th>MQTT</th><td>Да</td><td>Да</td><td>Да</td><td>Да</td></tr>
     <tr><th>MQTT Sparkplug</th><td>Да</td><td>Нет</td><td>Нет</td><td>Да</td></tr>
     <tr><th>Прогнозное обслуживание</th><td>Да, на узле</td><td>Частично</td><td>Нет</td><td>Да, через Ignition</td></tr>
-    <tr><th>Открытая SCADA</th><td>Да (FUXA, Node-RED)</td><td>Нет</td><td>Нет</td><td>Да (Node-RED)</td></tr>
+    <tr><th>Открытая SCADA</th><td>Да (FUXA, Node-RED)</td><td>Частично</td><td>Нет</td><td>Да (Node-RED)</td></tr>
   </tbody></table></div>
-  <div class="need"><b>Нужно от вас:</b> таблица собрана из вашего white paper 2021 года. Решите, публикуем ли названия конкурентов, и проверьте актуальность столбцов.</div>
 </div></section>
 </div><section style="padding-top:0"><div class="wrap"><div class="req"><div><h2>Запрос на контроллер</h2><p>Расскажите, что нужно автоматизировать, и мы подберём состав модулей.</p></div><div data-form="ctrl"></div></div></div></section>
 </div>
@@ -1355,16 +1358,18 @@ document.addEventListener('visibilitychange',run);
   <div class="cta"><a class="btn" href="#micro-form" data-scroll="micro-form">Заполнить опросник</a></div></div></div>
 <section><div class="wrap">
   <h2>Консорциум: поставка и запуск линий</h2>
-  <p class="sub">КвинтТех и партнёры поставляют и внедряют технологическое оборудование для микроэлектроники и радиотехники, включая проекты предприятий зеленоградского кластера.</p>
+  <p class="sub">КвинтТех и партнёры поставляют и внедряют технологическое оборудование для микроэлектроники и радиотехники. Объём контрактов консорциума: более 3 млрд ₽. Наше ключевое отличие: собственная инженерная школа. Мы не только поставляем оборудование, но и разрабатываем технологические процессы, сопровождаем FAT и SAT и выводим производственную линию на стабильные параметры.</p>
   <div class="g2">
-    <div class="card"><h3>Что подтверждено опытом</h3><ul><li>Поставка технологического и измерительного оборудования разного класса</li><li>Технические требования и подготовка RFQ</li><li>Сопровождение на стороне производителей, включая FAT и SAT</li><li>Прямая работа с поставщиками из Европы, США, Японии, КНР и ЮВА, подбор обоснованных альтернатив</li><li>Новое и восстановленное оборудование с сохранением гарантии</li></ul></div>
-    <div class="card"><h3>Сопровождение линии целиком</h3><ul><li>Генеральный план производства</li><li>Технологические задания и маршрут обработки пластин</li><li>План размещения технологического и инженерного оборудования</li><li>Подбор оборудования, поставка, ввод в эксплуатацию</li><li>Сопровождение запуска технологического процесса</li></ul></div>
+    <div class="card"><h3>Технологическое оборудование</h3><ul><li>Полупроводниковое оборудование разных классов: эпитаксиальные системы, имплантеры, установки сборки и корпусирования</li><li>Новое и восстановленное оборудование с сохранением гарантии</li><li>Прямая работа с поставщиками из Европы, США, Японии, КНР и ЮВА, подбор технически обоснованных альтернатив</li></ul></div>
+    <div class="card"><h3>Измерительная и контрольная техника</h3><ul><li>Системы для PCM-тестов: микроскопы, профилометры, CD-SEM, SEM, FIB-SEM</li><li>Оборудование для функциональных измерений: анализаторы цепей, осциллографы, лазерные системы</li><li>Зондовые станции, в том числе для фотоники</li></ul></div>
+    <div class="card"><h3>Сопровождение линии целиком</h3><ul><li>Генеральный план производства</li><li>Технологическое задание (ТХЗ) и задание на проектирование (ЗнП)</li><li>Общий технологический маршрут (process flow model): движение пластин и лотов (wafer movement)</li><li>Помощь в формировании технических требований и RFQ, сопровождение FAT и SAT</li><li>Раздел «Технологические решения» для проектной документации</li><li>План размещения технологического и инженерного оборудования</li><li>Подбор оборудования, поставка, ввод в эксплуатацию, сопровождение запуска технологического процесса</li></ul></div>
+    <div class="card"><h3>Разработка под заказ</h3><ul><li>Специализированные установки (например, ALD) и вакуумные компоненты под задачи заказчика</li><li>Разработка РЭА: полный цикл от проектирования до серийного производства</li><li>Собственная линейка ПЛК для задач Индустрии 4.0 и промышленной автоматизации</li></ul></div>
   </div>
-  <div class="need"><b>Нужно от вас:</b> подтверждённые цифры по объёму контрактов (в письме «более нескольких млрд ₽»), список партнёров консорциума и что можно называть публично.</div>
+  <p class="sub" style="margin-top:16px">Проработаем ваши технические требования или RFQ и подготовим конкурентное предложение для участия в тендерных процедурах на общих основаниях. Обеспечиваем санкционную устойчивость поставок: работаем с производителями из КНР и ЮВА, данные конечного пользователя защищены.</p>
 </div></section>
 <section><div class="wrap">
   <h2>Свои установки: атомно-слоевое осаждение</h2>
-  <div class="alhead"><div class="alt"><p class="sub" style="margin-top:0">Это одно из направлений, а не основной профиль. В отличие от производителей типовых установок, мы проектируем каждую под конкретного заказчика. Изготовлено четыре установки. Принцип процесса показан рядом, а на экране управления FUXA он идёт в реальном времени: <a href="#ctrl">смотреть в разделе SCADA</a>.</p>
+  <div class="alhead"><div class="alt"><p class="sub" style="margin-top:0">Это одно из направлений, а не основной профиль. В отличие от производителей типовых установок, мы проектируем каждую под конкретного заказчика. Принцип процесса показан рядом, а на экране управления нашей установки он показан как пример исполнения HMI: <a href="#ctrl">смотреть в разделе SCADA</a>.</p>
   <ul class="alk"><li>Один цикл добавляет слой толщиной около 0,1 нм</li><li>Толщина задаётся числом циклов</li><li>Плёнка ложится равномерно даже на сложный рельеф</li></ul><div class="ald-lg"><span><i style="background:#4aa8ff"></i>прекурсор A</span><span><i style="background:#ff7a9c"></i>прекурсор B</span><span><i style="background:#f2bd3a"></i>готовый слой</span><span><i style="background:#8fa0b2"></i>инертный газ и побочные продукты</span></div></div><div class="aldw">
     <canvas id="ald2Cv" aria-label="Анимация цикла атомно-слоевого осаждения в реакционной камере"></canvas>
     <div class="ald-st" id="ald2St"><div>1. Прекурсор A</div><div>2. Продувка</div><div>3. Прекурсор B</div><div>4. Продувка</div></div>
@@ -1379,9 +1384,9 @@ document.addEventListener('visibilitychange',run);
   <div class="rbar"><button class="btn ghost sm" type="button" id="aldOpen">Развернуть все</button><button class="btn sm" type="button" id="aldClose">Свернуть все</button></div>
   <div id="ald"></div>
   <div class="dlrow"><a href="https://qtsolar.com/wp-content/uploads/2025/05/ald-quinttech-portfolio.pdf" target="_blank" rel="noopener">Примеры разработанных установок (PDF)</a><a href="https://www.dropbox.com/s/csphao2wfj9m3mq/ALD-01-2018.pdf?dl=0" target="_blank" rel="noopener">Брошюра «Оборудование ALD» (PDF)</a></div>
-  <div class="need"><b>Нужно от вас:</b> фото установок, разрешение называть заказчиков и актуальный список. Названия взяты из вашего портфолио.</div>
+  <div class="need"><b>Нужно от вас:</b> данные по установке ALD для КазНЦ (название организации, тип, параметры, материалы, сферы применения). Новые фото установок добавим по мере появления.</div>
   <div class="g2" style="margin-top:16px">
-    <div class="gap"><h3>Эмулятор установки ALD</h3><p>Анимация цикла осаждения уже показана на примере экрана SCADA. Полный эмулятор с вашими параметрами сделаем по материалам.</p></div>
+    <div class="gap"><h3>Эмулятор установки ALD</h3><p>Анимация цикла осаждения уже показана на примере экрана SCADA. Собственный эмулятор установки добавим позже.</p></div>
     <div class="gap"><h3>3D-модели установок</h3><p>Подключим после получения моделей.</p></div>
   </div>
 </div></section>
@@ -1404,18 +1409,7 @@ document.addEventListener('visibilitychange',run);
   <div class="draft" data-r="e"><span class="draftlab">Черновик для проверки</span>
     <h3>Что делает консорциум: технический состав</h3>
     <ul>
-      <li>Генеральный план производства, ТХЗ и задание на проектирование (ЗнП).</li>
-      <li>Общий технологический маршрут (process flow model) с описанием движения пластин и лотов (wafer movement).</li>
-      <li>Участие в формировании технических требований и RFQ, сопровождение FAT и SAT.</li>
-      <li>Подбор технически обоснованных альтернатив зарубежному оборудованию.</li>
-    </ul>
-    <h3 style="margin-top:16px">Обмен по SECS/GEM: что предлагаем согласовать</h3>
-    <ul>
-      <li>Состояние оборудования: управление, ожидание, обработка, авария. <i>[уточнить модель состояний]</i></li>
-      <li>Удалённые команды: выбор рецепта, запуск, пауза, остановка.</li>
-      <li>Данные процесса: давление, температура, поток, номер цикла. <i>[перечень по конкретной установке]</i></li>
-      <li>События и тревоги: начало и конец процесса, выход параметра за границы.</li>
-      <li>Версия протокола и профиль (HSMS, SECS-II, GEM) подтверждаем на предпроекте. <i>[проверить, что именно реализуем]</i></li>
+      <li>Проекты предприятий зеленоградского кластера. <i>[информация чувствительная: решить, публиковать ли]</i></li>
     </ul>
   </div>
 </div></section>
@@ -1427,7 +1421,7 @@ document.addEventListener('visibilitychange',run);
     <div class="card"><h3>Нестандартные задачи</h3><p>Решаем инженерные задачи электронного машиностроения.</p></div>
   </div>
 </div></section>
-<section id="micro-form" style="padding-top:0"><div class="wrap"><div class="req"><div><h2>Опросник: оборудование и материалы для микроэлектроники</h2><p>Первичная информация для подбора оборудования, комплектующих и материалов. Заполните то, что знаете, остальное уточним по ходу.</p></div><div data-form="micro"></div></div><div class="need"><b>Нужно от вас:</b> финальный список вопросов опросника. Этот составлен мной по письму консорциума и типовому RFQ. Прежний опросник по установке ALD можно подключить отдельной ссылкой в карточке установок.</div></div></section>
+<section id="micro-form" style="padding-top:0"><div class="wrap"><div class="req"><div><h2>Опросник: оборудование и материалы для микроэлектроники</h2><p>Первичная информация для подбора оборудования, комплектующих и материалов. Заполните то, что знаете, остальное уточним по ходу.</p></div><div data-form="micro"></div></div></div></section>
 </div>
 
 <!-- ============ НИОКР ============ -->
@@ -1437,7 +1431,7 @@ document.addEventListener('visibilitychange',run);
   <p>Восемь взаимосвязанных проектов на общей базе радиомодулей, антенных систем, контроллеров и SDR собственной разработки. На выходе изделия, пригодные к мелкосерийному и серийному производству. Стоимость и условия обсуждаем индивидуально.</p>
   <div class="cta"><a class="btn" href="#rnd-form" data-scroll="rnd-form">Обсудить проект</a></div></div></div>
 <section><div class="wrap" id="rndList"></div>
-  <div class="wrap"><div class="need"><b>Нужно от вас:</b> ваш документ с тем, что можно публиковать. Я убрал из черновика ссылки на аналоги военного назначения, формулировки про целеуказание и вопросы к обсуждению. Тексты по проектам нужно согласовать до публикации.</div></div>
+  <div class="wrap"></div>
 </section>
 <section id="rnd-form" style="padding-top:0"><div class="wrap"><div class="req"><div><h2>Запрос по НИОКР</h2><p>Опишите задачу, и мы предложим состав работ и сроки.</p></div><div data-form="rnd"></div></div></div></section>
 </div>
@@ -1448,7 +1442,6 @@ document.addEventListener('visibilitychange',run);
   <h1>Брошюры и презентации</h1>
   <p>Описания контроллера, установок ALD, решений для освещения и портфолио разработок. Часть файлов открывается сразу, остальные пришлём по запросу.</p></div></div>
 <section><div class="wrap">
-  <div class="need"><b>Нужно от вас:</b> решить, какие названия заказчиков можно показывать на сайте (сейчас в группе «Проекты с заказчиками» показаны названия из файлов: Яндекс.Такси, Микрон, Спринт, ОЭК). Не забыть решить до публикации. Остальные материалы позже переработаем: единый стиль, актуальные данные.</div>
   <div id="docsList"></div>
 </div></section>
 </div>
@@ -1461,7 +1454,7 @@ document.addEventListener('visibilitychange',run);
     <div class="card"><h3>Реквизиты</h3><p>ООО НПО «КвинтТех»<br>ОГРН 1077760630661, ИНН 7735533858<br>124498, Москва, Зеленоград, Георгиевский пр-т, д. 5, стр. 2<br>Банковские реквизиты и документы направляем по запросу.</p></div>
     <div class="card"><h3>Поддержка инноваций</h3><p>Проекты компании поддерживает Фонд содействия инновациям.</p><p style="margin-top:10px"><a href="https://www.fasie.ru">fasie.ru</a></p></div>
   </div>
-  <div class="need"><b>Нужно от вас:</b> история компании (годы, масштаб), свидетельства и лицензии, фото офиса и производства. Раздел «Команда» не делаем, как договорились.</div>
+  
 </div></section>
 <section style="padding-top:0"><div class="wrap fund">
   <h2>Проекты при поддержке Фонда содействия инновациям</h2>
@@ -1471,7 +1464,7 @@ document.addEventListener('visibilitychange',run);
     <div class="card"><span class="tag b">ALD</span><h3>Оборудование атомно-слоевого осаждения</h3><p>На грант фонда и собственные средства разработаны лабораторное и промышленное оборудование ALD. Примеры установок и интерфейс управления показаны в разделе «Микроэлектроника».</p><div class="dlrow"><a href="#micro">Установки ALD</a></div></div>
     <div class="card"><span class="tag b">2023</span><h3>ПАК для установок ALD</h3><p>Программно-аппаратный комплекс для автоматизации новой установки атомно-слоевого осаждения. Работу ведём вместе с ООО «МИКРОДАТЧИК», комплекс разработан при поддержке фонда.</p><div class="dlrow"><a href="#ctrl">Контроллер QT-BoX</a></div></div>
   </div>
-  <div class="need"><b>Нужно от вас:</b> суммы грантов, годы и результаты по каждому проекту, какие именно программы («СТАРТ», «Коммерциализация», «Дизайн-центры») относятся к какому проекту. Годы и участники взяты с сайта qtsolar.com, сверьте их.</div>
+  
 </div></section>
 <section style="padding-top:0"><div class="wrap">
   <h2>Связаться</h2><p class="sub">Почту и телефоны на сайте не публикуем: так мы защищаемся от спама. Любой запрос уходит через форму.</p>
@@ -1520,7 +1513,7 @@ var WORKS=[
  ['Стенды тестирования и программаторы','1 мес · собственные проекты','Функциональное тестирование силовых модулей и контроллеров, до 7 модулей одновременно, прошивка и отладка STM32.'],
  ['Модуль беспроводной гарнитуры','1 мес · пилот 50 шт.','Bluetooth 2.1+, управление 12 кнопками, автономная работа до 48 часов.']
 ];
-function wlink(t){var u='';if(/освещени/.test(t))u='https://dropbox.com/s/sm3qitfpsvddm03/C%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%20%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BE%D1%81%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20QT.pdf?dl=0';else if(/СКУД|Умный город/.test(t))u='#docs';if(!u)return '';return '<a class="wdl" href="'+u+'"'+(u.charAt(0)==='#'?'':' target="_blank" rel="noopener"')+'>'+(u.charAt(0)==='#'?'Материалы':'Презентация (PDF)')+'</a>'}
+function wlink(t){var u='';if(/освещени/.test(t))u='https://dropbox.com/s/sm3qitfpsvddm03/C%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%20%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BE%D1%81%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20QT.pdf?dl=0';if(!u)return '';return '<a class="wdl" href="'+u+'"'+(u.charAt(0)==='#'?'':' target="_blank" rel="noopener"')+'>'+(u.charAt(0)==='#'?'Материалы':'Презентация (PDF)')+'</a>'}
 $('works').innerHTML=WORKS.map(function(w){return '<div class="card"><div class="ph"><img loading="lazy" src="'+WIMG[WORKS.indexOf(w)]+'" alt="'+w[0]+'"></div><span class="tag">'+w[1]+'</span><h3>'+w[0]+'</h3><p>'+w[2]+'</p>'+wlink(w[0])+'</div>'}).join('');
 
 var ALD=[
@@ -1566,7 +1559,7 @@ var MQ=[['Что нужно',[['Что требуется','s:Технологи
  ['Оборудование',[['Тип оборудования и технологический процесс (осаждение, травление, литография, измерения и т.д.)','t'],['Производитель и модель, если известны','i'],['Размер подложек, мм','i'],['Требуемые характеристики','t'],['Количество, шт.','i'],['Интеграция в линию, роботы-манипуляторы, стыковка','i']]],
  ['Материалы',[['Что нужно (мишени, прекурсоры, газы, химия, пластины, расходники)','t'],['Марка, чистота, стандарт','i'],['Объём и периодичность поставок','i']]],
  ['Условия',[['Сроки поставки','i'],['Ориентировочный бюджет','i'],['Нужны ли пусконаладка, FAT и SAT, обучение','s:Да|Нет|Обсудим'],['Нужны ли гарантия и послегарантийное обслуживание','s:Да|Нет|Обсудим'],['Помещение: класс чистоты, коммуникации, ограничения по габаритам','t']]]];
-var DEVQ=[['Что за устройство и где применяется','t'],['Основные функции','t'],['Интерфейсы и связь (Ethernet, RS-485, LoRa, NB-IoT и др.)','t'],['Питание и условия эксплуатации','t'],['Объём серии, шт. в год','i'],['Желаемые сроки','s:до 3 месяцев|3–6 месяцев|больше 6 месяцев'],['Модель сотрудничества','s:Пока не знаю|Полное изготовление|Разработка без производства|Роялти|ODM'],['Права на ИС','s:Пока не знаю|У заказчика|У исполнителя|Смешанная']];
+var DEVQ=[['Что за устройство и где применяется','t'],['Основные функции','t'],['Питание и условия эксплуатации','t'],['Объём серии, шт. в год','i'],['Желаемые сроки','s:до 3 месяцев|3–6 месяцев|больше 6 месяцев'],['Модель сотрудничества','s:Пока не знаю|Полное изготовление|Разработка без производства|Роялти|ODM'],['Права на ИС','s:Пока не знаю|У заказчика|У исполнителя|Смешанная']];
 function fld(id,l,t){if(t==='t')return '<label class="full">'+l+'<textarea id="'+id+'" rows="2"></textarea></label>';if(t&&t.indexOf('s:')===0)return '<label>'+l+'<select id="'+id+'">'+t.slice(2).split('|').map(function(o){return '<option>'+o+'</option>'}).join('')+'</select></label>';return '<label>'+l+'<input id="'+id+'" type="text"></label>'}
 var FORMN=0;
 function buildForm(kind){
@@ -1632,7 +1625,7 @@ if(btn&&dlg){btn.onclick=function(e){e.preventDefault();e.stopPropagation();keep
 /* ---------- маршрутизация, роли, пробелы ---------- */
 var PAGES=['home','dev','ctrl','micro','rnd','docs','about','req'],viewers={};
 function route(){
-  var raw=(location.hash||'#home').slice(1).split('/'),h=raw[0],sub=raw[1]||'';if(PAGES.indexOf(h)<0)h='home';var hs=h+(h==='ctrl'&&sub?'/'+sub:'');if(h==='ctrl')ctrlSub(sub);
+  var raw=(location.hash||'#home').slice(1).split('/'),h=raw[0],sub=raw[1]||'';if(PAGES.indexOf(h)<0||h==='docs')h='home';var hs=h+(h==='ctrl'&&sub?'/'+sub:'');if(h==='ctrl')ctrlSub(sub);
   PAGES.forEach(function(p){$('p-'+p).classList.toggle('on',p===h)});
   document.querySelectorAll('#nav a').forEach(function(a){a.classList.toggle('on',a.dataset.p===h)});
   document.title='КвинтТех'+(h==='home'?'':' · '+(document.querySelector('#nav a[data-p='+h+']')||{textContent:'Запрос'}).textContent);
