@@ -98,6 +98,15 @@ pre{margin:14px 0 0;padding:16px 18px;border-radius:10px;background:#05080b;bord
 table{border-collapse:collapse;width:100%;min-width:700px}
 th,td{padding:12px 15px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:14px}
 thead th{font-size:15px}
+/* QT-BoX column highlight in the analogue comparison */
+.tw.hl{border-color:rgba(242,189,58,.45);box-shadow:0 0 0 1px rgba(242,189,58,.15),0 18px 50px -24px rgba(242,189,58,.35)}
+.tw.hl thead th:nth-child(2){background:#f2bd3a;color:#0a0c10!important;font-size:18px;font-weight:800;border-bottom:0;padding-top:16px;padding-bottom:14px}
+.tw.hl thead th:nth-child(2)::after{content:"Наш выбор";display:block;margin-top:3px;font-size:12px;font-weight:700;opacity:.75}
+.tw.hl tbody td:nth-child(2){background:rgba(242,189,58,.11);color:#f6efd8;font-weight:600;border-left:2px solid #f2bd3a;border-right:2px solid #f2bd3a}
+.tw.hl tbody tr:last-child td:nth-child(2){border-bottom:2px solid #f2bd3a}
+.tw.hl tbody td:not(:nth-child(2)){color:var(--mute)}
+@media (max-width:760px){.tw.hl{box-shadow:none;border:0}.tw.hl tbody td:nth-child(2){border:0;border-left:3px solid #f2bd3a;border-right:0;background:rgba(242,189,58,.13)}.tw.hl tbody tr:last-child td:nth-child(2){border-bottom:0}.tw.hl tbody td:nth-child(2)::before{color:#f2bd3a}}
+html[data-eff=light] .tw.hl tbody td:nth-child(2){color:var(--text)}
 tbody th{color:var(--mute);font-weight:600;width:22%}
 tr:last-child th,tr:last-child td{border-bottom:0}
 .ph{height:176px;display:flex;align-items:center;justify-content:center;background:#0b1118;border:1px solid var(--line);border-radius:10px;margin:0 0 14px;overflow:hidden}.ph img{max-width:100%;max-height:100%;object-fit:contain;display:block}.dimg{display:block;background:#0b1118;width:100%;max-width:440px;border-radius:10px;border:1px solid var(--line);margin:4px 0 12px}.fig{display:block;width:100%;max-height:360px;object-fit:contain;border-radius:12px;border:1px solid var(--line);background:#0b1118;padding:10px;margin:4px 0 16px}.alrow{display:grid;grid-template-columns:280px 1fr;gap:6px 24px;align-items:start}.aimg{width:100%;height:230px;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:#0b1118;margin:2px 0 8px}.aimg.tall{height:380px;object-position:50% 60%}.altx>p:first-child{margin-top:0}@media (max-width:760px){.alrow{grid-template-columns:1fr}.aimg{height:200px}.aimg.tall{height:320px}}.aldw{border:1px solid var(--line);border-radius:16px;background:radial-gradient(900px 360px at 50% 30%,#13202b,#07090c);padding:14px 14px 16px;overflow:hidden}
@@ -1345,7 +1354,7 @@ document.addEventListener('visibilitychange',run);
 </div></section>
 </div><div class="csub" data-sub="compare"><div class="pagehead"><div class="wrap"><div class="eyebrow">QT-BOX</div><h1>Сравнение с аналогами</h1><p>Сопоставление по возможностям для промышленного интернета вещей.</p></div></div><section style="padding-top:0"><div class="wrap">
   <h2>Сравнение с аналогами</h2><p class="sub">Сопоставление по возможностям для промышленного интернета вещей.</p>
-  <div class="tw"><table><thead><tr><th></th><th style="color:var(--gold)">QT-BoX</th><th>ОВЕН ПЛК2xx</th><th>Серебрум IRIS</th><th>Opto 22 groov EPIC</th></tr></thead><tbody>
+  <div class="tw hl"><table><thead><tr><th></th><th style="color:var(--gold)">QT-BoX</th><th>ОВЕН ПЛК2xx</th><th>Серебрум IRIS</th><th>Opto 22 groov EPIC</th></tr></thead><tbody>
     <tr><th>Производитель</th><td>КвинтТех, Россия</td><td>ОВЕН, Россия</td><td>Серебрум, Россия</td><td>Opto 22, США</td></tr>
     <tr><th>Серия контроллеров</th><td>Узел NODE</td><td>ПЛК2xx</td><td>IRIS OLED</td><td>GRV-EPIC-PR1</td></tr>
     <tr><th>Серия модулей ввода и вывода</th><td>Модули расширения QT-BoX</td><td>Мх210</td><td>YART</td><td>groov I/O modules</td></tr>
