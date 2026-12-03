@@ -111,6 +111,17 @@ thead th{font-size:15px}
 .tw.hl tbody td:not(:nth-child(2)){color:var(--mute)}
 @media (max-width:760px){.tw.hl{box-shadow:none;border:0}.tw.hl tbody td:nth-child(2){border:0;border-left:3px solid #f2bd3a;border-right:0;background:rgba(242,189,58,.13)}.tw.hl tbody tr:last-child td:nth-child(2){border-bottom:0}.tw.hl tbody td:nth-child(2)::before{color:#f2bd3a}}
 html[data-eff=light] .tw.hl tbody td:nth-child(2){color:var(--text)}
+/* inverted screens: keep lamps, switches and accent buttons in their real colours */
+html[data-eff=light] :is(.nr-bulb svg,.ha-ic,.ha-sw,.nr-mode button.on,.nr-b button){filter:invert(1) hue-rotate(180deg)}
+/* own-interface column highlighted like the QT-BoX column */
+.cmp.hl2{border-color:rgba(242,189,58,.45);box-shadow:0 0 0 1px rgba(242,189,58,.15),0 18px 50px -24px rgba(242,189,58,.35)}
+.cmp.hl2 .cmph>div:last-child{background:#f2bd3a;color:#0a0c10!important;font-size:17px;font-weight:800;padding-top:15px;padding-bottom:13px}
+.cmp.hl2 .cmph>div:last-child::after{content:"Наша разработка";display:block;margin-top:3px;font-size:12px;font-weight:700;opacity:.75}
+.cmp.hl2 .cmpr:not(.cmph)>div:last-child{background:rgba(242,189,58,.11);color:#f6efd8;font-weight:600;border-left:2px solid #f2bd3a;border-right:2px solid #f2bd3a}
+.cmp.hl2 .cmpr:last-child>div:last-child{border-bottom:2px solid #f2bd3a}
+.cmp.hl2 .cmpr:not(.cmph)>div:nth-child(2){color:var(--mute)}
+html[data-eff=light] .cmp.hl2 .cmpr:not(.cmph)>div:last-child{color:var(--text)!important}
+@media (max-width:760px){.cmp.hl2{box-shadow:none}.cmp.hl2 .cmpr:not(.cmph)>div:last-child{border:0;border-left:3px solid #f2bd3a}.cmp.hl2 .cmpr:last-child>div:last-child{border-bottom:0}}
 html[data-eff=light] :is(.stage,.bx3,.rail3d):not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *){background:radial-gradient(120% 100% at 50% 20%,#ffffff,#d9e2ec);border-color:#c3cfdb}html[data-eff=light] .tcp:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *){background:#fff;border-color:#9fb3c5}
 /* example screens follow the light theme: inverted (hue kept), pictures and 3D re-inverted */
 html[data-eff=light] :is(.fxv,.nrd,.oplv,#sbrView,.hav,.aldw,.scada):not(:is(.fxv,.nrd,.oplv,#sbrView,.hav,.aldw,.scada) *){filter:invert(1) hue-rotate(180deg)}
@@ -706,7 +717,7 @@ dialog#prDlg .cta{display:flex;gap:10px;margin-top:14px}
   <h3 style="margin:22px 0 6px">Наш интерфейс КвинтТех</h3><div id="scSlotI"></div>
   <h3 style="margin:26px 0 6px">Два пути к экрану управления</h3>
   <p class="sub" style="margin:0 0 4px;max-width:none">Стандартная SCADA быстро решает типовые задачи. Когда экран должен показывать процесс и быть частью продукта, делаем свой интерфейс.</p>
-  <div class="cmp">
+  <div class="cmp hl2">
     <div class="cmpr cmph"><div></div><div>Стандартная SCADA (FUXA)</div><div>Свой интерфейс КвинтТех</div></div>
     <div class="cmpr"><div class="cmpl">Как делается</div><div>Собирается в браузерном редакторе без программирования</div><div>Разрабатываем под задачу и оборудование</div></div>
     <div class="cmpr"><div class="cmpl">Анимация</div><div>Набор действий: цвет по диапазону, показ и скрытие, мигание, поворот, перемещение</div><div>Любая: ход процесса, потоки, схема установки, как в примере выше</div></div>
@@ -1384,7 +1395,7 @@ document.addEventListener('visibilitychange',run);
     <tr><th>MQTT Sparkplug</th><td>Да</td><td data-m="w">Нет</td><td data-m="w">Нет</td><td data-m="e">Да</td></tr>
     <tr><th>Прогнозное обслуживание</th><td>Да, на узле</td><td data-m="w">Частично</td><td data-m="w">Нет</td><td data-m="e">Да, через Ignition</td></tr>
     <tr><th>Открытая SCADA</th><td>Да (FUXA, Node-RED)</td><td data-m="w">Частично</td><td data-m="w">Нет</td><td data-m="e">Да (Node-RED)</td></tr>
-  </tbody></table></div><p class="mleg"><span class="mk e">так же</span><span class="mk w">хуже QT-BoX</span><span class="mk n">без оценки: описательные строки</span></p>
+  </tbody></table></div><p class="mleg"><span class="mk e">так же</span><span class="mk w">хуже QT-BoX</span></p>
 </div></section>
 </div><section style="padding-top:0"><div class="wrap"><div class="req"><div><h2>Запрос на контроллер</h2><p>Расскажите, что нужно автоматизировать, и мы подберём состав модулей.</p></div><div data-form="ctrl"></div></div></div></section>
 </div>
