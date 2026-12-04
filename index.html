@@ -1865,12 +1865,14 @@ import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 const $=id=>document.getElementById(id);
+/* the logo on stickers and device screens follows the site language: ru/ holds the Russian wordmark, the folder root the English one */
+const LP=document.documentElement.lang==='en'?'':'ru/';
 const GL={main:'assets/models/main.glb',ext:'assets/models/ext.glb'};
-const STK={node:'assets/stickers/node.jpg',di:'assets/stickers/di.jpg',do:'assets/stickers/do.jpg',ro:'assets/stickers/ro.jpg',io:'assets/stickers/io.jpg',if:'assets/stickers/if.jpg',dali:'assets/stickers/dali.jpg',em:'assets/stickers/em.jpg',step:'assets/stickers/step.jpg',tc:'assets/stickers/tc.jpg'};
+const STK={};['node','di','do','ro','io','if','dali','em','step','tc'].forEach(k=>{STK[k]='assets/stickers/'+LP+k+'.jpg';});
 const ASP={node:390/802};
 /* screen windows on the stickers in source pixels [x0,y0,x1,y1,W,H]; screenshots are laid exactly into them */
 const SRC={node:[130,420,1042,1642,1170,2406],di:[113,420,423,1713,537,2406],do:[116,420,426,1713,540,2406],em:[111,420,423,1713,537,2406],if:[116,420,426,1713,540,2406],io:[116,420,426,1713,537,2406],ro:[111,420,423,1713,537,2406],step:[116,420,426,1713,540,2406],dali:[115,420,427,1713,537,2406]};
-const SCR={di:'assets/screens/di.webp',do:'assets/screens/do.webp',em:'assets/screens/em.webp',if:'assets/screens/if.webp',io:'assets/screens/io.webp',ro:'assets/screens/ro.webp',step:'assets/screens/step.webp',dali:'assets/screens/dali.webp'};
+const SCR={};['di','do','em','if','io','ro','step','dali'].forEach(k=>{SCR[k]='assets/screens/'+LP+k+'.webp';});
 const NSC={ok:'node-1-ok',warn:'node-2-warning',alarm1:'node-3-alarm-1of2',alarm2:'node-3-alarm-2of2',off:'node-4-node-offline',wait:'node-5-waiting',lost:'node-6-broker-lost'};
 const texCache={};
 function scrTex(url){if(!texCache[url]){const t=new THREE.TextureLoader().load(url);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;texCache[url]=t;}return texCache[url];}
@@ -1929,7 +1931,7 @@ function makeScreen(kind,key,url){
   const m=new THREE.Mesh(g,new THREE.MeshBasicMaterial({map:scrTex(url),side:THREE.DoubleSide,toneMapped:false}));
   m.renderOrder=1;return m;
 }
-function setNodeScreen(inst,name){if(!inst||!inst.scr||inst.scrName===name)return;inst.scrName=name;inst.scr.material.map=scrTex('assets/screens/'+NSC[name]+'.webp');inst.scr.material.needsUpdate=true;}
+function setNodeScreen(inst,name){if(!inst||!inst.scr||inst.scrName===name)return;inst.scrName=name;inst.scr.material.map=scrTex('assets/screens/'+LP+NSC[name]+'.webp');inst.scr.material.needsUpdate=true;}
 function setGlass(inst,on){inst.cover.traverse(o=>{if(!o.isMesh)return;(Array.isArray(o.material)?o.material:[o.material]).forEach(x=>{x.transparent=on;x.opacity=on?0.18:1;x.depthWrite=!on;});});}
 function makeInstance(raw,kind,key,zoff,yoff,glass){
   const r=raw.clone(true);
@@ -1946,7 +1948,7 @@ function makeInstance(raw,kind,key,zoff,yoff,glass){
   const M0=new THREE.Matrix4().makeTranslation(0,F.shift,0);
   cover.matrixAutoUpdate=false;cover.matrix.copy(M0);
   const stk=makeSticker(kind,key);top.add(stk);
-  const scr=makeScreen(kind,key,kind==='main'?'assets/screens/'+NSC.ok+'.webp':SCR[key]);if(scr)stk.add(scr);
+  const scr=makeScreen(kind,key,kind==='main'?'assets/screens/'+LP+NSC.ok+'.webp':SCR[key]);if(scr)stk.add(scr);
   const g=new THREE.Group();g.position.set(0,yoff,zoff);g.add(r);
   const inst={scr,scrName:'ok',g,y0:yoff,sl:0,sel:false,z0:zoff,parts,coverOff,stk,stkOff,cover,M0,key,piv:new THREE.Vector3(F.piv[0],F.piv[1],0),ang:0,open:false};
   setGlass(inst,glass);return inst;
