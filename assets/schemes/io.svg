@@ -7,18 +7,18 @@
 <rect x="536.0" y="158" width="28" height="50" rx="4" fill="#0a1118" stroke="#3b5468"/><path d="M542.0 170h16M542.0 180h12" stroke="#2aa5e0" stroke-width="2"/>
 <text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">Каналы 0–3 (сторона А)</text>
 <text x="669" y="106" fill="#9aa6b4" font-size="12">Каналы 4–7 (сторона Б)</text>
-<path d="M340 159.33333333333334H373.25V156H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="159.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 178.66666666666666H381.25V182H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="178.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
-<path d="M340 231.33333333333334H373.25V208H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="231.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 250.66666666666666H381.25V234H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="250.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
-<path d="M340 308.3333333333333H373.25V260H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="308.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 332.6666666666667H381.25V286H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="332.6666666666667" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
-<path d="M340 390.3333333333333H373.25V312H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="390.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 409.6666666666667H381.25V338H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="409.6666666666667" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
-<path d="M760 159.33333333333334H726.75V156H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="159.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 178.66666666666666H734.75V182H665" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="178.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
-<path d="M760 231.33333333333334H726.75V208H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="231.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 250.66666666666666H734.75V234H665" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="250.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
+<path d="M340 159.33333333333334H389V156H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="159.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 178.66666666666666H385V182H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="178.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
+<path d="M340 231.33333333333334H399V208H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="231.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 250.66666666666666H395V234H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="250.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
+<path d="M340 308.3333333333333H409V260H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="308.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 332.6666666666667H405V286H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="332.6666666666667" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
+<path d="M340 390.3333333333333H419V312H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="390.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 409.6666666666667H415V338H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="409.6666666666667" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
+<path d="M760 159.33333333333334H691V156H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="159.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 178.66666666666666H695V182H665" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="178.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
+<path d="M760 231.33333333333334H681V208H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="231.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 250.66666666666666H685V234H665" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="250.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
 <rect x="90" y="140.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
 <g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="110" y="159.0" width="28" height="20" rx="3"/><path d="M118 173.0L124 164.0L130 173.0"/></g>
 <text x="158" y="164.5" fill="#e9edf2" font-size="13" font-weight="700">Датчик с выходом 0–10 В</text>
@@ -28,12 +28,12 @@
 <text x="158" y="236.5" fill="#e9edf2" font-size="13" font-weight="700">Датчик 0–25 мА</text>
 <text x="158" y="253.5" fill="#9aa6b4" font-size="12" font-weight="400">токовый вход, 16 бит</text>
 <rect x="90" y="284.0" width="250" height="73" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
-<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="110" y="314.5" width="28" height="12"/></g>
+<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M121 309.5a3 3 0 0 1 6 0V323.5a6 6 0 1 1 -6 0Z"/></g><path d="M124 323.5V314.5" stroke="#f2bd3a" stroke-width="2"/><circle cx="124" cy="327.5" r="2.4" fill="#f2bd3a" stroke="none"/>
 <text x="158" y="307.5" fill="#e9edf2" font-size="13" font-weight="700">Терморезистор</text>
 <text x="158" y="324.5" fill="#9aa6b4" font-size="12" font-weight="400">измерение сопротивления</text>
 <text x="158" y="341.5" fill="#9aa6b4" font-size="12" font-weight="400">до 1 МОм</text>
 <rect x="90" y="371.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
-<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="110" y="392.0" width="28" height="16"/><path d="M110 408.0L138 392.0"/></g>
+<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M111 397.0L124 406.0L111 415.0Z" transform="translate(0,-6)"/><path d="M137 397.0L124 406.0L137 415.0Z" transform="translate(0,-6)"/><path d="M124 400.0V393.0"/><rect x="117" y="388.0" width="14" height="5"/></g>
 <text x="158" y="395.5" fill="#e9edf2" font-size="13" font-weight="700">Клапан с входом 0–10 В</text>
 <text x="158" y="412.5" fill="#9aa6b4" font-size="12" font-weight="400">выход напряжения</text>
 <rect x="760" y="140.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>

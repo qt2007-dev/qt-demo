@@ -7,12 +7,12 @@
 <rect x="536.0" y="158" width="28" height="50" rx="4" fill="#0a1118" stroke="#3b5468"/><path d="M542.0 170h16M542.0 180h12" stroke="#2aa5e0" stroke-width="2"/>
 <text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">Клеммы стороны А</text>
 <text x="669" y="106" fill="#9aa6b4" font-size="12">Клеммы стороны Б</text>
-<path d="M340 176.5H373.25V156H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="176.5" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 263.5H373.25V182H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="263.5" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 332.25H373.25V208H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="332.25" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 350.5H381.25V234H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="350.5" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 368.75H389.25V260H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="368.75" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 169.0H726.75V156H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="169.0" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 176.5H399V156H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="176.5" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 263.5H409V182H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="263.5" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 332.25H419V208H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="332.25" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 350.5H415V234H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="350.5" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 368.75H411V260H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="368.75" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 169.0H681V156H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="169.0" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <rect x="90" y="140" width="250" height="73" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
 <g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M108 182.5H118M130 182.5H140M118 182.5L129 168.5"/></g>
 <text x="158" y="163.5" fill="#e9edf2" font-size="13" font-weight="700">Кнопка, концевик</text>
@@ -24,12 +24,12 @@
 <text x="158" y="267.5" fill="#9aa6b4" font-size="12" font-weight="400">на «плюс»</text>
 <text x="158" y="284.5" fill="#ff6b6b" font-size="12" font-weight="400">питание +24 В</text>
 <rect x="90" y="314" width="250" height="73" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
-<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="110" y="340.5" width="28" height="20" rx="3"/></g>
+<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="124" cy="350.5" r="11"/><circle cx="124" cy="350.5" r="3.5"/></g><path d="M131.0 350.5L134.0 350.5M128.9 355.4L131.1 357.6M124.0 357.5L124.0 360.5M119.1 355.4L116.9 357.6M117.0 350.5L114.0 350.5M119.1 345.6L116.9 343.4M124.0 343.5L124.0 340.5M128.9 345.6L131.1 343.4" stroke="#f2bd3a" stroke-width="1.5"/>
 <text x="158" y="337.5" fill="#e9edf2" font-size="13" font-weight="700">Энкодер</text>
 <text x="158" y="354.5" fill="#9aa6b4" font-size="12" font-weight="400">выходы A, B, Z</text>
 <text x="158" y="371.5" fill="#ff6b6b" font-size="12" font-weight="400">питание +24 В</text>
 <rect x="760" y="140" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
-<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="962" y="159.0" width="28" height="20" rx="3"/></g>
+<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="967" y="160.0" width="18" height="18" rx="2"/><path d="M967 165.0H962M967 173.0H962M985 165.0H990M985 173.0H990M972 160.0V156.0M980 160.0V156.0M972 178.0V182.0M980 178.0V182.0"/></g>
 <text x="776" y="164.5" fill="#e9edf2" font-size="13" font-weight="700">Выход внешнего</text>
 <text x="776" y="181.5" fill="#9aa6b4" font-size="12" font-weight="400">логического устройства</text>
 <circle cx="435" cy="156" r="4.5" fill="#2aa5e0"/>

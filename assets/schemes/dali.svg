@@ -7,14 +7,14 @@
 <rect x="536.0" y="158" width="28" height="50" rx="4" fill="#0a1118" stroke="#3b5468"/><path d="M542.0 170h16M542.0 180h12" stroke="#2aa5e0" stroke-width="2"/>
 <text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">Канал 1</text>
 <text x="669" y="106" fill="#9aa6b4" font-size="12">Канал 2</text>
-<path d="M340 172.33333333333334H373.25V156H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="172.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 191.66666666666666H381.25V208H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="191.66666666666666" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 276.3333333333333H373.25V260H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="276.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 295.6666666666667H381.25V312H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="295.6666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 172.33333333333334H726.75V156H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="172.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 191.66666666666666H734.75V208H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="191.66666666666666" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 172.33333333333334H409V156H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="172.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 191.66666666666666H405V208H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="191.66666666666666" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 276.3333333333333H419V260H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="276.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 295.6666666666667H415V312H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="295.6666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 172.33333333333334H681V156H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="172.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 191.66666666666666H685V208H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="191.66666666666666" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <rect x="90" y="153.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
-<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="124" cy="182.0" r="11"/><path d="M116 174.0L132 190.0M132 174.0L116 190.0"/></g>
+<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M119 187.0C112 181.0 115 170.0 124 170.0C133 170.0 136 181.0 129 187.0Z"/><path d="M120 191.0H128M121 194.0H127"/></g><path d="M122 186.0V179.0M126 186.0V179.0" stroke="#f2bd3a" stroke-width="1.4"/>
 <text x="158" y="177.5" fill="#e9edf2" font-size="13" font-weight="700">Светильники DALI-2</text>
 <text x="158" y="194.5" fill="#9aa6b4" font-size="12" font-weight="400">до 64 на канал</text>
 <rect x="90" y="257.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
@@ -22,7 +22,7 @@
 <text x="158" y="281.5" fill="#e9edf2" font-size="13" font-weight="700">Датчики DALI</text>
 <text x="158" y="298.5" fill="#9aa6b4" font-size="12" font-weight="400">до 64 на канал</text>
 <rect x="760" y="153.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
-<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="976" cy="182.0" r="11"/><path d="M968 174.0L984 190.0M984 174.0L968 190.0"/></g>
+<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M971 187.0C964 181.0 967 170.0 976 170.0C985 170.0 988 181.0 981 187.0Z"/><path d="M972 191.0H980M973 194.0H979"/></g><path d="M974 186.0V179.0M978 186.0V179.0" stroke="#f2bd3a" stroke-width="1.4"/>
 <text x="776" y="177.5" fill="#e9edf2" font-size="13" font-weight="700">Светильники DALI-2</text>
 <text x="776" y="194.5" fill="#9aa6b4" font-size="12" font-weight="400">второй линии</text>
 <circle cx="435" cy="156" r="4.5" fill="#2aa5e0"/>
