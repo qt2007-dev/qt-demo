@@ -13,10 +13,10 @@
 <path d="M340 311.1666666666667H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="311.1666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M760 182.83333333333334H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="182.83333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M760 207.16666666666666H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="207.16666666666666" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 289.3333333333333H691V286H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="289.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 289.3333333333333H687V286H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="289.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M760 308.6666666666667H695V312H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="308.6666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 393.3333333333333H681V390H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="393.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 412.6666666666667H685V416H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="412.6666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 393.3333333333333H679V390H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="393.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 412.6666666666667H703V416H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="412.6666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <rect x="90" y="158.5" width="250" height="73" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
 <g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M110 187.0H138L134 203.0H114Z"/></g><circle cx="116" cy="192.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="120" cy="192.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="124" cy="192.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="128" cy="192.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="132" cy="192.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="118" cy="198.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="122" cy="198.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="126" cy="198.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="130" cy="198.0" r="1.5" fill="#2aa5e0" stroke="none"/>
 <text x="158" y="182.0" fill="#e9edf2" font-size="13" font-weight="700">Устройство RS-232</text>
@@ -33,11 +33,11 @@
 <text x="776" y="199.0" fill="#9aa6b4" font-size="12" font-weight="400">A и B, до 1000 м</text>
 <text x="776" y="216.0" fill="#9aa6b4" font-size="12" font-weight="400">до 255 устройств</text>
 <rect x="760" y="270.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
-<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></g><path d="M960 294.0C966 286.0 970 302.0 976 294.0S986 302.0 992 294.0" stroke="#e9edf2" stroke-width="1.6"/><path d="M960 304.0C966 312.0 970 296.0 976 304.0S986 296.0 992 304.0" stroke="#2aa5e0" stroke-width="1.6"/>
+<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></g><path d="M960 299.0C966 287.0 970 287.0 976 299.0S986 311.0 992 299.0" stroke="#e9edf2" stroke-width="1.7"/><path d="M960 299.0C966 311.0 970 311.0 976 299.0S986 287.0 992 299.0" stroke="#2aa5e0" stroke-width="1.7"/>
 <text x="776" y="294.5" fill="#e9edf2" font-size="13" font-weight="700">Вторая линия RS-485</text>
 <text x="776" y="311.5" fill="#9aa6b4" font-size="12" font-weight="400">Modbus RTU, OSDP</text>
 <rect x="760" y="374.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
-<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></g><path d="M960 398.0C966 390.0 970 406.0 976 398.0S986 406.0 992 398.0" stroke="#e9edf2" stroke-width="1.6"/><path d="M960 408.0C966 416.0 970 400.0 976 408.0S986 400.0 992 408.0" stroke="#2aa5e0" stroke-width="1.6"/>
+<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></g><path d="M960 403.0C966 391.0 970 391.0 976 403.0S986 415.0 992 403.0" stroke="#e9edf2" stroke-width="1.7"/><path d="M960 403.0C966 415.0 970 415.0 976 403.0S986 391.0 992 403.0" stroke="#2aa5e0" stroke-width="1.7"/>
 <text x="776" y="398.5" fill="#e9edf2" font-size="13" font-weight="700">Третья линия RS-485</text>
 <text x="776" y="415.5" fill="#9aa6b4" font-size="12" font-weight="400">или DMX512</text>
 <circle cx="435" cy="156" r="4.5" fill="#8fa0b2"/>

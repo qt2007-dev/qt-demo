@@ -7,18 +7,18 @@
 <rect x="536.0" y="158" width="28" height="50" rx="4" fill="#0a1118" stroke="#3b5468"/><path d="M542.0 170h16M542.0 180h12" stroke="#2aa5e0" stroke-width="2"/>
 <text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">Канал 1</text>
 <text x="669" y="106" fill="#9aa6b4" font-size="12">Канал 2</text>
-<path d="M340 172.33333333333334H409V156H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="172.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 172.33333333333334H413V156H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="172.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M340 191.66666666666666H405V208H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="191.66666666666666" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 276.3333333333333H419V260H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="276.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 295.6666666666667H415V312H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="295.6666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 172.33333333333334H681V156H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="172.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 191.66666666666666H685V208H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="191.66666666666666" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 276.3333333333333H421V260H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="276.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 295.6666666666667H397V312H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="295.6666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 172.33333333333334H679V156H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="172.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 191.66666666666666H687V208H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="191.66666666666666" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <rect x="90" y="153.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
 <g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M119 187.0C112 181.0 115 170.0 124 170.0C133 170.0 136 181.0 129 187.0Z"/><path d="M120 191.0H128M121 194.0H127"/></g><path d="M122 186.0V179.0M126 186.0V179.0" stroke="#f2bd3a" stroke-width="1.4"/>
 <text x="158" y="177.5" fill="#e9edf2" font-size="13" font-weight="700">Светильники DALI-2</text>
 <text x="158" y="194.5" fill="#9aa6b4" font-size="12" font-weight="400">до 64 на канал</text>
 <rect x="90" y="257.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
-<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="110" y="276.0" width="28" height="20" rx="3"/><path d="M118 290.0L124 281.0L130 290.0"/></g>
+<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M112 292.0A12 12 0 0 1 136 292.0Z"/><path d="M110 296.0H138"/></g><path d="M119 287.0q5 -5 10 0" stroke="#2aa5e0" stroke-width="1.5"/><circle cx="124" cy="290.0" r="1.6" fill="#f2bd3a" stroke="none"/>
 <text x="158" y="281.5" fill="#e9edf2" font-size="13" font-weight="700">Датчики DALI</text>
 <text x="158" y="298.5" fill="#9aa6b4" font-size="12" font-weight="400">до 64 на канал</text>
 <rect x="760" y="153.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
@@ -64,5 +64,5 @@
 <path d="M685 480H775" stroke="#f2bd3a" stroke-width="3"/><path d="M775 473L787 480L775 487Z" fill="#f2bd3a"/>
 <text x="801" y="474" fill="#f2bd3a" font-size="12" font-weight="700">Шина модулей</text><text x="801" y="490" fill="#9aa6b4" font-size="12">Ethernet 10BASE-T1S, CAN, питание</text><text x="801" y="506" fill="#9aa6b4" font-size="12">к следующему модулю</text>
 <circle cx="40" cy="544" r="5" fill="#2aa5e0"/><text x="52" y="548" fill="#9aa6b4" font-size="12">сигнал</text><circle cx="116" cy="544" r="5" fill="#ff6b6b"/><text x="128" y="548" fill="#9aa6b4" font-size="12">+24 В</text><circle cx="190" cy="544" r="5" fill="#8fa0b2"/><text x="202" y="548" fill="#9aa6b4" font-size="12">общий провод, PWR COM</text>
-<text x="1060" y="548" text-anchor="end" fill="#9aa6b4" font-size="12">Линия до 300 м при сечении 1,5 мм². Защита от короткого замыкания есть.</text>
+<text x="1060" y="548" text-anchor="end" fill="#9aa6b4" font-size="12">Линия до 300 м при сечении 1,5 мм². Есть защита от короткого замыкания.</text>
 </svg>

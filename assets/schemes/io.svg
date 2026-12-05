@@ -7,28 +7,28 @@
 <rect x="536.0" y="158" width="28" height="50" rx="4" fill="#0a1118" stroke="#3b5468"/><path d="M542.0 170h16M542.0 180h12" stroke="#2aa5e0" stroke-width="2"/>
 <text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">Каналы 0–3 (сторона А)</text>
 <text x="669" y="106" fill="#9aa6b4" font-size="12">Каналы 4–7 (сторона Б)</text>
-<path d="M340 159.33333333333334H389V156H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="159.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 178.66666666666666H385V182H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="178.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
-<path d="M340 231.33333333333334H399V208H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="231.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 250.66666666666666H395V234H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="250.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
-<path d="M340 308.3333333333333H409V260H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="308.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 332.6666666666667H405V286H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="332.6666666666667" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
-<path d="M340 390.3333333333333H419V312H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="390.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M340 409.6666666666667H415V338H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="409.6666666666667" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
-<path d="M760 159.33333333333334H691V156H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="159.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 178.66666666666666H695V182H665" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="178.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
-<path d="M760 231.33333333333334H681V208H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="231.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 250.66666666666666H685V234H665" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="250.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
+<path d="M340 159.33333333333334H375.25V156H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="159.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 178.66666666666666H367.625V182H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="178.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
+<path d="M340 231.33333333333334H382.875V208H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="231.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 250.66666666666666H390.5V234H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="250.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
+<path d="M340 308.3333333333333H398.125V260H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="308.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 332.6666666666667H405.75V286H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="332.6666666666667" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
+<path d="M340 390.3333333333333H413.375V312H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="390.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M340 409.6666666666667H421.0V338H435" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="409.6666666666667" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
+<path d="M760 159.33333333333334H695V156H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="159.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 178.66666666666666H703V182H665" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="178.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
+<path d="M760 231.33333333333334H687V208H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="231.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 250.66666666666666H679V234H665" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="250.66666666666666" r="3.5" fill="#0a1118" stroke="#8fa0b2" stroke-width="2"/>
 <rect x="90" y="140.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
-<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="110" y="159.0" width="28" height="20" rx="3"/><path d="M118 173.0L124 164.0L130 173.0"/></g>
+<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="110" y="159.0" width="28" height="20" rx="3"/></g><text x="124" y="174.0" text-anchor="middle" fill="#f2bd3a" font-size="13" font-weight="800" stroke="none">V</text>
 <text x="158" y="164.5" fill="#e9edf2" font-size="13" font-weight="700">Датчик с выходом 0–10 В</text>
 <text x="158" y="181.5" fill="#9aa6b4" font-size="12" font-weight="400">вход напряжения, 16 бит</text>
 <rect x="90" y="212.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
-<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="110" y="231.0" width="28" height="20" rx="3"/><path d="M118 245.0L124 236.0L130 245.0"/></g>
+<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="110" y="231.0" width="28" height="20" rx="3"/></g><text x="124" y="245.0" text-anchor="middle" fill="#f2bd3a" font-size="11" font-weight="800" stroke="none">mA</text>
 <text x="158" y="236.5" fill="#e9edf2" font-size="13" font-weight="700">Датчик 0–25 мА</text>
 <text x="158" y="253.5" fill="#9aa6b4" font-size="12" font-weight="400">токовый вход, 16 бит</text>
 <rect x="90" y="284.0" width="250" height="73" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
-<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M121 309.5a3 3 0 0 1 6 0V323.5a6 6 0 1 1 -6 0Z"/></g><path d="M124 323.5V314.5" stroke="#f2bd3a" stroke-width="2"/><circle cx="124" cy="327.5" r="2.4" fill="#f2bd3a" stroke="none"/>
+<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="112" y="314.5" width="24" height="12"/><path d="M107 320.5H112M136 320.5H141"/></g><path d="M115 331.5L133 309.5" stroke="#f2bd3a" stroke-width="1.8"/><text x="138" y="312.5" fill="#f2bd3a" font-size="9" font-weight="800" stroke="none">t°</text>
 <text x="158" y="307.5" fill="#e9edf2" font-size="13" font-weight="700">Терморезистор</text>
 <text x="158" y="324.5" fill="#9aa6b4" font-size="12" font-weight="400">измерение сопротивления</text>
 <text x="158" y="341.5" fill="#9aa6b4" font-size="12" font-weight="400">до 1 МОм</text>

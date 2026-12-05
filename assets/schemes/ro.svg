@@ -9,10 +9,10 @@
 <text x="669" y="106" fill="#9aa6b4" font-size="12">Твердотельные реле SSR</text>
 <path d="M340 260.8333333333333H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="260.8333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M340 285.1666666666667H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="285.1666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 211.33333333333334H691V208H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="211.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 230.66666666666666H695V234H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="230.66666666666666" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 283.3333333333333H681V260H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="283.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 302.6666666666667H685V286H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="302.6666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 211.33333333333334H695V208H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="211.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 230.66666666666666H703V234H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="230.66666666666666" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 283.3333333333333H687V260H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="283.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 302.6666666666667H679V286H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="302.6666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <rect x="90" y="236.5" width="250" height="73" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
 <g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="124" cy="273.0" r="11"/><path d="M116 265.0L132 281.0M132 265.0L116 281.0"/></g>
 <text x="158" y="260.0" fill="#e9edf2" font-size="13" font-weight="700">Лампа, контактор</text>
@@ -23,7 +23,7 @@
 <text x="776" y="216.5" fill="#e9edf2" font-size="13" font-weight="700">Нагреватель через SSR 0</text>
 <text x="776" y="233.5" fill="#9aa6b4" font-size="12" font-weight="400">5–500 В, до 0,18 А</text>
 <rect x="760" y="264.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
-<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="962" y="285.0" width="28" height="16"/><path d="M962 301.0L990 285.0"/></g>
+<g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="964" y="285.0" width="24" height="16"/><path d="M959 293.0H964M988 293.0H993"/></g><text x="976" y="297.0" text-anchor="middle" fill="#f2bd3a" font-size="10" font-weight="800" stroke="none">K</text>
 <text x="776" y="288.5" fill="#e9edf2" font-size="13" font-weight="700">Контактор или реле</text>
 <text x="776" y="305.5" fill="#9aa6b4" font-size="12" font-weight="400">через SSR 3</text>
 <circle cx="435" cy="156" r="4.5" fill="#2aa5e0"/>
