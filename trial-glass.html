@@ -494,6 +494,24 @@ html.gl .lensg.lp>.lens{transform:scale(1.22,1.3);background:linear-gradient(180
 html.gl .lensg.lp>.on{transform:scale(1.14)}
 html.gl #nav{gap:0}html.gl #nav a{padding:6px 8px;border-bottom:0;border-radius:999px}html.gl #nav a.on{border-color:transparent}
 @media (prefers-reduced-motion:reduce){.lens,html.gl .lensg>.on{transition:none}}
+
+.lens.hv{z-index:0;background:linear-gradient(180deg,rgba(255,255,255,.20),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.32);
+  -webkit-backdrop-filter:blur(2px) brightness(1.2) saturate(160%);backdrop-filter:blur(2px) brightness(1.2) saturate(160%);
+  box-shadow:0 2px 8px rgba(0,0,0,.22),inset 0 1px 1px rgba(255,255,255,.4)}
+html[data-eff=light] .lens.hv{background:linear-gradient(180deg,rgba(255,255,255,.85),rgba(255,255,255,.45));border-color:rgba(255,255,255,.95);box-shadow:0 2px 8px rgba(60,80,110,.22),inset 0 1px 1px #fff}
+html.gl .lensg>:not(.on):not(.lens):not(.gl-ctl){background:transparent!important;border-color:transparent!important;box-shadow:none!important}
+html.gl #nav a:hover,html.gl .csubnav a:hover{color:var(--text)}
+html.gl .btn:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .chip:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .dlrow a:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .wdl:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *){border-radius:999px!important;transition:transform .28s cubic-bezier(.3,1.5,.5,1),box-shadow .25s,background .25s,filter .25s!important;
+  -webkit-backdrop-filter:blur(6px) saturate(170%);backdrop-filter:blur(6px) saturate(170%)}
+html.gl .btn:not(.ghost):not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .chip.on:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *){background:linear-gradient(180deg,rgba(255,232,160,.96),rgba(242,189,58,.86))!important;color:#0a0c10!important;border:1px solid rgba(255,238,180,.95)!important;
+  box-shadow:0 4px 14px rgba(0,0,0,.28),inset 0 1.5px 1px rgba(255,255,255,.85),inset 0 -2px 4px rgba(190,130,0,.28)!important}
+html.gl .btn.ghost:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .chip:not(.on):not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .dlrow a:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .wdl:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *){background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.05))!important;color:var(--text)!important;border:1px solid rgba(255,255,255,.3)!important;
+  box-shadow:0 3px 10px rgba(0,0,0,.2),inset 0 1px 1px rgba(255,255,255,.35)!important}
+html.gl[data-eff=light] html.gl .btn.ghost:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .chip:not(.on):not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .dlrow a:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .wdl:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *){background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,.55))!important;border-color:rgba(255,255,255,.95)!important;box-shadow:0 3px 10px rgba(60,80,110,.2),inset 0 1px 1px #fff!important}
+html.gl .btn:hover:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .chip:hover:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .dlrow a:hover:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .wdl:hover:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *){transform:translateY(-1px) scale(1.03);filter:brightness(1.07)}
+html.gl .btn:active:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .chip:active:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .dlrow a:active:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .wdl:active:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *){transform:scale(1.08,1.14);filter:brightness(1.12) saturate(1.2);background:linear-gradient(180deg,rgba(255,240,190,.6),rgba(242,189,58,.4))!important;
+  box-shadow:0 8px 20px rgba(0,0,0,.35),inset 0 0 0 1.5px rgba(255,245,200,.95),inset 0 8px 12px rgba(255,255,255,.3)!important}
+@media (prefers-reduced-motion:reduce){html.gl .btn:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .chip:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .dlrow a:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .wdl:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *){transition:none!important}}
 .tr-flag{position:fixed;left:12px;bottom:12px;z-index:90;background:rgba(10,12,16,.85);color:#f2bd3a;border:1px solid #f2bd3a;border-radius:999px;padding:6px 12px;font:600 12px var(--mono);text-decoration:none}
 </style></head>
 <body data-role="e">
@@ -2391,14 +2409,22 @@ function place(g){var l=g._lens,on=g.querySelector(':scope>.on:not(.lens)');
   if(first)l.style.transition='none';
   l.style.left=on.offsetLeft+'px';l.style.top=on.offsetTop+'px';l.style.width=on.offsetWidth+'px';l.style.height=on.offsetHeight+'px';
   if(first){l.style.opacity='1';void l.offsetWidth;l.style.transition=''}}
+function posn(l,el,first){if(first)l.style.transition='none';
+  l.style.left=el.offsetLeft+'px';l.style.top=el.offsetTop+'px';l.style.width=el.offsetWidth+'px';l.style.height=el.offsetHeight+'px';
+  if(first){l.style.opacity='1';void l.offsetWidth;l.style.transition=''}}
 function setup(g){if(g._lens&&g.contains(g._lens))return;
   if(g.closest(SKIP))return;
   var l=document.createElement('span');l.className='lens';g.classList.add('lensg');g.insertBefore(l,g.firstChild);g._lens=l;
+  var h=document.createElement('span');h.className='lens hv';g.insertBefore(h,g.firstChild);g._hl=h;
   if(groups.indexOf(g)<0){groups.push(g);
     new MutationObserver(function(){place(g)}).observe(g,{subtree:true,attributes:true,attributeFilter:['class']});
     if(window.ResizeObserver)new ResizeObserver(function(){place(g)}).observe(g);
     g.addEventListener('pointerdown',function(e){if(e.target.closest('button,a'))g.classList.add('lp')});
-    ['pointerup','pointercancel','pointerleave'].forEach(function(ev){g.addEventListener(ev,function(){g.classList.remove('lp')})})}
+    ['pointerup','pointercancel','pointerleave'].forEach(function(ev){g.addEventListener(ev,function(){g.classList.remove('lp')})});
+    g.addEventListener('pointerover',function(e){if(e.pointerType==='touch')return;var el=e.target.closest('button,a');
+      if(!el||el.parentElement!==g||el.classList.contains('on')||el.classList.contains('gl-ctl')){g._hl.style.opacity='0';return}
+      posn(g._hl,el,g._hl.style.opacity!=='1')});
+    g.addEventListener('pointerleave',function(){g._hl.style.opacity='0'})}
   place(g)}
 function scan(){document.querySelectorAll('.seg,.csubnav .wrap,#nav').forEach(setup)}
 var tm;new MutationObserver(function(){clearTimeout(tm);tm=setTimeout(scan,50)}).observe(document.body,{childList:true,subtree:true});
