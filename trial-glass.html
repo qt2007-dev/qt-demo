@@ -475,6 +475,20 @@ html[data-eff=light] .gl-pop{background:rgba(255,255,255,.8)}
 @media (prefers-reduced-motion:reduce){.gl-sw i,.gl-pop input[type=range]::-webkit-slider-thumb{transition:none}}
 .gl-pop small{display:block;margin-top:8px;color:var(--mute);line-height:1.35}
 #glBtn{font-size:13px}
+
+.lens{position:absolute;left:0;top:0;width:0;height:0;border-radius:999px;pointer-events:none;z-index:0;opacity:0;
+  background:linear-gradient(180deg,rgba(255,228,150,.96),rgba(242,189,58,.88));
+  box-shadow:0 2px 8px rgba(0,0,0,.3),inset 0 1px 1px rgba(255,255,255,.9),inset 0 -2px 5px rgba(150,100,0,.25);
+  transition:left .38s cubic-bezier(.3,1.35,.5,1),top .38s cubic-bezier(.3,1.35,.5,1),width .38s cubic-bezier(.3,1.35,.5,1),height .38s cubic-bezier(.3,1.35,.5,1),transform .22s,background .22s}
+.lens.show{opacity:1}.lens.nt{transition:none}
+html:not(.gl) .lens{display:none}
+.lensg{position:relative}
+.lensg>button,.lensg>a,.lensg>.gl-ctl{position:relative;z-index:1}
+html.gl .lensg>.on{background:transparent!important;border-color:transparent!important;box-shadow:none!important;color:#0a0c10!important;transition:transform .22s}
+html.gl .lensg.lp>.lens{transform:scale(1.16);background:linear-gradient(180deg,rgba(255,236,180,.62),rgba(242,189,58,.5));
+  box-shadow:0 6px 18px rgba(0,0,0,.35),inset 0 0 0 1.5px rgba(255,255,255,.9),inset 0 9px 12px rgba(255,255,255,.35)}
+html.gl .lensg.lp>.on{transform:scale(1.1)}
+@media (prefers-reduced-motion:reduce){.lens,html.gl .lensg>.on{transition:none}}
 .tr-flag{position:fixed;left:12px;bottom:12px;z-index:90;background:rgba(10,12,16,.85);color:#f2bd3a;border:1px solid #f2bd3a;border-radius:999px;padding:6px 12px;font:600 12px var(--mono);text-decoration:none}
 </style></head>
 <body data-role="e">
@@ -2361,6 +2375,28 @@ wrap.querySelector('#glR').addEventListener('input',function(e){st.s=+e.target.v
 wrap.querySelector('#glOn').addEventListener('click',function(){st.on=!st.on;apply();save()});
 if(rt&&rt.addEventListener)rt.addEventListener('change',function(){if(!st.set){st.on=!sysSolid();apply()}});
 apply();
+
+var SKIP='.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw';
+var groups=[];
+function place(g){var l=g._lens,on=g.querySelector(':scope>.on:not(.lens)');
+  if(!l)return;if(!on||!on.offsetWidth){l.style.opacity='0';return}
+  var first=l.style.opacity!=='1';
+  if(first)l.style.transition='none';
+  l.style.left=on.offsetLeft+'px';l.style.top=on.offsetTop+'px';l.style.width=on.offsetWidth+'px';l.style.height=on.offsetHeight+'px';
+  if(first){l.style.opacity='1';void l.offsetWidth;l.style.transition=''}}
+function setup(g){if(g._lens&&g.contains(g._lens))return;
+  if(g.closest(SKIP))return;
+  var l=document.createElement('span');l.className='lens';g.classList.add('lensg');g.insertBefore(l,g.firstChild);g._lens=l;
+  if(groups.indexOf(g)<0){groups.push(g);
+    new MutationObserver(function(){place(g)}).observe(g,{subtree:true,attributes:true,attributeFilter:['class']});
+    if(window.ResizeObserver)new ResizeObserver(function(){place(g)}).observe(g);
+    g.addEventListener('pointerdown',function(e){if(e.target.closest('button,a'))g.classList.add('lp')});
+    ['pointerup','pointercancel','pointerleave'].forEach(function(ev){g.addEventListener(ev,function(){g.classList.remove('lp')})})}
+  place(g)}
+function scan(){document.querySelectorAll('.seg,.csubnav .wrap').forEach(setup)}
+var tm;new MutationObserver(function(){clearTimeout(tm);tm=setTimeout(scan,50)}).observe(document.body,{childList:true,subtree:true});
+scan();addEventListener('resize',function(){groups.forEach(place)});addEventListener('hashchange',function(){setTimeout(function(){groups.forEach(place)},120)});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){groups.forEach(place)});
 var a=document.createElement('a');a.className='tr-flag';a.textContent='Пробная версия: стекло. К рабочей';
 function lnk(){a.href='index.html'+location.hash}lnk();addEventListener('hashchange',lnk);document.body.appendChild(a);
 })();
