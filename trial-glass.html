@@ -473,7 +473,7 @@ html[data-eff=light] .gl-pop{background:rgba(255,255,255,.8)}
 @media (prefers-reduced-motion:reduce){.gl-sw i,.gl-pop input[type=range]::-webkit-slider-thumb{transition:none}}
 .gl-pop small{display:block;margin-top:8px;color:var(--mute);line-height:1.35}
 #glBtn{font-size:13px;border:0;background:transparent;color:var(--text);cursor:pointer;padding:7px 10px;border-radius:999px;display:inline-flex;align-items:center}
-.gl-tools{margin-left:8px}
+
 
 .lens{position:absolute;left:0;top:0;width:0;height:0;border-radius:999px;pointer-events:none;z-index:0;opacity:0;
   background:linear-gradient(180deg,rgba(255,236,170,.38),rgba(242,189,58,.22) 55%,rgba(242,189,58,.30));
@@ -502,7 +502,7 @@ html.gl #nav{gap:0}html.gl #nav a{padding:6px 8px;border-bottom:0;border-radius:
   <nav aria-label="Разделы" id="nav">
     <a href="#dev" data-p="dev">Разработка электроники</a><a href="#ctrl" data-p="ctrl">Контроллер QT-BoX</a><a href="#micro" data-p="micro">Микроэлектроника</a><a href="#rnd" data-p="rnd">НИОКР</a><a href="#about" data-p="about">О компании</a><a href="#req" data-p="req" style="color:var(--gold);font-weight:700">Запрос</a>
   </nav>
-  <div class="seg" role="group" aria-label="Режим"><button id="rEng" class="on">Я инженер</button><button id="rMgr">Я руководитель</button><button id="thBtn" class="thbtn" type="button" aria-label="Тема оформления"></button></div>
+  <div class="seg" role="group" aria-label="Режим"><button id="rEng" class="on">Я инженер</button><button id="rMgr">Я руководитель</button></div><div class="seg tools" role="group" aria-label="Оформление"><button id="thBtn" class="thbtn" type="button" aria-label="Тема оформления"></button></div>
 </div></header>
 
 <div id="legend" class="legend"><div class="wrap"><span><span class="sw"></span> Жёлтые пунктирные блоки показывают, чего в прототипе пока не хватает и что нужно от вас. На боевом сайте их не будет.</span><button id="lgx" type="button" aria-label="Закрыть подсказку">Скрыть</button></div></div>
@@ -2371,8 +2371,9 @@ wrap.innerHTML='<button id="glBtn" type="button" aria-haspopup="true" aria-expan
  '<input id="glR" type="range" min="0" max="90" step="5">'+
  '<div class="row"><span id="glOnL" style="font-weight:600">Стеклянные панели</span><button id="glOn" class="gl-sw" type="button" role="switch" aria-checked="true" aria-labelledby="glOnL"><i></i></button></div>'+
  '<small>Если в системе включено «Уменьшить прозрачность», панели по умолчанию сплошные.</small></div>';
-var tools=document.createElement('div');tools.className='seg gl-tools';tools.setAttribute('role','group');tools.setAttribute('aria-label','Оформление');
-if(seg){seg.after(tools);if(th)tools.appendChild(th);tools.appendChild(wrap)}else{document.querySelector('.hd').appendChild(wrap)}
+var tools=th&&th.parentElement.classList.contains('tools')?th.parentElement:null;
+if(!tools&&seg){tools=document.createElement('div');tools.className='seg tools gl-tools';seg.after(tools);if(th)tools.appendChild(th)}
+(tools||document.querySelector('.hd')).appendChild(wrap);
 var b=wrap.querySelector('#glBtn'),pop=wrap.querySelector('#glPop');document.body.appendChild(pop);
 b.addEventListener('click',function(e){e.stopPropagation();pop.hidden=!pop.hidden;b.setAttribute('aria-expanded',String(!pop.hidden))});
 document.addEventListener('click',function(e){if(!wrap.contains(e.target)&&!pop.contains(e.target)){pop.hidden=true;b.setAttribute('aria-expanded','false')}});
