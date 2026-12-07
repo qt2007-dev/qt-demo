@@ -451,7 +451,28 @@ html[data-eff=light] .gl-pop{background:rgba(255,255,255,.8)}
 .gl-pop[hidden]{display:none}
 .gl-pop label{display:flex;justify-content:space-between;margin-bottom:8px;font-weight:700}
 .gl-pop input[type=range]{width:100%;accent-color:var(--gold)}
-.gl-pop .row{display:flex;gap:8px;align-items:center;margin-top:10px}
+.gl-pop .row{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:12px}
+.gl-sw{position:relative;flex:none;width:58px;height:34px;border-radius:999px;border:1px solid rgba(255,255,255,.18);padding:0;cursor:pointer;
+  background:rgba(120,130,145,.45);transition:background .25s}
+.gl-sw[aria-checked=true]{background:var(--gold)}
+.gl-sw i{position:absolute;top:50%;left:3px;width:36px;height:26px;margin-top:-13px;border-radius:999px;
+  background:rgba(255,255,255,.92);box-shadow:0 2px 6px rgba(0,0,0,.35),inset 0 1px 1px #fff,inset 0 -2px 4px rgba(0,0,0,.12);
+  transition:left .28s cubic-bezier(.3,1.4,.5,1),width .2s,background .2s,transform .2s}
+.gl-sw[aria-checked=true] i{left:19px}
+.gl-sw:active i{width:46px;background:rgba(255,255,255,.55);transform:scale(1.12);
+  -webkit-backdrop-filter:blur(1px) brightness(1.15) saturate(180%);backdrop-filter:blur(1px) brightness(1.15) saturate(180%);
+  box-shadow:0 4px 14px rgba(0,0,0,.35),inset 0 0 0 1.5px rgba(255,255,255,.9),inset 0 8px 10px rgba(255,255,255,.35)}
+.gl-sw[aria-checked=true]:active i{left:9px}
+.gl-sw:focus-visible,.gl-pop input[type=range]:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.gl-pop input[type=range]{-webkit-appearance:none;appearance:none;height:34px;background:transparent;margin:0}
+.gl-pop input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:99px;background:rgba(120,130,145,.5)}
+.gl-pop input[type=range]::-moz-range-track{height:6px;border-radius:99px;background:rgba(120,130,145,.5)}
+.gl-pop input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:36px;height:26px;margin-top:-10px;border-radius:999px;border:0;
+  background:rgba(255,255,255,.92);box-shadow:0 2px 6px rgba(0,0,0,.35),inset 0 1px 1px #fff,inset 0 -2px 4px rgba(0,0,0,.12);transition:transform .2s,background .2s}
+.gl-pop input[type=range]::-moz-range-thumb{width:36px;height:26px;border-radius:999px;border:0;background:rgba(255,255,255,.92);box-shadow:0 2px 6px rgba(0,0,0,.35),inset 0 1px 1px #fff}
+.gl-pop input[type=range]:active::-webkit-slider-thumb{transform:scale(1.25);background:rgba(255,255,255,.55);
+  box-shadow:0 4px 14px rgba(0,0,0,.35),inset 0 0 0 1.5px rgba(255,255,255,.9),inset 0 8px 10px rgba(255,255,255,.35)}
+@media (prefers-reduced-motion:reduce){.gl-sw i,.gl-pop input[type=range]::-webkit-slider-thumb{transition:none}}
 .gl-pop small{display:block;margin-top:8px;color:var(--mute);line-height:1.35}
 #glBtn{font-size:13px}
 .tr-flag{position:fixed;left:12px;bottom:12px;z-index:90;background:rgba(10,12,16,.85);color:#f2bd3a;border:1px solid #f2bd3a;border-radius:999px;padding:6px 12px;font:600 12px var(--mono);text-decoration:none}
@@ -2322,14 +2343,14 @@ function sysSolid(){return !!(rt&&rt.matches)||!!(window.matchMedia&&matchMedia(
 if(!st.set&&sysSolid()){st.on=false}
 function apply(){H.classList.toggle('gl',st.on);H.style.setProperty('--gs',st.s);
   var r=document.getElementById('glR'),o=document.getElementById('glV'),c=document.getElementById('glOn');
-  if(r){r.value=st.s;r.disabled=!st.on}if(o)o.textContent=st.s+'%';if(c)c.checked=st.on}
+  if(r){r.value=st.s;r.disabled=!st.on}if(o)o.textContent=st.s+'%';if(c)c.setAttribute('aria-checked',String(st.on))}
 function save(){st.set=true;try{localStorage.setItem(KEY,JSON.stringify({on:st.on,s:st.s}))}catch(e){}}
 var seg=document.querySelector('.hd .seg'),th=document.getElementById('thBtn');
 var wrap=document.createElement('span');wrap.className='gl-ctl';
 wrap.innerHTML='<button id="glBtn" type="button" aria-haspopup="true" aria-expanded="false">Стекло</button>'+
  '<div class="gl-pop" id="glPop" hidden><label for="glR"><span>Прозрачность</span><span id="glV"></span></label>'+
  '<input id="glR" type="range" min="0" max="90" step="5">'+
- '<div class="row"><input id="glOn" type="checkbox"><label for="glOn" style="margin:0;font-weight:600">Стеклянные панели</label></div>'+
+ '<div class="row"><span id="glOnL" style="font-weight:600">Стеклянные панели</span><button id="glOn" class="gl-sw" type="button" role="switch" aria-checked="true" aria-labelledby="glOnL"><i></i></button></div>'+
  '<small>Если в системе включено «Уменьшить прозрачность», панели по умолчанию сплошные.</small></div>';
 (seg||document.querySelector('.hd')).appendChild(wrap);
 var b=wrap.querySelector('#glBtn'),pop=wrap.querySelector('#glPop');
@@ -2337,7 +2358,7 @@ b.addEventListener('click',function(e){e.stopPropagation();pop.hidden=!pop.hidde
 document.addEventListener('click',function(e){if(!wrap.contains(e.target)){pop.hidden=true;b.setAttribute('aria-expanded','false')}});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){pop.hidden=true}});
 wrap.querySelector('#glR').addEventListener('input',function(e){st.s=+e.target.value;apply();save()});
-wrap.querySelector('#glOn').addEventListener('change',function(e){st.on=e.target.checked;apply();save()});
+wrap.querySelector('#glOn').addEventListener('click',function(){st.on=!st.on;apply();save()});
 if(rt&&rt.addEventListener)rt.addEventListener('change',function(){if(!st.set){st.on=!sysSolid();apply()}});
 apply();
 var a=document.createElement('a');a.className='tr-flag';a.textContent='Пробная версия: стекло. К рабочей';
