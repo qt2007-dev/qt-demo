@@ -486,6 +486,7 @@ html.gl .lensg>.on{background:transparent!important;border-color:transparent!imp
 html.gl .lensg.lp>.lens{transform:scale(1.16);background:linear-gradient(180deg,rgba(255,236,180,.62),rgba(242,189,58,.5));
   box-shadow:0 6px 18px rgba(0,0,0,.35),inset 0 0 0 1.5px rgba(255,255,255,.9),inset 0 9px 12px rgba(255,255,255,.35)}
 html.gl .lensg.lp>.on{transform:scale(1.1)}
+html.gl #nav{gap:0}html.gl #nav a{padding:6px 9px;border-bottom:0;border-radius:999px}html.gl #nav a.on{border-color:transparent}
 @media (prefers-reduced-motion:reduce){.lens,html.gl .lensg>.on{transition:none}}
 .tr-flag{position:fixed;left:12px;bottom:12px;z-index:90;background:rgba(10,12,16,.85);color:#f2bd3a;border:1px solid #f2bd3a;border-radius:999px;padding:6px 12px;font:600 12px var(--mono);text-decoration:none}
 </style></head>
@@ -2391,7 +2392,7 @@ function setup(g){if(g._lens&&g.contains(g._lens))return;
     g.addEventListener('pointerdown',function(e){if(e.target.closest('button,a'))g.classList.add('lp')});
     ['pointerup','pointercancel','pointerleave'].forEach(function(ev){g.addEventListener(ev,function(){g.classList.remove('lp')})})}
   place(g)}
-function scan(){document.querySelectorAll('.seg,.csubnav .wrap').forEach(setup)}
+function scan(){document.querySelectorAll('.seg,.csubnav .wrap,#nav').forEach(setup)}
 var tm;new MutationObserver(function(){clearTimeout(tm);tm=setTimeout(scan,50)}).observe(document.body,{childList:true,subtree:true});
 scan();addEventListener('resize',function(){groups.forEach(place)});addEventListener('hashchange',function(){setTimeout(function(){groups.forEach(place)},120)});
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){groups.forEach(place)});
