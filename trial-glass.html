@@ -429,12 +429,10 @@ dialog#prDlg .cta{display:flex;gap:10px;margin-top:14px}
 html{--gs:45}
 html.gl{--ga:calc(1 - var(--gs) * .0085);--gtint:15,22,29;--gedge:255,255,255;--gea:.16;--gshadow:0,0,0}
 html.gl[data-eff=light]{--gtint:255,255,255;--gedge:255,255,255;--gea:.85;--gshadow:40,60,90}
-html.gl body::before{background:linear-gradient(rgba(7,9,12,.55),rgba(7,9,12,.55)),url(assets/img/texture.jpg) center/cover}
-html.gl[data-eff=light] body::before{background:linear-gradient(rgba(244,246,249,.6),rgba(244,246,249,.6)),url(assets/img/texture.jpg) center/cover}
 html.gl body::after{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;
-  background:radial-gradient(40vw 40vw at 12% 18%,rgba(242,189,58,.22),transparent 70%),
-             radial-gradient(45vw 45vw at 88% 40%,rgba(42,165,224,.22),transparent 70%),
-             radial-gradient(35vw 35vw at 40% 95%,rgba(242,189,58,.14),transparent 70%)}
+  background:radial-gradient(40vw 40vw at 12% 18%,rgba(242,189,58,.12),transparent 70%),
+             radial-gradient(45vw 45vw at 88% 40%,rgba(42,165,224,.12),transparent 70%),
+             radial-gradient(35vw 35vw at 40% 95%,rgba(242,189,58,.08),transparent 70%)}
 html.gl header,html.gl .csubnav:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .card:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .aihl:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .cmp:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl details:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .steps:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .cr:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .pricebar:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl dialog#prDlg:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .hd .seg:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *),html.gl .mswrap .seg:not(:is(.scada,.fxv,.nrd,.oplv,#sbrView,.hav,.aldw) *){background:rgba(var(--gtint),var(--ga))!important;
   -webkit-backdrop-filter:blur(var(--gb,18px)) saturate(170%)!important;backdrop-filter:blur(var(--gb,18px)) saturate(170%)!important;
   border-color:rgba(var(--gedge),var(--gea))!important;
