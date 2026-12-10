@@ -458,6 +458,17 @@ html[data-eff=light] .prz-t tbody tr.best td{background:rgba(242,189,58,.16)}
 .prz-cols th.bestc{background:#f2bd3a;color:#1a1405!important;border-bottom:0}.prz-cols th.bestc .prz-best{display:block;margin:4px 0 0;background:#1a1405;color:#f2bd3a;width:max-content}
 html[data-eff=light] .prz-cols td[data-m=p]{background:rgba(242,189,58,.16)}
 .prz-cols th.bestc::after{content:"Оптимальный выбор";display:block;margin:4px 0 0;width:max-content;padding:2px 10px;border-radius:999px;background:#1a1405;color:#f2bd3a;font:700 11.5px var(--display)}
+/* ---------- Legal dialog and cookie notice ---------- */
+#legalDlg{width:min(760px,92vw);max-height:86vh;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--text)}
+#legalDlg::backdrop{background:rgba(0,0,0,.6)}
+#legalDlg .lh{display:flex;justify-content:flex-end;padding:10px 12px 0}
+#legalDlg .lb{padding:0 24px 24px;overflow:auto;max-height:calc(86vh - 56px);text-align:left}
+#legalDlg p{margin:0 0 10px}#legalDlg h1{font-size:24px;line-height:1.2;margin:0 0 8px}#legalDlg h2{font-size:17px;margin:22px 0 6px}#legalDlg p,#legalDlg li{font-size:14.5px;line-height:1.6;text-align:left;hyphens:manual}
+#ckBar{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:880px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--panel);box-shadow:0 8px 30px rgba(0,0,0,.35)}
+#ckBar[hidden]{display:none}
+#ckBar p{flex:1 1 360px;margin:0;font-size:13.5px;line-height:1.5;text-align:left;hyphens:manual}
+#ckBar .btns{display:flex;flex-wrap:wrap;gap:8px}
+#ckBar .btn{padding:9px 16px;font-size:14px}
 /* ---------- Prizma product page ---------- */
 .przhead .wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:24px 44px;align-items:center}
 .przhead h1{max-width:none}.przhead p{text-align:left;hyphens:manual;-webkit-hyphens:manual}
@@ -511,7 +522,20 @@ html[data-eff=light] .prz-cols td[data-m=p]{background:rgba(242,189,58,.16)}
 .przhome{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:26px;align-items:center;margin-top:16px;min-height:0}
 .przhome .przt{display:flex;flex-direction:column;align-items:flex-start;gap:10px}.przhome h3{font-size:22px}.przhome .p{margin-top:4px}
 .przhome .prz-st{margin-left:0;font-size:11.5px}
-@media (max-width:980px){.przhead .wrap{grid-template-columns:1fr}.prz-fan{justify-self:start;max-width:none}.przhome{grid-template-columns:1fr}}
+.prz-figs{justify-self:end;width:100%;max-width:540px}
+.prz-figs .prz-fan{justify-self:auto;max-width:none}
+.prz-fan[hidden]{display:none}
+.prz-fan .base{fill:var(--panel);stroke:var(--line);stroke-width:1.5}
+.prz-fan .inb{stroke:var(--gold);stroke-width:2;fill:none;opacity:.55}
+.prz-fan .gl{stroke:var(--gold);stroke-width:2.5;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.prz-fan .gl.in{stroke:var(--text);opacity:.9}
+.prz-fan .glb{stroke:var(--line);stroke-width:1;fill:none}
+.prz-var{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px;font:12px var(--mono);color:var(--mute)}
+.prz-var button{font:600 12.5px var(--display);color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer}
+.prz-var button.on{border-color:var(--gold);color:var(--gold)}
+.prz-var button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+html[data-eff=light] .prz-fan .base{fill:#fff}html[data-eff=light] .prz-fan .gl{stroke:#b07a00}html[data-eff=light] .prz-fan .gl.in{stroke:#1b2230}html[data-eff=light] .prz-fan .inb{stroke:#b07a00}html[data-eff=light] .prz-var button.on{color:#8a5a00;border-color:#b07a00}
+@media (max-width:980px){.przhead .wrap{grid-template-columns:1fr}.prz-figs{justify-self:start;max-width:none}.przhome{grid-template-columns:1fr}}
 @media (max-width:900px){.arch{display:flex;flex-direction:column;gap:0;padding:16px 14px}.arch .cn{flex-direction:row;height:26px;gap:0}.arch .cn .ar:not(:first-child){display:none}.arch .cn .ar{transform:rotate(90deg)}.arch .sync,.arch .lg{margin-top:12px}.arch .lg{flex-direction:row;flex-wrap:wrap;gap:6px 18px}}
 @media (max-width:620px){#przChart{display:none}.prz-t tbody tr.on{background:rgba(242,189,58,.12);box-shadow:inset 3px 0 0 var(--gold)}.prz-t tbody tr.on td,.prz-t tbody tr.on td:first-child{background:transparent;box-shadow:none}.prz-st{margin-left:0;margin-top:8px}.prz-fan li span{font-size:12px;padding:5px 10px}.prz-fan svg{height:276px}}
 html[data-eff=light] .prz-fan .pr{fill:rgba(242,189,58,.18);stroke:#b07a00}html[data-eff=light] .prz-st{color:#8a5a00;border-color:#b07a00}html[data-eff=light] .prz-st::before{background:#b07a00}
@@ -551,11 +575,12 @@ html[data-eff=light] .prz-chart .pt rect{fill:#c58a00}html[data-eff=light] .prz-
   <div class="card mcard" data-set="m"><h3>Режим «руководитель»</h3><p>Показываем решения и условия по всем направлениям: сроки, модели сотрудничества и права на ИС в разработке; выгоды контроллера и его сравнение с другими промышленными контроллерами; что поставляем для микроэлектроники; как обсуждаем НИОКР.</p><p class="mlk"><span class="mh">Открыть в этом режиме:</span><a href="#dev">Разработка электроники</a><a href="#ctrl">Контроллер QT-BoX</a><a href="#prizma">Приборы «Призма»</a><a href="#micro">Микроэлектроника</a><a href="#rnd">НИОКР</a></p></div>
 </div></div></section>
 <section style="padding-top:0"><div class="wrap">
-  <h2>Нам доверяют</h2>
+  <h2>Наши заказчики</h2>
   <div class="g6">
-    <div class="card" style="text-align:center;padding:16px">ГК АйТи</div><div class="card" style="text-align:center;padding:16px">КЭМЗ</div><div class="card" style="text-align:center;padding:16px">ЛЕД-Эффект</div><div class="card" style="text-align:center;padding:16px">X5 Group</div><div class="card" style="text-align:center;padding:16px">Selgros</div><div class="card" style="text-align:center;padding:16px">ISBC</div><div class="card" style="text-align:center;padding:16px">Яндекс.Такси</div><div class="card" style="text-align:center;padding:16px">Микрон</div><div class="card" style="text-align:center;padding:16px">Спринт</div><div class="card" style="text-align:center;padding:16px">ОЭК</div><div class="card" style="text-align:center;padding:16px">ПепсиКо</div><div class="card" style="text-align:center;padding:16px">Световые технологии</div>
+    <div class="card" style="text-align:center;padding:16px;display:flex;align-items:center;justify-content:center;min-height:64px">Айвок</div><div class="card" style="text-align:center;padding:16px;display:flex;align-items:center;justify-content:center;min-height:64px">АйТи Умный город</div><div class="card" style="text-align:center;padding:16px;display:flex;align-items:center;justify-content:center;min-height:64px">ЛЕД-Эффект</div><div class="card" style="text-align:center;padding:16px;display:flex;align-items:center;justify-content:center;min-height:64px">ДЕУС (Световые технологии)</div><div class="card" style="text-align:center;padding:16px;display:flex;align-items:center;justify-content:center;min-height:64px">Микрон</div><div class="card" style="text-align:center;padding:16px;display:flex;align-items:center;justify-content:center;min-height:64px">Смартком</div>
   </div>
-  <div class="need"><b>Нужно от вас:</b> подтвердить список и дать логотипы с разрешением на публикацию. Яндекс.Такси, Микрон, Спринт и ОЭК добавлены из презентаций проекта. ПепсиКо и «Световые технологии» добавлены временно, по вашей просьбе. Не забыть решить до публикации, кого из них показывать.</div>
+  <p style="margin:12px 0 0;color:var(--mute)">и другие.</p>
+  <div class="need"><b>Нужно от вас:</b> прислать логотипы заказчиков (лучше SVG) и подтвердить разрешение на публикацию, особенно по «Айвок». Пока показаны названиями.</div>
 </div></section>
 <section><div class="wrap">
   <h2>Чем мы занимаемся</h2>
@@ -1532,7 +1557,7 @@ document.addEventListener('visibilitychange',run);
     <p style="font-size:15px">Линейка находится в разработке: характеристики и цены на странице ориентировочные.</p>
     <div class="cta"><a class="btn" href="#req" data-kind="prizma">Запросить описание</a><a class="btn ghost" data-r="m" href="#prizma" data-scroll="prz-m-line">Линейка и цены</a><a class="btn ghost" data-r="e" href="#prizma" data-scroll="prz-e-arch">Архитектура</a></div>
   </div>
-  <div class="prz-fan" aria-hidden="true"><svg viewBox="0 0 300 276" preserveAspectRatio="none" focusable="false"><path class="beam" d="M0 138 L96 138" vector-effect="non-scaling-stroke"/><path class="pr" d="M96 82 L96 194 L172 138 Z" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:1.00" d="M172 138 L300 23" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.90" d="M172 138 L300 69" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.80" d="M172 138 L300 115" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.70" d="M172 138 L300 161" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.60" d="M172 138 L300 207" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.50" d="M172 138 L300 253" vector-effect="non-scaling-stroke"/></svg><ul><li><span>Осциллограф</span></li><li><span>Спектроанализатор</span></li><li><span>Генератор сигналов</span></li><li><span>Анализатор АЧХ</span></li><li><span>Источник-измеритель (SMU)</span></li><li><span>ПИД-регулятор</span></li></ul><div class="cap">и ещё 20+ приборов из библиотеки</div></div>
+  <div class="prz-figs"><div class="prz-fan" data-v="1" aria-hidden="true"><svg viewBox="0 0 300 276" preserveAspectRatio="none" focusable="false"><path class="beam" d="M0 138 L96 138" vector-effect="non-scaling-stroke"/><path class="pr" d="M96 82 L96 194 L172 138 Z" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:1.00" d="M172 138 L300 23" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.90" d="M172 138 L300 69" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.80" d="M172 138 L300 115" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.70" d="M172 138 L300 161" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.60" d="M172 138 L300 207" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.50" d="M172 138 L300 253" vector-effect="non-scaling-stroke"/></svg><ul><li><span>Осциллограф</span></li><li><span>Спектроанализатор</span></li><li><span>Генератор сигналов</span></li><li><span>Анализатор АЧХ</span></li><li><span>Источник-измеритель (SMU)</span></li><li><span>ПИД-регулятор</span></li></ul><div class="cap">и ещё 20+ приборов из библиотеки</div></div><div class="prz-fan" data-v="2" hidden aria-hidden="true"><svg viewBox="0 0 300 276" preserveAspectRatio="none" focusable="false"><rect class="base" x="36" y="242" width="172" height="9" rx="2" vector-effect="non-scaling-stroke"/><rect class="base" x="50" y="232" width="144" height="10" rx="2" vector-effect="non-scaling-stroke"/><path class="beam" d="M0 186 L88 186" vector-effect="non-scaling-stroke"/><path class="pr" d="M62 232 L122 128 L182 232 Z" vector-effect="non-scaling-stroke"/><path class="inb" d="M88 186 L146 170" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:1.00" d="M146 170 L300 23" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.90" d="M146 170 L300 69" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.80" d="M146 170 L300 115" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.70" d="M146 170 L300 161" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.60" d="M146 170 L300 207" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.50" d="M146 170 L300 253" vector-effect="non-scaling-stroke"/></svg><ul><li><span>Осциллограф</span></li><li><span>Спектроанализатор</span></li><li><span>Генератор сигналов</span></li><li><span>Анализатор АЧХ</span></li><li><span>Источник-измеритель (SMU)</span></li><li><span>ПИД-регулятор</span></li></ul><div class="cap">и ещё 20+ приборов из библиотеки</div></div><div class="prz-fan" data-v="3" hidden aria-hidden="true"><svg viewBox="0 0 300 276" preserveAspectRatio="none" focusable="false"><path class="gl in" d="M0 138 L0.0 138.0 L2.0 133.1 L4.0 129.1 L6.0 126.6 L8.0 126.1 L10.0 127.6 L12.0 130.9 L14.0 135.5 L16.0 140.5 L18.0 145.1 L20.0 148.4 L22.0 149.9 L24.0 149.4 L26.0 146.9 L28.0 142.9 L30.0 138.0 L32.0 133.1 L34.0 129.1 L36.0 126.6 L38.0 126.1 L40.0 127.6 L42.0 130.9 L44.0 135.5 L46.0 140.5 L48.0 145.1 L50.0 148.4 L52.0 149.9 L54.0 149.4 L56.0 146.9 L58.0 142.9 L60.0 138.0" vector-effect="non-scaling-stroke"/><path class="beam" d="M60 138 L72 138" vector-effect="non-scaling-stroke"/><path class="pr" d="M72 92 L72 184 L118 138 Z" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:1.00" d="M118 138 L170 23" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.90" d="M118 138 L170 69" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.80" d="M118 138 L170 115" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.70" d="M118 138 L170 161" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.60" d="M118 138 L170 207" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.50" d="M118 138 L170 253" vector-effect="non-scaling-stroke"/><path class="glb" d="M178 34 L292 34" vector-effect="non-scaling-stroke"/><path class="glb" d="M178 80 L292 80" vector-effect="non-scaling-stroke"/><path class="glb" d="M178 126 L292 126" vector-effect="non-scaling-stroke"/><path class="glb" d="M178 172 L292 172" vector-effect="non-scaling-stroke"/><path class="glb" d="M178 218 L292 218" vector-effect="non-scaling-stroke"/><path class="glb" d="M178 264 L292 264" vector-effect="non-scaling-stroke"/><path class="gl" d="M178.0 23.0 L180.8 20.2 L183.7 17.7 L186.6 15.7 L189.4 14.4 L192.2 14.0 L195.1 14.4 L197.9 15.7 L200.8 17.7 L203.7 20.2 L206.5 23.0 L209.3 25.8 L212.2 28.3 L215.1 30.3 L217.9 31.6 L220.8 32.0 L223.6 31.6 L226.4 30.3 L229.3 28.3 L232.2 25.8 L235.0 23.0 L237.8 20.2 L240.7 17.7 L243.6 15.7 L246.4 14.4 L249.2 14.0 L252.1 14.4 L254.9 15.7 L257.8 17.7 L260.6 20.2 L263.5 23.0 L266.4 25.8 L269.2 28.3 L272.1 30.3 L274.9 31.6 L277.8 32.0 L280.6 31.6 L283.4 30.3 L286.3 28.3 L289.1 25.8 L292.0 23.0" vector-effect="non-scaling-stroke"/><path class="gl" d="M182.0 80.0 L182.0 74.0 M196.5 80.0 L196.5 61.0 M211.0 80.0 L211.0 71.0 M225.5 80.0 L225.5 65.0 M240.0 80.0 L240.0 73.0 M254.5 80.0 L254.5 68.0 M269.0 80.0 L269.0 75.0 M283.5 80.0 L283.5 71.0" vector-effect="non-scaling-stroke"/><path class="gl" d="M178.0 123.0 L178.0 107.0 L192.2 107.0 L192.2 123.0 L206.5 123.0 L206.5 107.0 L220.8 107.0 L220.8 123.0 L235.0 123.0 L235.0 107.0 L249.2 107.0 L249.2 123.0 L263.5 123.0 L263.5 107.0 L277.8 107.0 L277.8 123.0 L292.0 123.0" vector-effect="non-scaling-stroke"/><path class="gl" d="M178.0 153.0 L180.8 153.0 L183.7 153.0 L186.6 153.0 L189.4 153.0 L192.2 153.0 L195.1 153.0 L197.9 153.0 L200.8 153.0 L203.7 153.0 L206.5 153.0 L209.3 153.0 L212.2 153.0 L215.1 153.0 L217.9 153.0 L220.8 153.4 L223.6 153.9 L226.4 154.5 L229.3 155.1 L232.2 155.8 L235.0 156.5 L237.8 157.2 L240.7 157.9 L243.6 158.7 L246.4 159.4 L249.2 160.2 L252.1 161.0 L254.9 161.8 L257.8 162.6 L260.6 163.5 L263.5 164.3 L266.4 165.2 L269.2 166.0 L272.1 166.9 L274.9 167.8 L277.8 168.7 L280.6 169.6 L283.4 170.5 L286.3 171.4 L289.1 172.3 L292.0 173.3" vector-effect="non-scaling-stroke"/><path class="gl" d="M178.0 216.0 L180.8 216.0 L183.7 216.0 L186.6 216.0 L189.4 216.0 L192.2 216.0 L195.1 216.0 L197.9 216.0 L200.8 216.0 L203.7 216.0 L206.5 216.0 L209.3 215.9 L212.2 215.8 L215.1 215.7 L217.9 215.6 L220.8 215.4 L223.6 215.3 L226.4 215.1 L229.3 214.9 L232.2 214.7 L235.0 214.4 L237.8 214.2 L240.7 213.9 L243.6 213.5 L246.4 213.2 L249.2 212.7 L252.1 212.3 L254.9 211.8 L257.8 211.2 L260.6 210.6 L263.5 209.9 L266.4 209.1 L269.2 208.3 L272.1 207.3 L274.9 206.3 L277.8 205.1 L280.6 203.8 L283.4 202.4 L286.3 200.8 L289.1 199.0 L292.0 197.0" vector-effect="non-scaling-stroke"/><path class="gl" d="M178.0 262.0 L180.8 262.0 L183.7 262.0 L186.6 262.0 L189.4 260.1 L192.2 256.1 L195.1 252.0 L197.9 248.7 L200.8 246.6 L203.7 245.7 L206.5 245.8 L209.3 246.5 L212.2 247.4 L215.1 248.4 L217.9 249.1 L220.8 249.6 L223.6 249.8 L226.4 249.7 L229.3 249.6 L232.2 249.3 L235.0 249.1 L237.8 249.0 L240.7 248.9 L243.6 248.8 L246.4 248.8 L249.2 248.9 L252.1 248.9 L254.9 249.0 L257.8 249.0 L260.6 249.0 L263.5 249.0 L266.4 249.0 L269.2 249.0 L272.1 249.0 L274.9 249.0 L277.8 249.0 L280.6 249.0 L283.4 249.0 L286.3 249.0 L289.1 249.0 L292.0 249.0" vector-effect="non-scaling-stroke"/></svg><ul><li><span>Осциллограф</span></li><li><span>Спектроанализатор</span></li><li><span>Генератор сигналов</span></li><li><span>Анализатор АЧХ</span></li><li><span>Источник-измеритель (SMU)</span></li><li><span>ПИД-регулятор</span></li></ul><div class="cap">и ещё 20+ приборов из библиотеки</div></div><div class="prz-var" role="group" aria-label="Вариант эмблемы (временно, для выбора)"><span>Эмблема, на выбор:</span><button type="button" class="on" data-v="1" aria-pressed="true">Вариант 1</button><button type="button" data-v="2" aria-pressed="false">Вариант 2</button><button type="button" data-v="3" aria-pressed="false">Вариант 3</button></div></div>
 </div></div>
 
 <!-- руководитель -->
@@ -1543,7 +1568,7 @@ document.addEventListener('visibilitychange',run);
 </div></section>
 <section class="prz-sec" data-r="m" id="prz-m-line" style="padding-top:0"><div class="wrap">
   <h2>Линейка и цены</h2>
-  <p class="sub">Пять моделей: от учебной до многоканальной производственной. Выберите свою задачу, и мы покажем подходящую модель и вопросы, которые стоит обсудить до заказа.</p>
+  <p class="sub">Пять моделей: от учебной до многоканальной производственной. Выберите свою задачу, и мы покажем подходящую модель и ориентир по цене.</p>
   <figure class="card prz-chart" id="przChart" style="margin:0 0 18px"><svg viewBox="0 0 760 330" role="img" aria-labelledby="przc-t" xmlns="http://www.w3.org/2000/svg"><title id="przc-t">Линейка «Призма»: полоса аналогового тракта и ориентир цены, логарифмические шкалы</title><line class="gl" x1="78" x2="748" y1="253.0" y2="253.0"/><text class="ax" x="68" y="257.0" text-anchor="end">0,25</text><line class="gl" x1="78" x2="748" y1="190.4" y2="190.4"/><text class="ax" x="68" y="194.4" text-anchor="end">1</text><line class="gl" x1="78" x2="748" y1="140.9" y2="140.9"/><text class="ax" x="68" y="144.9" text-anchor="end">3</text><line class="gl" x1="78" x2="748" y1="86.5" y2="86.5"/><text class="ax" x="68" y="90.5" text-anchor="end">10</text><line class="gl" x1="78" x2="748" y1="37.0" y2="37.0"/><text class="ax" x="68" y="41.0" text-anchor="end">30</text><line class="tk" x1="108.0" x2="108.0" y1="276" y2="281"/><text class="ax" x="108.0" y="296" text-anchor="middle">30 МГц</text><line class="tk" x1="197.1" x2="197.1" y1="276" y2="281"/><text class="ax" x="197.1" y="296" text-anchor="middle">100 МГц</text><line class="tk" x1="278.4" x2="278.4" y1="276" y2="281"/><text class="ax" x="278.4" y="296" text-anchor="middle">300 МГц</text><line class="tk" x1="367.4" x2="367.4" y1="276" y2="281"/><text class="ax" x="367.4" y="296" text-anchor="middle">1 ГГц</text><line class="tk" x1="448.7" x2="448.7" y1="276" y2="281"/><text class="ax" x="448.7" y="296" text-anchor="middle">3 ГГц</text><line class="axl" x1="78" x2="78" y1="18" y2="276"/><line class="axl" x1="78" x2="490" y1="276" y2="276"/><text class="ax" x="274" y="320" text-anchor="middle">Полоса аналогового тракта (логарифмическая шкала)</text><text class="ax" transform="translate(16 150) rotate(-90)" text-anchor="middle">Ориентир цены, млн ₽ без НДС</text><g class="pt" data-m="u"><circle cx="108.0" cy="253.0" r="7"/><text class="mn" x="124.0" y="252.0">Призма-У</text><text class="sb" x="124.0" y="269.0">образование, выезд</text></g><g class="pt" data-m="l"><circle cx="248.4" cy="159.1" r="7"/><text class="mn" x="264.4" y="158.1">Призма-Л</text><text class="sb" x="264.4" y="175.1">НИОКР</text></g><g class="pt best" data-m="p"><circle class="halo" cx="329.6" cy="102.6" r="13"/><circle cx="329.6" cy="102.6" r="7"/><text class="mn" x="345.6" y="101.6">Призма-П</text><text class="sb" x="345.6" y="118.6">стенды и ATE</text><text class="bs" x="345.6" y="135.6">оптимальный выбор</text></g><g class="pt" data-m="x"><line class="rg" x1="418.7" x2="418.7" y1="55.3" y2="71.4"/><circle cx="418.7" cy="55.3" r="7"/><circle cx="418.7" cy="71.4" r="7"/><text class="mn" x="434.7" y="59.3">Призма-Х</text><text class="sb" x="434.7" y="77.3">ВЧ до 2 ГГц,</text><text class="sb" x="434.7" y="93.3">полупроводники,</text><text class="sb" x="434.7" y="109.3">фотоника</text></g><line class="dv" x1="624" x2="624" y1="18" y2="276"/><g class="pt m" data-m="m"><line class="rg" x1="695" x2="695" y1="88.9" y2="117.8"/><rect x="689" y="82.9" width="13" height="13" rx="2"/><rect x="689" y="111.8" width="13" height="13" rx="2"/><text class="mn" x="695" y="66.9" text-anchor="middle">Призма-М</text><text class="sb" x="695" y="145.8" text-anchor="middle">20–40 каналов</text></g><text class="ax" x="695" y="296" text-anchor="middle">только SMU</text></svg><figcaption style="font-size:12.5px;color:var(--mute);padding:6px 10px 8px">Ориентир цены зависит от числа модулей источников-измерителей. Для <span class="nw">Призма-Х</span> и <span class="nw">Призма-М</span> показан диапазон.</figcaption></figure>
   <div class="prz-pick" role="group" aria-label="Подбор модели по задаче"><button class="chip" type="button" data-m="u" aria-pressed="false">Обучение, выездные работы</button><button class="chip" type="button" data-m="l" aria-pressed="false">НИОКР в лаборатории</button><button class="chip" type="button" data-m="p" aria-pressed="false">Промышленный стенд, контроль</button><button class="chip" type="button" data-m="x" aria-pressed="false">ВЧ до 2 ГГц, полупроводники, фотоника</button><button class="chip" type="button" data-m="m" aria-pressed="false">Многоканальный стенд источников-измерителей</button></div>
   <div class="tw" style="margin-top:0"><table class="prz-t prz-cols" id="przTbl"><thead><tr><th>Модель</th><th data-m="u"><span class="nw">Призма-У</span></th><th data-m="l"><span class="nw">Призма-Л</span></th><th data-m="p" class="bestc"><span class="nw">Призма-П</span></th><th data-m="x"><span class="nw">Призма-Х</span></th><th data-m="m"><span class="nw">Призма-М</span></th></tr></thead><tbody><tr><td><b>Для каких задач</b></td><td data-m="u">Учебные лаборатории, выездные работы</td><td data-m="l">НИОКР, лаборатории разработчиков</td><td data-m="p">Промышленные стенды и автоматический контроль</td><td data-m="x">ВЧ-испытания до 2 ГГц, полупроводниковые и фотонные приборы</td><td data-m="m">Многоканальные производственные стенды источников-измерителей</td></tr><tr><td><b>Основные характеристики</b></td><td data-m="u">2 входа и 2 выхода, полоса 30 МГц; 2 источника питания 0–12 В; 2 прибора одновременно</td><td data-m="l">2 входа и 2 выхода, 200 МГц; 2 канала источника-измерителя ±50 В / ±1,5 А; 2 прибора одновременно</td><td data-m="p">4 входа и 4 выхода, 600 МГц; 4 канала источника-измерителя до ±210 В, токи от 10 фА; 4 прибора одновременно; стойка 19″ или DIN-рейка</td><td data-m="x">8 входов и 8 выходов, 2 ГГц; до 8 модулей источников-измерителей (от 0,1 фА, импульсы до 20 А); 8 приборов одновременно</td><td data-m="m">До 40 каналов в одном корпусе; те же модули, что у <span class="nw">Призма-Х</span></td></tr><tr class="prz-pricerow"><td><b>Цена, без НДС</b></td><td data-m="u" class="prz-price"><span class="pr"><b>0,25</b><i>млн ₽</i></span></td><td data-m="l" class="prz-price"><span class="pr"><b>2</b><i>млн ₽</i></span></td><td data-m="p" class="prz-price"><span class="pr"><b>7</b><i>млн ₽</i></span></td><td data-m="x" class="prz-price"><span class="pr"><b>14</b><i>млн ₽</i><em>4 модуля</em></span><span class="pr"><b>20</b><i>млн ₽</i><em>8 модулей</em></span></td><td data-m="m" class="prz-price"><span class="pr"><b>5</b><i>млн ₽</i><em>20 каналов</em></span><span class="pr"><b>9,5</b><i>млн ₽</i><em>40 каналов</em></span></td></tr></tbody></table></div>
@@ -1729,7 +1754,7 @@ document.addEventListener('visibilitychange',run);
 
 <footer><div class="wrap ft">
   <div>ООО НПО «КвинтТех», 2007–2026<br>ОГРН 1077760630661 · ИНН 7735533858<br>Москва, Зеленоград, Георгиевский пр-т, д. 5, стр. 2</div>
-  <div>Связаться: <a href="#req">через форму запроса</a><br><a href="#" id="prBtn">Версия для печати</a><br><a href="#about">Политика обработки персональных данных</a> (текст нужен от вас)</div>
+  <div>Связаться: <a href="#req">через форму запроса</a><br><a href="#" id="prBtn">Версия для печати</a><br><a href="#about">Политика обработки персональных данных</a> (текст нужен от вас)<br><a href="#consent" data-legal="consent">Согласие на обработку персональных данных</a><br><a href="#cookies" id="ckOpen">Настройки cookie</a></div>
   <div>При поддержке: <a href="https://www.fasie.ru">Фонд содействия инновациям (fasie.ru)</a></div>
 </div></footer>
 
@@ -1821,7 +1846,7 @@ function buildForm(kind){
   else if(kind==='micro'){h+='<div class="full">'+MQ.map(function(g,gi){return '<details'+(gi===0?' open':'')+'><summary>'+g[0]+'</summary><div class="in" style="display:grid;gap:10px">'+g[1].map(function(q,qi){return fld(n+'m'+gi+'_'+qi,q[0],q[1])}).join('')+'</div></details>'}).join('')+'</div>'}
   else{h+=fld(n+'g0','Ваш вопрос','t')}
   h+='<div class="hp" aria-hidden="true"><label>Сайт<input type="text" name="hp" tabindex="-1" autocomplete="off"></label></div>';
-  h+='<label class="full chk"><input type="checkbox" name="ok"> Согласен на обработку персональных данных в соответствии с Федеральным законом № 152‑ФЗ</label>';
+  h+='<label class="full chk"><input type="checkbox" name="ok"> Даю <a href="#consent" data-legal="consent">согласие на обработку персональных данных</a> в соответствии с Федеральным законом № 152‑ФЗ</label>';
   h+='<button class="btn full" type="submit">Отправить запрос</button><div class="full fmsg" role="status"></div></form>';
   return h;
 }
@@ -2480,11 +2505,11 @@ if('IntersectionObserver' in window)new IntersectionObserver(es=>{if(es[0].isInt
 <script>
 (function(){
 var D={
- u:{n:'Призма-У',p:[['0,25','']],q:['Сколько рабочих мест в лаборатории и нужен ли студентам ИИ-помощник?','Нужна ли работа вне лаборатории, с питанием от USB-C?']},
- l:{n:'Призма-Л',p:[['2','']],q:['Какие приборы из библиотеки нужны одновременно (до двух) и в какой полосе до 200 МГц?','Нужны ли каналы источника-измерителя ±50 В / ±1,5 А?']},
- p:{n:'Призма-П',best:1,p:[['7','']],q:['Сколько стендов и в каком исполнении: стойка 19″ или DIN-рейка?','С какими системами нужна связь: MES, ERP, OPC UA?','ИИ-агента разместить на вашем сервере или взять сервер из поставки?']},
- x:{n:'Призма-Х',p:[['14','4 модуля'],['20','8 модулей']],q:['Какие частоты и токи нужно измерять: хватит четырёх модулей источников-измерителей или нужно восемь?','Нужна ли синхронизация с зондовой станцией, термокамерой или технологической установкой?']},
- m:{n:'Призма-М',p:[['5','20 каналов'],['9,5','40 каналов']],q:['Сколько каналов нужно: 20 или 40?','Какие напряжения и токи нужны на канал?']}
+ u:{n:'Призма-У',p:[['0,25','']]},
+ l:{n:'Призма-Л',p:[['2','']]},
+ p:{n:'Призма-П',best:1,p:[['7','']]},
+ x:{n:'Призма-Х',p:[['14','4 модуля'],['20','8 модулей']]},
+ m:{n:'Призма-М',p:[['5','20 каналов'],['9,5','40 каналов']]}
 };
 var chart=document.getElementById('przChart'),res=document.getElementById('przRes'),tbl=document.getElementById('przTbl');
 if(!chart||!res||!tbl)return;
@@ -2495,7 +2520,7 @@ function pick(k){
  [].forEach.call(chart.querySelectorAll('.pt'),function(g){g.classList.toggle('on',g.dataset.m===k)});
  chart.classList.add('pick');
  var d=D[k];
- res.innerHTML='<h3>'+d.n+(d.best?' <span class="prz-best">Оптимальный выбор</span>':'')+'</h3><div class="prz-prs">'+d.p.map(function(x){return '<span class="pr"><b>'+x[0]+'</b><i>млн ₽</i>'+(x[1]?'<em>'+x[1]+'</em>':'')+'</span>'}).join('')+'<small>без НДС</small></div><p style="margin:0;color:var(--mute);font-size:14.5px">Что стоит обсудить до заказа:</p><ul>'+d.q.map(function(q){return '<li>'+esc(q)+'</li>'}).join('')+'</ul><a class="btn" href="#req" data-kind="prizma" data-model="'+d.n+'">Запросить описание и расчёт</a>';
+ res.innerHTML='<h3>'+d.n+(d.best?' <span class="prz-best">Оптимальный выбор</span>':'')+'</h3><div class="prz-prs">'+d.p.map(function(x){return '<span class="pr"><b>'+x[0]+'</b><i>млн ₽</i>'+(x[1]?'<em>'+x[1]+'</em>':'')+'</span>'}).join('')+'<small>без НДС</small></div><a class="btn" href="#req" data-kind="prizma" data-model="'+d.n+'">Запросить описание и расчёт</a>';
 }
 document.querySelector('.prz-pick').addEventListener('click',function(e){var b=e.target.closest('.chip');if(b)pick(b.dataset.m)});
 })();
@@ -2506,5 +2531,71 @@ document.addEventListener('click',function(e){
  if(a.dataset.model){var f=document.querySelector('#reqHost form select');if(f)f.value=a.dataset.model}
 });
 </script>
+<script>(function(){var w=document.querySelector('.prz-figs');if(!w)return;w.querySelector('.prz-var').addEventListener('click',function(e){var b=e.target.closest('button[data-v]');if(!b)return;var v=b.dataset.v;[].forEach.call(w.querySelectorAll('.prz-fan'),function(f){f.hidden=f.dataset.v!==v});[].forEach.call(w.querySelectorAll('.prz-var button'),function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')})})})();</script>
+<template id="tplConsent"><h1>Согласие на обработку персональных данных</h1>
+<p><small>Проект текста: перед публикацией его проверяет юрист компании.</small></p>
+<p>Настоящее согласие определяет условия, на которых посетитель сайта (далее — «Пользователь») передаёт свои персональные данные оператору — обществу с ограниченной ответственностью НПО «КвинтТех», ОГРН 1077760630661, ИНН 7735533858, адрес: Москва, Зеленоград, Георгиевский пр-т, д. 5, стр. 2 (далее — «Оператор»). Согласие даётся в соответствии с Федеральным законом от 27.07.2006 № 152‑ФЗ «О персональных данных».</p>
+<p>Пользователь даёт согласие, когда отмечает соответствующее поле в форме запроса и отправляет форму. Согласие на использование аналитических cookie даётся отдельно, кнопкой «Принять» в уведомлении о cookie.</p>
+
+<h2>1. Какие данные обрабатываются</h2>
+<ul>
+<li>из формы запроса: название организации, контактное лицо (фамилия, имя, отчество или имя), рабочая электронная почта, телефон (если указан), выбранное направление, тема запроса и текст, который Пользователь написал сам;</li>
+<li>технические данные, которые передаёт браузер при отправке формы: IP-адрес, дата и время запроса, страница сайта, с которой отправлена форма;</li>
+<li>только если Пользователь нажал «Принять» в уведомлении о cookie: данные, которые собирает счётчик веб-аналитики «Яндекс Метрика» (cookie и идентификаторы, IP-адрес, сведения о браузере и устройстве, просмотренные страницы и действия на сайте). Перечень таких данных приведён на сайте «Яндекс Метрики».</li>
+</ul>
+
+<h2>2. Цели обработки</h2>
+<ul>
+<li>ответить на запрос Пользователя, обсудить задачу и подготовить коммерческое предложение;</li>
+<li>вести переписку и связываться с Пользователем по указанным им контактам по теме запроса;</li>
+<li>обеспечить безопасность и защиту формы от спама;</li>
+<li>при согласии на аналитические cookie: анализировать, как посетители пользуются сайтом, и улучшать его работу.</li>
+</ul>
+<p>Данные из формы не используются для рекламных и информационных рассылок. Для рассылок потребуется отдельное согласие.</p>
+
+<h2>3. Действия с данными</h2>
+<p>Оператор вправе совершать с данными следующие действия с использованием средств автоматизации и без них: сбор, запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передачу в случаях, указанных в разделе 4, блокирование, удаление и уничтожение.</p>
+
+<h2>4. Передача данных третьим лицам</h2>
+<ul>
+<li>Данные из формы записываются на сервер Оператора на территории Российской Федерации и приходят сотрудникам Оператора по электронной почте.</li>
+<li>Для работы сайта и почты Оператор может привлекать хостинг-провайдера и почтовый сервис. Они обрабатывают данные по поручению Оператора, только для этих целей и обязаны сохранять их конфиденциальность.</li>
+<li>Данные счётчика «Яндекс Метрика» (только при согласии на аналитические cookie) обрабатывает ООО «Яндекс» на условиях своей политики.</li>
+<li>Другим лицам данные не передаются, кроме случаев, прямо предусмотренных законом.</li>
+</ul>
+
+<h2>5. Срок действия согласия и хранение</h2>
+<p>Согласие действует до его отзыва, но не дольше трёх лет после последнего контакта с Пользователем. Затем данные удаляются. Данные счётчика хранятся в срок, который установлен настройками счётчика.</p>
+
+<h2>6. Отзыв согласия</h2>
+<p>Пользователь вправе в любое время отозвать согласие. Для этого нужно направить письменное заявление по адресу Оператора, указанному выше, или отправить запрос через форму на сайте с темой «Отзыв согласия». Согласие на аналитические cookie можно отозвать в любой момент через ссылку «Настройки cookie» внизу сайта. После отзыва Оператор прекращает обработку и удаляет данные в срок, установленный законом, если нет иного законного основания для хранения.</p>
+
+<h2>7. Достоверность данных</h2>
+<p>Пользователь подтверждает, что указал свои данные или данные организации, от имени которой действует, и что вправе их передавать.</p>
+
+<h2>8. Связь с другими документами</h2>
+<p>Порядок обработки данных подробнее описан в Политике обработки персональных данных, которая размещена на сайте.</p>
+</template>
+<dialog id="legalDlg" aria-label="Согласие на обработку персональных данных"><div class="lh"><button type="button" class="btn ghost" id="legalX">Закрыть</button></div><div class="lb" id="legalBody"></div></dialog>
+<div id="ckBar" role="region" aria-label="Уведомление о cookie" hidden><p>Сайт сохраняет в браузере настройки интерфейса. С вашего согласия мы также подключаем счётчик «Яндекс Метрика»: он использует cookie и IP-адрес, которые считаются персональными данными. Подробнее в <a href="#consent" data-legal="consent">согласии</a> и политике обработки данных.</p><div class="btns"><button type="button" class="btn" id="ckYes">Принять</button><button type="button" class="btn ghost" id="ckNo">Только необходимые</button></div></div>
+<script>(function(){
+var KEY='qt_cookie_choice';
+// Analytics loaders run only after the visitor pressed "Принять". Add counter loaders here, e.g. Yandex Metrika.
+window.QT_COUNTERS=window.QT_COUNTERS||[];
+function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+function set(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+var bar=document.getElementById('ckBar');
+function runCounters(){if(runCounters.done)return;runCounters.done=true;window.QT_COUNTERS.forEach(function(f){try{f()}catch(e){}})}
+function apply(){var c=get();bar.hidden=!!c;if(c==='all')runCounters()}
+document.getElementById('ckYes').addEventListener('click',function(){set('all');apply()});
+document.getElementById('ckNo').addEventListener('click',function(){set('necessary');apply()});
+document.getElementById('ckOpen').addEventListener('click',function(e){e.preventDefault();bar.hidden=false});
+var dlg=document.getElementById('legalDlg'),body=document.getElementById('legalBody');
+function openLegal(){body.innerHTML=document.getElementById('tplConsent').innerHTML;if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-legal]');if(!a)return;if(a.getAttribute('target')==='_blank')return;e.preventDefault();openLegal()});
+document.getElementById('legalX').addEventListener('click',function(){dlg.close?dlg.close():dlg.removeAttribute('open')});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+apply();
+})();</script>
 </body>
 </html>
