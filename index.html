@@ -424,13 +424,73 @@ dialog#prDlg .cta{display:flex;gap:10px;margin-top:14px}
 }
 
 @media print{.sub,.pagehead p{break-after:avoid;page-break-after:avoid}footer,.ft>div{break-inside:avoid;page-break-inside:avoid}.sub+.tw,.sub+.cmp,.sub+.g2,.sub+.g3{break-before:avoid}}
-.csubnav{position:sticky;top:var(--hh,64px);z-index:19;backdrop-filter:blur(10px)}html{scroll-padding-top:calc(var(--hh,64px) + var(--sh,0px) + 6px)}.zmb{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;gap:10px}.zmb[hidden]{display:none}.zmb img{max-width:100%;max-height:calc(100vh - 90px);object-fit:contain;border-radius:8px;background:#fff}.zmb .zmc{position:absolute;top:10px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:26px;line-height:1;cursor:pointer}.zmb a{color:#f2bd3a;font-size:14px}#rndList img.fig{cursor:zoom-in}@media print{.zmb{display:none!important}}</style>
+.csubnav{position:sticky;top:var(--hh,64px);z-index:19;backdrop-filter:blur(10px)}html{scroll-padding-top:calc(var(--hh,64px) + var(--sh,0px) + 6px)}.zmb{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;gap:10px}.zmb[hidden]{display:none}.zmb img{max-width:100%;max-height:calc(100vh - 90px);object-fit:contain;border-radius:8px;background:#fff}.zmb .zmc{position:absolute;top:10px;right:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:26px;line-height:1;cursor:pointer}.zmb a{color:#f2bd3a;font-size:14px}#rndList img.fig{cursor:zoom-in}@media print{.zmb{display:none!important}}
+/* ---------- Prizma product page ---------- */
+.przhead .wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:24px 44px;align-items:center}
+.przhead h1{max-width:none}.przhead p{text-align:left;hyphens:manual;-webkit-hyphens:manual}
+.prz-st{display:inline-flex;align-items:center;gap:7px;margin-left:10px;padding:3px 12px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);font:700 12px var(--mono);letter-spacing:0;vertical-align:1px;text-transform:none}
+.prz-st::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.prz-fan{display:grid;grid-template-columns:minmax(0,1fr) auto;width:100%;max-width:540px;justify-self:end}
+.prz-fan svg{display:block;width:100%;height:276px;overflow:visible}
+.prz-fan ul{list-style:none;margin:0;padding:0}
+.prz-fan li{height:46px;display:flex;align-items:center;margin:0}
+.prz-fan li span{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;padding:6px 14px;font:600 13px var(--display);white-space:nowrap}
+.prz-fan .cap{grid-column:1/-1;margin-top:10px;font:12px var(--mono);color:var(--mute);text-align:right}
+.prz-fan .beam{stroke:var(--text);stroke-width:3;fill:none;opacity:.85}
+.prz-fan .pr{stroke:var(--gold);stroke-width:3;fill:rgba(242,189,58,.10);stroke-linejoin:round}
+.prz-fan .ry{stroke:var(--blue);stroke-width:2;fill:none}
+.prz-sec h2{margin-bottom:6px}
+.prz-sec .sub{margin-bottom:18px}
+.prz-card h3{font-size:17px;margin:0 0 8px}
+.prz-card p{font-size:14.5px;color:var(--mute);margin:0}
+.prz-q{margin:0 0 10px;padding:9px 12px;border-left:3px solid var(--blue);border-radius:0 8px 8px 0;background:rgba(42,165,224,.08);font-size:14px;line-height:1.5;color:var(--text);font-style:italic}
+.prz-chart{overflow-x:auto;padding:14px 10px 6px}
+.prz-chart svg{display:block;min-width:660px;width:100%;height:auto}
+.prz-chart .gl{stroke:var(--line);stroke-width:1}.prz-chart .tk,.prz-chart .axl,.prz-chart .dv{stroke:var(--mute);stroke-width:1;opacity:.6}
+.prz-chart .ax{fill:var(--mute);font:12.5px var(--display)}
+.prz-chart .mn{fill:var(--text);font:700 14px var(--display)}.prz-chart .sb{fill:var(--mute);font:12px var(--display)}
+.prz-chart .pt circle{fill:var(--blue)}.prz-chart .pt rect{fill:var(--gold)}.prz-chart .pt .rg{stroke:var(--blue);stroke-width:3;stroke-dasharray:2 4;stroke-linecap:round}.prz-chart .pt.m .rg{stroke:var(--gold);stroke-dasharray:none}
+.prz-chart .pt{transition:opacity .15s}.prz-chart.pick .pt{opacity:.5}.prz-chart.pick .pt.on{opacity:1}
+.prz-chart .pt.on circle,.prz-chart .pt.on rect{stroke:var(--text);stroke-width:2.5}
+.prz-pick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.prz-res{margin-top:14px;min-height:0}.prz-res[hidden]{display:none}
+.prz-res h3{margin:0 0 4px;font-size:20px}.prz-res .pv{color:var(--gold);font:700 15px var(--mono);margin-bottom:10px}
+.prz-res ul{margin:8px 0 14px 18px;padding:0}.prz-res li{margin:4px 0;color:var(--mute);font-size:14.5px}
+.prz-hint{color:var(--mute);font-size:14px;margin:0}
+.prz-t{min-width:880px}.prz-t th:first-child,.prz-t td:first-child{white-space:nowrap}
+.prz-t.w2{min-width:0}
+.prz-t tbody tr.on td{background:rgba(242,189,58,.12)}.prz-t tbody tr.on td:first-child{box-shadow:inset 3px 0 0 var(--gold)}
+.prz-price{font-weight:700;white-space:nowrap}
+.prz-lib{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.prz-lib .tag{margin:0;font-weight:500}
+/* architecture diagram */
+.arch{display:grid;grid-template-columns:minmax(0,.9fr) 26px minmax(0,1fr) 26px minmax(0,1fr) 26px minmax(0,1.3fr) 26px minmax(0,.9fr) 26px minmax(0,.95fr);align-items:stretch;padding:22px 18px 16px}
+.arch .col,.arch .cn{display:flex;flex-direction:column;gap:10px;min-width:0}
+.page .arch .bx,.page .arch .bx *{text-align:center}.arch .bx{flex:1;display:flex;flex-direction:column;justify-content:center;gap:8px;text-align:center;padding:14px 10px;border:1.5px solid var(--line);border-radius:12px;font-size:13px;line-height:1.45;color:var(--mute)}
+.arch .bx b{display:block;font:700 15px/1.25 var(--display);color:var(--text)}
+.arch .bx.hw{border-color:var(--blue);background:rgba(42,165,224,.09)}
+.arch .bx.sw{border-color:var(--gold);background:rgba(242,189,58,.09)}
+.arch .bx.ob{background:rgba(143,160,178,.12)}
+.arch .ar{flex:1;display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:17px}
+.arch .sync{grid-column:3/8;margin-top:14px;padding:10px 14px;border:1.5px dashed var(--blue);border-radius:12px;text-align:center;font-size:13px;color:var(--text)}
+.arch .lg{grid-column:9/12;margin-top:14px;display:flex;flex-direction:column;gap:6px;font-size:12.5px;color:var(--mute);justify-content:center}
+.arch .lg i{display:inline-block;width:14px;height:14px;border-radius:4px;border:1.5px solid;margin-right:8px;vertical-align:-2px}
+.arch .lg .h i{border-color:var(--blue);background:rgba(42,165,224,.15)}.arch .lg .s i{border-color:var(--gold);background:rgba(242,189,58,.15)}
+.przhome{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:26px;align-items:center;margin-top:16px;min-height:0}
+.przhome .przt{display:flex;flex-direction:column;align-items:flex-start;gap:10px}.przhome h3{font-size:22px}.przhome .p{margin-top:4px}
+.przhome .prz-st{margin-left:0;font-size:11.5px}
+@media (max-width:980px){.przhead .wrap{grid-template-columns:1fr}.prz-fan{justify-self:start;max-width:none}.przhome{grid-template-columns:1fr}}
+@media (max-width:900px){.arch{display:flex;flex-direction:column;gap:0;padding:16px 14px}.arch .cn{flex-direction:row;height:26px;gap:0}.arch .cn .ar:not(:first-child){display:none}.arch .cn .ar{transform:rotate(90deg)}.arch .sync,.arch .lg{margin-top:12px}.arch .lg{flex-direction:row;flex-wrap:wrap;gap:6px 18px}}
+@media (max-width:620px){#przChart{display:none}.prz-t tbody tr.on{background:rgba(242,189,58,.12);box-shadow:inset 3px 0 0 var(--gold)}.prz-t tbody tr.on td,.prz-t tbody tr.on td:first-child{background:transparent;box-shadow:none}.prz-st{margin-left:0;margin-top:8px}.prz-fan li span{font-size:12px;padding:5px 10px}.prz-fan svg{height:276px}}
+html[data-eff=light] .prz-fan .pr{fill:rgba(242,189,58,.18);stroke:#b07a00}html[data-eff=light] .prz-st{color:#8a5a00;border-color:#b07a00}html[data-eff=light] .prz-st::before{background:#b07a00}
+html[data-eff=light] .prz-res .pv{color:#8a5a00}html[data-eff=light] .arch .bx.ob{background:rgba(120,135,150,.10)}
+html[data-eff=light] .prz-chart .pt rect{fill:#c58a00}html[data-eff=light] .prz-chart .pt.m .rg{stroke:#c58a00}
+</style>
 </head>
 <body data-role="e">
 <header><div class="hd">
   <a class="logo" href="#home" aria-label="КвинтТех, на главную"><img class="mark" src="assets/img/logo-ru.svg" alt="" width="64" height="32"><span class="lt">КвинтТех</span></a>
   <nav aria-label="Разделы" id="nav">
-    <a href="#dev" data-p="dev">Разработка электроники</a><a href="#ctrl" data-p="ctrl">Контроллер QT-BoX</a><a href="#micro" data-p="micro">Микроэлектроника</a><a href="#rnd" data-p="rnd">НИОКР</a><a href="#about" data-p="about">О компании</a><a href="#req" data-p="req" style="color:var(--gold);font-weight:700">Запрос</a>
+    <a href="#dev" data-p="dev">Разработка электроники</a><a href="#ctrl" data-p="ctrl">Контроллер QT-BoX</a><a href="#prizma" data-p="prizma">Призма</a><a href="#micro" data-p="micro">Микроэлектроника</a><a href="#rnd" data-p="rnd">НИОКР</a><a href="#about" data-p="about">О компании</a><a href="#req" data-p="req" style="color:var(--gold);font-weight:700">Запрос</a>
   </nav>
   <div class="seg" role="group" aria-label="Режим"><button id="rEng" class="on">Я инженер</button><button id="rMgr">Я руководитель</button></div><div class="seg tools" role="group" aria-label="Оформление"><button id="thBtn" class="thbtn" type="button" aria-label="Тема оформления"></button></div>
 </div></header>
@@ -454,8 +514,8 @@ dialog#prDlg .cta{display:flex;gap:10px;margin-top:14px}
   </div>
 </div>
 <section style="padding-bottom:0"><div class="wrap"><div class="mswrap"><span class="msl">Режим просмотра сайта:</span><div class="seg" role="group" aria-label="Режим просмотра"><button type="button" class="on" data-rs="e">Я инженер</button><button type="button" data-rs="m">Я руководитель</button></div></div><div class="g2 mcards">
-  <div class="card mcard" data-set="e"><h3>Режим «инженер»</h3><p>Показываем технику по всем направлениям: что умеем по технологиям, модули, конфигуратор и протокол BOX контроллера, установки для микроэлектроники и состав проработанных пакетов НИОКР.</p><p class="mlk"><span class="mh">Открыть в этом режиме:</span><a href="#dev">Разработка электроники</a><a href="#ctrl">Контроллер QT-BoX</a><a href="#micro">Микроэлектроника</a><a href="#rnd">НИОКР</a></p></div>
-  <div class="card mcard" data-set="m"><h3>Режим «руководитель»</h3><p>Показываем решения и условия по всем направлениям: сроки, модели сотрудничества и права на ИС в разработке; выгоды контроллера и его сравнение с другими промышленными контроллерами; что поставляем для микроэлектроники; как обсуждаем НИОКР.</p><p class="mlk"><span class="mh">Открыть в этом режиме:</span><a href="#dev">Разработка электроники</a><a href="#ctrl">Контроллер QT-BoX</a><a href="#micro">Микроэлектроника</a><a href="#rnd">НИОКР</a></p></div>
+  <div class="card mcard" data-set="e"><h3>Режим «инженер»</h3><p>Показываем технику по всем направлениям: что умеем по технологиям, модули, конфигуратор и протокол BOX контроллера, установки для микроэлектроники и состав проработанных пакетов НИОКР.</p><p class="mlk"><span class="mh">Открыть в этом режиме:</span><a href="#dev">Разработка электроники</a><a href="#ctrl">Контроллер QT-BoX</a><a href="#prizma">Приборы «Призма»</a><a href="#micro">Микроэлектроника</a><a href="#rnd">НИОКР</a></p></div>
+  <div class="card mcard" data-set="m"><h3>Режим «руководитель»</h3><p>Показываем решения и условия по всем направлениям: сроки, модели сотрудничества и права на ИС в разработке; выгоды контроллера и его сравнение с другими промышленными контроллерами; что поставляем для микроэлектроники; как обсуждаем НИОКР.</p><p class="mlk"><span class="mh">Открыть в этом режиме:</span><a href="#dev">Разработка электроники</a><a href="#ctrl">Контроллер QT-BoX</a><a href="#prizma">Приборы «Призма»</a><a href="#micro">Микроэлектроника</a><a href="#rnd">НИОКР</a></p></div>
 </div></div></section>
 <section style="padding-top:0"><div class="wrap">
   <h2>Нам доверяют</h2>
@@ -471,8 +531,9 @@ dialog#prDlg .cta{display:flex;gap:10px;margin-top:14px}
     <a class="card dir" href="#dev"><img class="dirimg" src="assets/img/dir-dev.svg" alt="" width="400" height="200" loading="lazy"><h3>Разработка электроники</h3><p>Схемотехника, платы, встроенное ПО, прототипы и серия под ключ. Четыре модели сотрудничества.</p><span class="p">от 2 млн ₽ в месяц</span></a>
     <a class="card dir" href="#ctrl"><img class="dirimg" src="assets/img/dir-ctrl.svg" alt="" width="400" height="200" loading="lazy"><h3>Контроллер <span class="nw">QT-BoX</span> и SCADA</h3><p>Модульный программируемый контроллер автоматизации с MQTT Sparkplug B. Поддерживает FUXA, Node-RED, OpenPLC и другие открытые системы.</p><span class="p">Смотреть в 3D</span></a>
     <a class="card dir" href="#micro"><img class="dirimg" src="assets/img/dir-micro.svg" alt="" width="400" height="200" loading="lazy"><h3>Оснащение предприятий микроэлектроники</h3><p>Установки атомно-слоевого осаждения под заказ, вакуумные узлы, поставки оборудования консорциумом.</p><span class="p">Портфолио установок</span></a>
-    <a class="card dir" href="#rnd"><img class="dirimg" src="assets/img/dir-rnd.svg" alt="" width="400" height="200" loading="lazy"><h3>НИОКР. Проработанные пакеты и заказные разработки</h3><p>Навигация, связь и радиолокация. Восемь проработанных направлений, условия обсуждаются индивидуально.</p><span class="p">Условия по запросу</span></a>
+    <a class="card dir" href="#rnd"><img class="dirimg" src="assets/img/dir-rnd.svg" alt="" width="400" height="200" loading="lazy"><h3>НИОКР. Проработанные пакеты и заказные разработки</h3><p>Навигация, связь и радиолокация. Шесть проработанных направлений, условия обсуждаются индивидуально.</p><span class="p">Условия по запросу</span></a>
   </div>
+  <a class="card dir przhome" href="#prizma"><img class="dirimg" src="assets/img/dir-prizma.svg" alt="" width="400" height="200" loading="lazy"><div class="przt"><span class="prz-st">в разработке</span><h3>Программно-определяемые приборы «Призма»</h3><p data-r="m">Одно устройство заменяет стойку из 8–12 настольных приборов. Испытание задаётся фразой, результат приходит подписанным протоколом в MES.</p><p data-r="e">Измерительная платформа на ПЛИС до 2 ГГц: осциллограф, генератор, анализатор спектра, синхронный детектор, SMU и ещё более 20 приборов в одном устройстве.</p><span class="p">Смотреть линейку</span></div></a>
 </div></section>
 <section style="padding-top:0"><div class="wrap">
   <div class="req" style="grid-template-columns:1fr auto;align-items:center"><div><h2>Расскажите о задаче</h2><p>Почта на сайте не публикуется. Запрос уходит через форму, отвечаем в рабочие дни.</p></div><a class="btn" href="#req">Отправить запрос</a></div>
@@ -1427,6 +1488,101 @@ document.addEventListener('visibilitychange',run);
 </div>
 
 <!-- ============ МИКРОЭЛЕКТРОНИКА ============ -->
+<!-- ============ ПРИЗМА ============ -->
+<div class="page" id="p-prizma">
+<div class="pagehead przhead"><div class="wrap">
+  <div>
+    <div class="eyebrow">ПРИБОРЫ «ПРИЗМА» <span class="prz-st">в разработке</span></div>
+    <h1>Программно-определяемые приборы «Призма»</h1>
+    <p data-r="m">Линейка измерительных приборов, в которой одно устройство заменяет стойку из 8–12 настольных приборов, а испытание задаётся фразой на естественном языке и заканчивается подписанным протоколом в MES.</p>
+    <p data-r="e">Измерительная платформа, в которой функция прибора задаётся конфигурацией ПЛИС, а не аппаратурой. Одно устройство с широкополосными АЦП/ЦАП, модулями SMU и встроенным коммутатором портов работает как осциллограф, генератор, анализатор спектра и АЧХ, синхронный детектор, ПИД-регулятор, SMU и ещё более 20 приборов, до 2, 4 или 8 одновременно.</p>
+    <p style="font-size:15px">Линейка находится в разработке: характеристики и цены на странице ориентировочные.</p>
+    <div class="cta"><a class="btn" href="#req" data-kind="prizma">Запросить описание</a><a class="btn ghost" data-r="m" href="#prizma" data-scroll="prz-m-line">Линейка и цены</a><a class="btn ghost" data-r="e" href="#prizma" data-scroll="prz-e-arch">Архитектура</a></div>
+  </div>
+  <div class="prz-fan" aria-hidden="true"><svg viewBox="0 0 300 276" preserveAspectRatio="none" focusable="false"><path class="beam" d="M0 138 L96 138" vector-effect="non-scaling-stroke"/><path class="pr" d="M96 82 L96 194 L172 138 Z" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:1.00" d="M172 138 L300 23" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.90" d="M172 138 L300 69" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.80" d="M172 138 L300 115" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.70" d="M172 138 L300 161" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.60" d="M172 138 L300 207" vector-effect="non-scaling-stroke"/><path class="ry" style="opacity:0.50" d="M172 138 L300 253" vector-effect="non-scaling-stroke"/></svg><ul><li><span>Осциллограф</span></li><li><span>Спектроанализатор</span></li><li><span>Генератор сигналов</span></li><li><span>Анализатор АЧХ</span></li><li><span>Источник-измеритель (SMU)</span></li><li><span>ПИД-регулятор</span></li></ul><div class="cap">и ещё 20+ приборов из библиотеки</div></div>
+</div></div>
+
+<!-- руководитель -->
+<section class="prz-sec" data-r="m"><div class="wrap">
+  <h2>Что получает предприятие</h2>
+  <p class="sub">Приборы работают и без ИИ, поэтому внедрение можно начинать с одного стенда.</p>
+  <div class="g4"><div class="card prz-card"><h3>Меньше затрат на оснащение</h3><p>Одно устройство функционально заменяет 8–12 приборов, включая источники-измерители и коммутационную стойку. Новые функции поставляются обновлением ПО, без замены аппаратуры.</p></div><div class="card prz-card"><h3>Быстрее переналадка и подготовка испытаний</h3><p>Переход на новое изделие занимает минуты вместо перестановки приборов и кабелей. Программа и проект методики готовятся за часы вместо недель (утверждение по процедурам предприятия).</p></div><div class="card prz-card"><h3>Меньше ручного труда</h3><p>Инженер формулирует задачу словами, ИИ-агент «Дирижёр» строит план, проверяет его и готовит протокол. Один специалист управляет десятками стендов.</p></div><div class="card prz-card"><h3>Прозрачность и аудит</h3><p>Каждый результат воспроизводим: запрос, программа, версии ПО и калибровок, исходные данные и протокол хранятся с цифровой подписью и автоматически передаются в MES/ERP.</p></div><div class="card prz-card"><h3>Безопасность и метрология</h3><p>Данные и ИИ остаются внутри предприятия, опасные режимы блокируются аппаратно, приборы относятся к средствам измерений утверждённого типа.</p></div><div class="card prz-card"><h3>Защита вложений</h3><p>Платформа растёт вместе с задачами: новые приборы добавляются обновлением ПО или разрабатываются самим предприятием, а модули источников-измерителей переставляются между моделями <span class="nw">Призма-Х</span> и <span class="nw">Призма-М</span>.</p></div><div class="card prz-card"><h3>Простое внедрение</h3><p>Приборы работают и без ИИ, через ПО и API, поэтому внедрение можно начинать с одного стенда. Для моделей У и Л ИИ-агент встроен в прибор или работает на ПК пользователя, для П, Х и М на сервере заказчика или на сервере из отдельной поставки.</p></div><a class="card prz-card dir" href="#req" data-kind="prizma"><h3>Расширенное описание</h3><p>Технические и метрологические характеристики, типовые применения и бизнес-модель предоставляем по запросу.</p><span class="p">Запросить описание</span></a></div>
+</div></section>
+<section class="prz-sec" data-r="m" id="prz-m-line" style="padding-top:0"><div class="wrap">
+  <h2>Линейка и цены</h2>
+  <p class="sub">Пять моделей: от учебной до многоканальной производственной. Выберите свою задачу, и мы покажем подходящую модель и вопросы, которые стоит обсудить до заказа.</p>
+  <figure class="card prz-chart" id="przChart" style="margin:0 0 18px"><svg viewBox="0 0 760 330" role="img" aria-labelledby="przc-t" xmlns="http://www.w3.org/2000/svg"><title id="przc-t">Линейка «Призма»: полоса аналогового тракта и ориентир цены, логарифмические шкалы</title><line class="gl" x1="78" x2="748" y1="253.0" y2="253.0"/><text class="ax" x="68" y="257.0" text-anchor="end">250</text><line class="gl" x1="78" x2="748" y1="190.4" y2="190.4"/><text class="ax" x="68" y="194.4" text-anchor="end">1 000</text><line class="gl" x1="78" x2="748" y1="140.9" y2="140.9"/><text class="ax" x="68" y="144.9" text-anchor="end">3 000</text><line class="gl" x1="78" x2="748" y1="86.5" y2="86.5"/><text class="ax" x="68" y="90.5" text-anchor="end">10 000</text><line class="gl" x1="78" x2="748" y1="37.0" y2="37.0"/><text class="ax" x="68" y="41.0" text-anchor="end">30 000</text><line class="tk" x1="108.0" x2="108.0" y1="276" y2="281"/><text class="ax" x="108.0" y="296" text-anchor="middle">30 МГц</text><line class="tk" x1="197.1" x2="197.1" y1="276" y2="281"/><text class="ax" x="197.1" y="296" text-anchor="middle">100 МГц</text><line class="tk" x1="278.4" x2="278.4" y1="276" y2="281"/><text class="ax" x="278.4" y="296" text-anchor="middle">300 МГц</text><line class="tk" x1="367.4" x2="367.4" y1="276" y2="281"/><text class="ax" x="367.4" y="296" text-anchor="middle">1 ГГц</text><line class="tk" x1="448.7" x2="448.7" y1="276" y2="281"/><text class="ax" x="448.7" y="296" text-anchor="middle">3 ГГц</text><line class="axl" x1="78" x2="78" y1="18" y2="276"/><line class="axl" x1="78" x2="490" y1="276" y2="276"/><text class="ax" x="274" y="320" text-anchor="middle">Полоса аналогового тракта (логарифмическая шкала)</text><text class="ax" transform="translate(16 150) rotate(-90)" text-anchor="middle">Ориентир цены, тыс. ₽ без НДС</text><g class="pt" data-m="u"><circle cx="108.0" cy="253.0" r="7"/><text class="mn" x="124.0" y="252.0">Призма-У</text><text class="sb" x="124.0" y="269.0">образование, выезд</text></g><g class="pt" data-m="l"><circle cx="248.4" cy="159.1" r="7"/><text class="mn" x="264.4" y="158.1">Призма-Л</text><text class="sb" x="264.4" y="175.1">НИОКР</text></g><g class="pt" data-m="p"><circle cx="329.6" cy="102.6" r="7"/><text class="mn" x="345.6" y="101.6">Призма-П</text><text class="sb" x="345.6" y="118.6">стенды и ATE</text></g><g class="pt" data-m="x"><line class="rg" x1="418.7" x2="418.7" y1="55.3" y2="71.4"/><circle cx="418.7" cy="55.3" r="7"/><circle cx="418.7" cy="71.4" r="7"/><text class="mn" x="434.7" y="59.3">Призма-Х</text><text class="sb" x="434.7" y="77.3">ВЧ до 2 ГГц,</text><text class="sb" x="434.7" y="93.3">полупроводники,</text><text class="sb" x="434.7" y="109.3">фотоника</text></g><line class="dv" x1="624" x2="624" y1="18" y2="276"/><g class="pt m" data-m="m"><line class="rg" x1="695" x2="695" y1="88.9" y2="117.8"/><rect x="689" y="82.9" width="13" height="13" rx="2"/><rect x="689" y="111.8" width="13" height="13" rx="2"/><text class="mn" x="695" y="66.9" text-anchor="middle">Призма-М</text><text class="sb" x="695" y="145.8" text-anchor="middle">20–40 каналов</text></g><text class="ax" x="695" y="296" text-anchor="middle">только SMU</text></svg><figcaption style="font-size:12.5px;color:var(--mute);padding:6px 10px 8px">Ориентир цены зависит от числа модулей источников-измерителей. Для <span class="nw">Призма-Х</span> и <span class="nw">Призма-М</span> показан диапазон.</figcaption></figure>
+  <div class="prz-pick" role="group" aria-label="Подбор модели по задаче"><button class="chip" type="button" data-m="u" aria-pressed="false">Обучение, выездные работы</button><button class="chip" type="button" data-m="l" aria-pressed="false">НИОКР в лаборатории</button><button class="chip" type="button" data-m="p" aria-pressed="false">Промышленный стенд, контроль</button><button class="chip" type="button" data-m="x" aria-pressed="false">ВЧ до 2 ГГц, полупроводники, фотоника</button><button class="chip" type="button" data-m="m" aria-pressed="false">Многоканальный стенд источников-измерителей</button></div>
+  <div class="tw" style="margin-top:0"><table class="prz-t" id="przTbl"><thead><tr><th>Модель</th><th>Для каких задач</th><th>Основные характеристики</th><th>Ориентир цены, тыс. ₽ без НДС</th></tr></thead><tbody><tr data-m="u"><td><b><span class="nw">Призма-У</span></b></td><td>Учебные лаборатории, выездные работы</td><td>2 входа и 2 выхода, полоса 30 МГц; 2 источника питания 0–12 В; 2 прибора одновременно</td><td class="prz-price">250</td></tr><tr data-m="l"><td><b><span class="nw">Призма-Л</span></b></td><td>НИОКР, лаборатории разработчиков</td><td>2 входа и 2 выхода, 200 МГц; 2 канала источника-измерителя ±50 В / ±1,5 А; 2 прибора одновременно</td><td class="prz-price">2 000</td></tr><tr data-m="p"><td><b><span class="nw">Призма-П</span></b></td><td>Промышленные стенды и автоматический контроль</td><td>4 входа и 4 выхода, 600 МГц; 4 канала источника-измерителя до ±210 В, токи от 10 фА; 4 прибора одновременно; стойка 19″ или DIN-рейка</td><td class="prz-price">7 000</td></tr><tr data-m="x"><td><b><span class="nw">Призма-Х</span></b></td><td>ВЧ-испытания до 2 ГГц, полупроводниковые и фотонные приборы</td><td>8 входов и 8 выходов, 2 ГГц; до 8 модулей источников-измерителей (от 0,1 фА, импульсы до 20 А); 8 приборов одновременно</td><td class="prz-price">14 000 (4 модуля)<br>20 000 (8 модулей)</td></tr><tr data-m="m"><td><b><span class="nw">Призма-М</span></b></td><td>Многоканальные производственные стенды источников-измерителей</td><td>До 40 каналов в одном корпусе; те же модули, что у <span class="nw">Призма-Х</span></td><td class="prz-price">5 000 (20 каналов)<br>9 500 (40 каналов)</td></tr></tbody></table></div>
+  <div class="card prz-res" id="przRes" aria-live="polite"><p class="prz-hint">Выберите задачу выше, чтобы увидеть модель и вопросы к обсуждению.</p></div>
+</div></section>
+<section class="prz-sec" data-r="m" style="padding-top:0"><div class="wrap">
+  <h2>Области применения</h2>
+  <div class="tw"><table class="prz-t w2"><thead><tr><th>Область</th><th>Что измеряется</th></tr></thead><tbody><tr><td><b>Радиоэлектроника и связь</b></td><td>Усилители и ВЧ-тракты до 2 ГГц: АЧХ, КСВ, коэффициент шума; источники питания и преобразователи</td></tr><tr><td><b>Полупроводниковые приборы</b></td><td>ВАХ, вольт-фарадные характеристики, сверхмалые токи, импульсные режимы, испытания надёжности</td></tr><tr><td><b>Фотоника и ФИС-приёмопередатчики</b></td><td>Лазеры, модуляторы, фотодетекторы, нагреватели; активная юстировка волокна; контроль на пластине</td></tr><tr><td><b>Лазерные и оптические системы</b></td><td>Стабилизация лазеров, синхронное детектирование слабых сигналов</td></tr><tr><td><b>Материалы и датчики</b></td><td>Удельное сопротивление, эффект Холла, контроль плёнок прямо в процессе осаждения (in-situ)</td></tr><tr><td><b>Энергетика</b></td><td>Солнечные элементы, аккумуляторы, импедансная спектроскопия</td></tr><tr><td><b>Образование</b></td><td>Учебные лаборатории на одном приборе вместо набора настольных приборов</td></tr></tbody></table></div>
+</div></section>
+<section class="prz-sec" data-r="m" style="padding-top:0"><div class="wrap">
+  <h2>Как работает ИИ-агент «Дирижёр»</h2>
+  <p class="sub">Функция прибора загружается программно, встроенный коммутатор соединяет приборы с объектом испытаний без ручной перекоммутации, а ИИ-агент переводит задачу, поставленную словами, в план, измерения и протокол. Примеры запросов:</p>
+  <div class="g4"><div class="card prz-card"><h3>Приёмка партии</h3><div class="prz-q">«Проверь партию №117 по ТУ 12.345, отчёт в MES к 18:00»</div><p>Агент выбирает приборы и режимы, инженер утверждает методику, протокол с вердиктами «годен/брак» уходит в MES.</p></div><div class="card prz-card"><h3>Разбор брака</h3><div class="prz-q">«Почему снизился выход годных на стенде 3 за смену?»</div><p>Агент сопоставляет протоколы, дрейф калибровок и температуру, предлагает перекалибровку и сам оформляет заявку на поверку или ТО.</p></div><div class="card prz-card"><h3>Новое изделие</h3><div class="prz-q">«Подготовь испытания нового усилителя по его ТУ»</div><p>Программа и проект методики готовы за часы, без смены стоек приборов.</p></div><div class="card prz-card"><h3>НИОКР</h3><div class="prz-q">«Охарактеризуй петлю регулирования DC-DC-модуля и предложи компенсацию»</div><p>План эксперимента, измерения и отчёт с рекомендациями.</p></div><div class="card prz-card"><h3>Входной контроль</h3><div class="prz-q">«Сравни партии транзисторов от двух поставщиков по разбросу параметров»</div><p>Агент измеряет выборку, сравнивает партии и даёт рекомендацию для закупки.</p></div><div class="card prz-card"><h3>Ресурсные испытания</h3><div class="prz-q">«Запусти 72-часовой прогон 20 источников питания; при выходе за допуск останови и сообщи»</div><p>Испытание идёт без присутствия персонала, отклонения фиксируются в журнале.</p></div><div class="card prz-card"><h3>Подготовка к аудиту</h3><div class="prz-q">«Собери протоколы по изделию за квартал для заказчика»</div><p>Агент формирует пакет с версиями методик, калибровок и цифровыми подписями.</p></div><div class="card prz-card"><h3>Обучение</h3><p>На учебной модели агент объясняет студенту, что видно на экране и как настроить прибор.</p></div></div>
+</div></section>
+<section class="prz-sec" data-r="m" style="padding-top:0"><div class="wrap">
+  <h2>Безопасность</h2>
+  <div class="g4"><div class="card prz-card"><h3>Данные остаются у вас</h3><p>Данные, протоколы и ИИ на промышленных моделях остаются внутри предприятия. Подключение внешних облачных сервисов по умолчанию запрещено.</p></div><div class="card prz-card"><h3>ИИ не управляет оборудованием напрямую</h3><p>Опасные режимы блокируются аппаратно, и агент не может эти блокировки снять. Методики и критерии годности утверждает человек.</p></div><div class="card prz-card"><h3>Защита и журнал</h3><p>Доверенная загрузка ПО, шифрование и полный журнал действий.</p></div><div class="card prz-card"><h3>Для гособоронзаказа и КИИ</h3><p>Сертифицированная российская криптография.</p></div></div>
+</div></section>
+
+<!-- инженер -->
+<section class="prz-sec" data-r="e" id="prz-e-arch"><div class="wrap">
+  <h2>Архитектура</h2>
+  <p class="sub">Прибор загружается в слот ПЛИС за секунды, остальные слоты продолжают работать. Коммутатор соединяет порты, приборы и объект испытаний без ручной перекоммутации.</p>
+  <div class="card arch" role="group" aria-label="Архитектура платформы: объект испытаний, коммутатор портов, аналоговый тракт и модули SMU, ПЛИС/SoC, API, «Дирижёр», клиент, MES/ERP"><div class="col"><div class="bx ob"><b>Объект испытаний</b>термокамера, зондовая станция, технологическая установка</div></div><div class="cn"><div class="ar">↔</div></div><div class="col"><div class="bx hw"><b>Коммутатор портов</b>ВЧ-матрица до 2 ГГц<br>DC-матрица (Кельвин, триакс)<br>запрет опасных маршрутов</div></div><div class="cn"><div class="ar">↔</div><div class="ar">↔</div></div><div class="col"><div class="bx hw"><b>Аналоговый тракт</b>АЦП до 5 Гвыб/с<br>ЦАП до 10 Гвыб/с</div><div class="bx hw"><b>Модули SMU</b>автономные, 4 квадранта</div></div><div class="cn"><div class="ar">↔</div><div class="ar">↔</div></div><div class="col"><div class="bx hw"><b>ПЛИС / SoC</b>слоты 1…8: виртуальные приборы (осциллограф, ПИД, синхронный детектор, SMU…)<br>аппаратные лимиты, interlock</div></div><div class="cn"><div class="ar">↔</div></div><div class="col"><div class="bx sw"><b>API</b>Python, REST / gRPC, SCPI / IVI, OPC UA, MQTT Sparkplug, MCP</div></div><div class="cn"><div class="ar">↔</div><div class="ar">↔</div><div class="ar">↔</div></div><div class="col"><div class="bx sw"><b>«Дирижёр»</b>LLM</div><div class="bx sw"><b>Клиент</b>ПК, веб</div><div class="bx sw"><b>MES / ERP</b>SECS/GEM</div></div><div class="sync">Синхронизация 10/100 МГц, 1PPS, триггеры · калибровка трактов</div><div class="lg"><span class="h"><i></i>аппаратная часть</span><span class="s"><i></i>программная часть</span></div></div>
+  <div class="g3" style="margin-top:16px">
+    <div class="card prz-card"><h3>Слоты ПЛИС и коммутатор</h3><p>Прибор загружается в слот за секунды (частичная реконфигурация), остальные слоты продолжают работу. Обмен сигналами идёт по внутренней шине с детерминированной задержкой. ВЧ- и DC-матрицы соединяют порты, приборы и объект испытаний без ручной перекоммутации, опасные маршруты запрещены аппаратно.</p></div>
+    <div class="card prz-card"><h3>Без лицевой панели</h3><p>Управление с ПК, планшета или из АСУ через API: Python, MATLAB, LabVIEW, REST/gRPC, MQTT Sparkplug, SCPI/IVI для наследуемого ATE-кода, OPC UA, MCP.</p></div>
+    <div class="card prz-card"><h3>Свои приборы (SDK)</h3><p>Собственный блок (VHDL/Verilog, HLS) загружается в отдельный слот ПЛИС с доступом к портам, коммутатору и шине и вызывается через тот же API, что и штатные приборы. Аппаратные лимиты и interlock действуют независимо от пользовательского кода.</p></div>
+  </div>
+</div></section>
+<section class="prz-sec" data-r="e" style="padding-top:0"><div class="wrap">
+  <h2>Линейка</h2>
+  <div class="tw"><table class="prz-t"><thead><tr><th>Параметр</th><th><span class="nw">Призма-У</span></th><th><span class="nw">Призма-Л</span></th><th><span class="nw">Призма-П</span></th><th><span class="nw">Призма-Х</span></th></tr></thead><tbody><tr><td><b>Для чего</b></td><td>Учебные лаборатории, выездные работы</td><td>НИОКР, лаборатории разработчиков</td><td>Промышленные стенды и ATE</td><td>ВЧ до 2 ГГц, полупроводники и фотоника</td></tr><tr><td><b>Аналоговые входы</b></td><td>2 × 12 бит, 125 Мвыб/с; 30 МГц</td><td>2 × 12 бит, 500 Мвыб/с; 200 МГц</td><td>4 × 12 бит / 5 Гвыб/с + 18 бит / 10 Мвыб/с; 600 МГц</td><td>8 × 14 бит / 5 Гвыб/с + 20 бит / 40 Мвыб/с; 2 ГГц</td></tr><tr><td><b>Аналоговые выходы</b></td><td>2 × 12 бит, 125 Мвыб/с; 20 МГц</td><td>2 × 16 бит, 1 Гвыб/с; 200 МГц</td><td>4 × 16 бит, 1,25 Гвыб/с; 500 МГц</td><td>8 × 14 бит, 10 Гвыб/с; 2 ГГц</td></tr><tr><td><b>SMU</b></td><td>2 × 0–12 В / 0,5 А, 1 квадрант</td><td>2 × ±50 В / ±1,5 А, 4 квадранта</td><td>4 × ±210 В / ±3 А, до 10 фА</td><td>до 8 модулей (0,1 фА, C-V, 20 А имп.) или 32 канала</td></tr><tr><td><b>Коммутатор портов</b></td><td>4×4, DC…30 МГц</td><td>4×4, DC…200 МГц</td><td>8×8, DC…600 МГц + DC-матрица</td><td>16×16, DC…2 ГГц + DC-матрица</td></tr><tr><td><b>Приборов одновременно</b></td><td>2</td><td>2</td><td>4</td><td>8</td></tr><tr><td><b>Опора, синхронизация</b></td><td>TCXO</td><td>TCXO; 10 МГц</td><td>OCXO; 10/100 МГц, триггеры</td><td>OCXO; 10/100 МГц, 1PPS, White Rabbit</td></tr><tr><td><b>Исполнение и сети</b></td><td>USB-C PD; USB, Ethernet, Wi-Fi (опц.)</td><td>Настольное; Ethernet, USB, Wi-Fi (опц.)</td><td>19″ / DIN, 24 В; 10 GbE</td><td>19″ 2U; 10 GbE / SFP+</td></tr><tr><td><b>LLM «Дирижёра»</b></td><td>Встроенная, на ПК или внешний агент</td><td>Встроенная, на ПК или внешний агент</td><td>Сервер заказчика или из поставки</td><td>Сервер заказчика или из поставки</td></tr><tr><td><b>Цена, тыс. ₽ без НДС</b></td><td class="prz-price">250</td><td class="prz-price">2 000</td><td class="prz-price">7 000</td><td class="prz-price">14 000 (4 модуля SMU) / 20 000 (8 модулей)</td></tr></tbody></table></div>
+  <div class="card prz-card" style="margin-top:16px"><h3><span class="nw">Призма-М</span>: многоканальный SMU для производственных стендов</h3><p>10 слотов тех же модулей, что у <span class="nw">Призма-Х</span>, до 40 каналов, без широкополосного тракта. 5 000 тыс. ₽ за 20 каналов, 9 500 тыс. ₽ за 40 каналов без НДС.</p></div>
+</div></section>
+<section class="prz-sec" data-r="e" style="padding-top:0"><div class="wrap">
+  <h2>Приборы, SMU и in-situ</h2>
+  <div class="g2">
+    <div class="card prz-card"><h3>Библиотека приборов (20+)</h3><div class="prz-lib"><span class="tag b">осциллограф и регистратор</span><span class="tag b">спектроанализатор</span><span class="tag b">генератор произвольной формы</span><span class="tag b">анализатор АЧХ/ФЧХ</span><span class="tag b">векторный анализатор цепей</span><span class="tag b">синхронный детектор</span><span class="tag b">фазометр</span><span class="tag b">ПИД</span><span class="tag b">цифровые фильтры</span><span class="tag b">логический и протокольный анализ</span><span class="tag b">измеритель коэффициента шума</span><span class="tag b">измеритель фазовых шумов</span><span class="tag b">LCR-метр</span><span class="tag b">рефлектометр</span><span class="tag b">стабилизация лазера</span><span class="tag b">нейросетевой фильтр в ПЛИС</span></div></div>
+    <div class="card prz-card"><h3>SMU</h3><p>Четырёхквадрантные каналы (кроме У): развёртки ВАХ, compliance, Кельвин, импульсы. У <span class="nw">Призма-Х</span> модули трёх типов: прецизионные (до 0,1 фА, C-V), сильноточные (импульсы до 20 А) и 4-канальные. Те же модули ставятся в <span class="nw">Призма-М</span>. Выше ±42 В только с interlock.</p></div>
+    <div class="card prz-card"><h3>In-situ</h3><p>Измерения прямо в термокамере, на зондовой станции, под электрическим стрессом или в процессе осаждения, без извлечения объекта. Переход «стресс → измерение» не более 10 мкс, синхронизация с внешним оборудованием по триггерам, OPC UA и SECS/GEM.</p></div>
+    <div class="card prz-card"><h3>Типовые задачи</h3><p>ВЧ-тракты и усилители (АЧХ, КСВ, коэффициент шума), источники питания (петли регулирования, переходные процессы), полупроводниковые приборы (ВАХ, C-V, надёжность), ФИС-приёмопередатчики (лазеры, модуляторы, фотодетекторы, юстировка волокна), стабилизация лазеров, материалы и датчики, солнечные элементы и аккумуляторы.</p></div>
+  </div>
+</div></section>
+<section class="prz-sec" data-r="e" style="padding-top:0"><div class="wrap">
+  <h2>«Дирижёр»: от запроса до протокола</h2>
+  <p class="sub">Пример запроса: «проверь партию №117 по ТУ 12.345: АЧХ, КСВ, коэффициент шума, ток потребления».</p>
+  <div class="steps"><div><b>Запрос</b><p>Задача формулируется на естественном языке</p></div><div><b>Спецификация</b><p>Агент превращает запрос в декларативную спецификацию: выбирает приборы, маршруты и режимы</p></div><div><b>Проверка</b><p>Лимиты проверяются на цифровом двойнике стенда</p></div><div><b>Утверждение</b><p>Инженер утверждает методику и критерии годности</p></div><div><b>Прогон и протокол</b><p>Детерминированный прогон в ПЛИС, протокол с хэш-подписью</p></div></div>
+  <p class="sub" style="margin-top:14px">LLM не участвует в контуре реального времени, лимиты и блокировки аппаратные. Без «Дирижёра» приборы полностью работают через API.</p>
+</div></section>
+<section class="prz-sec" data-r="e" style="padding-top:0"><div class="wrap">
+  <h2>Безопасность</h2>
+  <div class="g3">
+    <div class="card prz-card"><h3>Оборудование и объект испытаний</h3><p>LLM не замкнута в контур реального времени. Лимиты, interlock и запрет опасных маршрутов реализованы аппаратно и программно не снимаются. Сгенерированные спецификации проходят проверку по схеме, песочницу и прогон на цифровом двойнике, методику и критерии годности утверждает инженер.</p></div>
+    <div class="card prz-card"><h3>Доступ и данные</h3><p>Только аутентифицированный API с ролями и неизменяемым журналом, сервисный порт пломбируется. mTLS/802.1X, порты закрыты по умолчанию, SECS/GEM и MQTT через шлюз в выделенном сегменте. Доверенная загрузка, подписанные обновления, шифрование данных и протоколов. Криптопрофили: «РФ» (ГОСТ, сертифицированные СКЗИ) и «международный» (в том числе постквантовые алгоритмы).</p></div>
+    <div class="card prz-card"><h3>Размещение LLM</h3><p>Для П, Х и М данные и LLM не покидают контур предприятия. Для У и Л внешний агент подключается только по явному разрешению администратора.</p></div>
+  </div>
+</div></section>
+<section class="prz-sec" data-r="e" style="padding-top:0"><div class="wrap">
+  <h2>Метрология и интеграция</h2>
+  <div class="g2">
+    <div class="card prz-card"><h3>Метрология</h3><p>Измерительный тракт относится к средствам измерений утверждённого типа. Метрологически значимое ПО идентифицируется по ГОСТ Р 8.654, калибровка учитывает маршруты коммутатора, перед сменой выполняется самопроверка loopback.</p></div>
+    <div class="card prz-card"><h3>Интеграция</h3><p>OPC UA, REST/MQTT в MES/ERP, SECS/GEM для полупроводниковых линий.</p></div>
+  </div>
+</div></section>
+
+<section class="prz-sec" style="padding-top:0"><div class="wrap">
+  <div class="need" style="margin-bottom:18px"><b>Нужно от вас:</b> подтвердить, можно ли публиковать ориентиры цен для изделия в разработке, и дать ожидаемые сроки первых образцов (сейчас на странице только пометка «в разработке»). Проверить формулировку про «средства измерений утверждённого типа»: для разрабатываемого прибора утверждение типа ещё не получено.</div>
+  <div class="req" style="grid-template-columns:1fr auto;align-items:center"><div><h2>Расширенное описание по запросу</h2><p>Характеристики по моделям, метрологические характеристики, модули SMU, типовые применения (в том числе для приёмопередатчиков на ФИС), безопасность и бизнес-модель.</p></div><a class="btn" href="#req" data-kind="prizma">Запросить описание</a></div>
+</div></section>
+</div>
+
 <div class="page" id="p-micro">
 <div class="pagehead"><div class="wrap"><div class="eyebrow">ПОСТАВКА И ЗАПУСК ОБОРУДОВАНИЯ</div>
   <h1>Оснащение предприятий микроэлектроники</h1>
@@ -1485,7 +1641,7 @@ document.addEventListener('visibilitychange',run);
 <div class="page" id="p-rnd">
 <div class="pagehead"><div class="wrap"><div class="eyebrow">НИОКР</div>
   <h1>НИОКР. Проработанные пакеты и заказные разработки</h1>
-  <p>Восемь взаимосвязанных проектов на общей базе радиомодулей, антенных систем, контроллеров и SDR собственной разработки. На выходе изделия, пригодные к мелкосерийному и серийному производству. Стоимость и условия обсуждаем индивидуально.</p>
+  <p>Шесть взаимосвязанных проектов на общей базе радиомодулей, антенных систем, контроллеров и SDR собственной разработки. На выходе изделия, пригодные к мелкосерийному и серийному производству. Стоимость и условия обсуждаем индивидуально.</p>
   <div class="cta"><a class="btn" href="#rnd-form" data-scroll="rnd-form">Обсудить проект</a></div></div></div>
 <section><div class="wrap" id="rndList"></div>
   <div class="wrap"></div>
@@ -1533,7 +1689,7 @@ document.addEventListener('visibilitychange',run);
 <div class="page" id="p-req">
 <div class="pagehead"><div class="wrap"><div class="eyebrow">ЗАПРОС</div><h1>Расскажите о задаче</h1><p>Выберите направление, форма подстроится.</p></div></div>
 <section><div class="wrap"><div class="req"><div><p>Стоимость разработки электроники от 2 млн ₽ в месяц. Условия НИОКР обсуждаем индивидуально.</p>
-  <label style="margin-top:14px">Направление<select id="kindSel"><option value="dev">Разработка электроники</option><option value="ctrl">Контроллер QT-BoX</option><option value="micro">Оборудование и материалы для микроэлектроники</option><option value="rnd">НИОКР</option><option value="gen">Другой вопрос</option></select></label></div>
+  <label style="margin-top:14px">Направление<select id="kindSel"><option value="dev">Разработка электроники</option><option value="ctrl">Контроллер QT-BoX</option><option value="micro">Оборудование и материалы для микроэлектроники</option><option value="prizma">Приборы «Призма» (в разработке)</option><option value="rnd">НИОКР</option><option value="gen">Другой вопрос</option></select></label></div>
   <div id="reqHost"></div></div></div></section>
 </div>
 </main>
@@ -1595,8 +1751,10 @@ var RND=[
   ['Пассивная радиолокация','Используются излучения станций цифрового ТВ и других источников. Приёмники размещаются на столбах уличного освещения и определяют характеристики объектов в воздухе без собственного излучения.','Объекты размером 25–50 см · высота от 20–30 м до 3–10 км · скорость 0–150 м/с · дальность до 50 км','Макет 10–14 нед. · прототип 23–30 нед. · опытный образец 37–48 нед.'],
   ['Радиолокация с фазированной антенной решёткой','Радар X-диапазона с ЛЧМ-модуляцией, размером с ноутбук, массой 2,5–7 кг. Обнаружение и сопровождение объектов в воздухе, на земле и на воде.','Дальность от 25 м до 2 или 5 км (два варианта) · 16 каналов · скорость 0,5–200 м/с · разрешение по дальности для групп 1–1,5 м','Прототип 25–28 нед. · опытный образец 48–56 нед.']]]
 ];
+/* Customer asked to hide these two packages for now; delete the entries below to bring them back. */
+var RND_HIDE=['Альтернативная навигация в группе','Сверхширокополосная (UWB) связь и навигация'];
 var RIMG={'0-0':'assets/nioks/n11.webp','0-1':'assets/nioks/n12.webp','1-0':'assets/nioks/n21.webp','1-1':'assets/nioks/n22.webp','1-2':'assets/nioks/n23.webp','1-3':'assets/nioks/n24.webp','2-0':'assets/nioks/n31.webp','2-1':'assets/nioks/n32.webp'};
-$('rndList').innerHTML='<div class="rbar"><button class="btn ghost sm" type="button" id="rndOpen">Развернуть все</button><button class="btn sm" type="button" id="rndClose">Свернуть все</button></div>'+RND.map(function(g,gi){return '<h2 style="margin-top:24px;font-size:26px">'+g[0]+'</h2>'+(gi===2?'<p class="sub" style="margin-top:8px">Подробности по проектам радиолокации предоставляем по запросу.</p>':'')+'<div style="margin-top:12px">'+g[1].map(function(p,pi){var im=RIMG[gi+'-'+pi];return '<details><summary><span>'+p[0]+'</span></summary><div class="in">'+(im?'<img class="fig" loading="lazy" src="'+im+'" alt="">':'')+'<p>'+p[1]+'</p><h4 data-r="e">Характеристики</h4><p data-r="e">'+p[2]+'</p><h4>Сроки, от начала работ</h4><p>'+p[3]+'</p></div></details>'}).join('')+'</div>'}).join('');
+$('rndList').innerHTML='<div class="rbar"><button class="btn ghost sm" type="button" id="rndOpen">Развернуть все</button><button class="btn sm" type="button" id="rndClose">Свернуть все</button></div>'+RND.map(function(g,gi){return '<h2 style="margin-top:24px;font-size:26px">'+g[0]+'</h2>'+(gi===2?'<p class="sub" style="margin-top:8px">Подробности по проектам радиолокации предоставляем по запросу.</p>':'')+'<div style="margin-top:12px">'+g[1].map(function(p,pi){if(RND_HIDE.indexOf(p[0])>=0)return '';var im=RIMG[gi+'-'+pi];return '<details><summary><span>'+p[0]+'</span></summary><div class="in">'+(im?'<img class="fig" loading="lazy" src="'+im+'" alt="">':'')+'<p>'+p[1]+'</p><h4 data-r="e">Характеристики</h4><p data-r="e">'+p[2]+'</p><h4>Сроки, от начала работ</h4><p>'+p[3]+'</p></div></details>'}).join('')+'</div>'}).join('');
 addEventListener('DOMContentLoaded',function(){var b=document.getElementById('zmBox'),im=document.getElementById('zmImg'),op=document.getElementById('zmOpen'),L=document.getElementById('rndList'),last=null;if(!b||!L)return;
 function open(t){last=t;im.src=t.currentSrc||t.src;im.alt=t.alt||'';op.href=im.src;b.hidden=false;document.body.style.overflow='hidden';b.querySelector('.zmc').focus()}
 function close(){b.hidden=true;document.body.style.overflow='';im.removeAttribute('src');if(last&&last.focus)last.focus()}
@@ -1625,6 +1783,7 @@ function buildForm(kind){
   h+='<label>Контактное лицо<input type="text" name="fio" autocomplete="name"></label><label>Телефон (по желанию)<input type="tel" name="tel" autocomplete="tel"></label>';
   if(kind==='dev'){DEVQ.forEach(function(q,i){h+=fld(n+'d'+i,q[0],q[1])})}
   else if(kind==='ctrl'){h+=fld(n+'c0','Что нужно автоматизировать','t')+fld(n+'c1','Какие сигналы и интерфейсы нужны (входы, выходы, DALI, RS-485 и т.д.)','t')+fld(n+'c2','Нужна ли SCADA и какая','i')+fld(n+'c3','Количество комплектов','i')}
+  else if(kind==='prizma'){h+=fld(n+'z0','Интересующая модель','s:Призма-У|Призма-Л|Призма-П|Призма-Х|Призма-М|Пока не знаю')+fld(n+'z1','Желаемые сроки','i')+fld(n+'z2','Что нужно измерять и испытывать','t')+fld(n+'z3','Нужен ли ИИ-агент «Дирижёр»','s:Да|Нет|Обсудим')}
   else if(kind==='rnd'){h+=fld(n+'r0','Направление','s:Навигация|Связь|Радиолокация|Другое')+fld(n+'r1','Желаемые сроки','i')+fld(n+'r2','Опишите задачу','t')}
   else if(kind==='micro'){h+='<div class="full">'+MQ.map(function(g,gi){return '<details'+(gi===0?' open':'')+'><summary>'+g[0]+'</summary><div class="in" style="display:grid;gap:10px">'+g[1].map(function(q,qi){return fld(n+'m'+gi+'_'+qi,q[0],q[1])}).join('')+'</div></details>'}).join('')+'</div>'}
   else{h+=fld(n+'g0','Ваш вопрос','t')}
@@ -1680,7 +1839,7 @@ if(btn&&dlg){btn.onclick=function(e){e.preventDefault();e.stopPropagation();keep
  dlg.addEventListener('close',function(){restoreY();if(dlg.returnValue!=='print')setTimeout(function(){keepY=null},900);if(dlg.returnValue==='print'){var r=dlg.querySelector('input[name=prm]:checked');mode=r?r.value:'plain';setTimeout(function(){window.print()},80)}dlg.returnValue=''})}
 })();
 /* ---------- маршрутизация, роли, пробелы ---------- */
-var PAGES=['home','dev','ctrl','micro','rnd','docs','about','req'],viewers={};
+var PAGES=['home','dev','ctrl','prizma','micro','rnd','docs','about','req'],viewers={};
 function route(){
   var raw=(location.hash||'#home').slice(1).split('/'),h=raw[0],sub=raw[1]||'';if(PAGES.indexOf(h)<0||h==='docs')h='home';var hs=h+(h==='ctrl'&&sub?'/'+sub:'');if(h==='ctrl')ctrlSub(sub);
   PAGES.forEach(function(p){$('p-'+p).classList.toggle('on',p===h)});
@@ -2284,5 +2443,35 @@ if('IntersectionObserver' in window)new IntersectionObserver(es=>{if(es[0].isInt
 <script>(function(){var f=document.getElementById("bxFrame");if(!f)return;function sync(){try{var d=f.contentDocument&&f.contentDocument.documentElement;if(!d)return;var t=document.documentElement.dataset.eff==="light"?"light":"dark";if(d.getAttribute("data-theme")!==t)d.setAttribute("data-theme",t)}catch(e){}}f.addEventListener("load",function(){sync();setTimeout(sync,300);setTimeout(sync,1200)});new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["data-eff"]});sync()})();</script>
 <script>(function(){function n(t){return t.replace(/\u00a0/g," ").replace(/\s+/g," ").trim().toLowerCase()}document.querySelectorAll(".csub").forEach(function(c){var h=c.querySelector(".pagehead h1"),sec=c.querySelector("section h2");if(!h||!sec)return;var a=n(h.textContent),b=n(sec.textContent);if(a&&b&&(a.indexOf(b)>-1||b.indexOf(a)>-1)){sec.style.display="none";var x=sec.nextElementSibling;if(x&&x.classList.contains("sub"))x.style.display="none"}})})();</script>
 <script>(function(){document.querySelectorAll(".tw").forEach(function(w){if(w.classList.contains("mod"))return;var t=w.querySelector("table"),hd=t&&t.querySelectorAll("thead th");if(!hd||!hd.length)return;var h=[].map.call(hd,function(x){return x.textContent.trim()});t.querySelectorAll("tbody tr").forEach(function(r){[].forEach.call(r.children,function(c,i){if(c.tagName==="TD"&&h[i])c.setAttribute("data-label",h[i])})});w.classList.add("stk")})})();</script>
+
+<script>
+(function(){
+var D={
+ u:{n:'Призма-У',p:'250 тыс. ₽ без НДС',q:['Сколько рабочих мест в лаборатории и нужен ли студентам ИИ-помощник?','Нужна ли работа вне лаборатории, с питанием от USB-C?']},
+ l:{n:'Призма-Л',p:'2 000 тыс. ₽ без НДС',q:['Какие приборы из библиотеки нужны одновременно (до двух) и в какой полосе до 200 МГц?','Нужны ли каналы источника-измерителя ±50 В / ±1,5 А?']},
+ p:{n:'Призма-П',p:'7 000 тыс. ₽ без НДС',q:['Сколько стендов и в каком исполнении: стойка 19″ или DIN-рейка?','С какими системами нужна связь: MES, ERP, OPC UA?','ИИ-агента разместить на вашем сервере или взять сервер из поставки?']},
+ x:{n:'Призма-Х',p:'14 000 тыс. ₽ (4 модуля) / 20 000 тыс. ₽ (8 модулей), без НДС',q:['Какие частоты и токи нужно измерять: хватит четырёх модулей источников-измерителей или нужно восемь?','Нужна ли синхронизация с зондовой станцией, термокамерой или технологической установкой?']},
+ m:{n:'Призма-М',p:'5 000 тыс. ₽ (20 каналов) / 9 500 тыс. ₽ (40 каналов), без НДС',q:['Сколько каналов нужно: 20 или 40?','Какие напряжения и токи нужны на канал?']}
+};
+var chart=document.getElementById('przChart'),res=document.getElementById('przRes'),tbl=document.getElementById('przTbl');
+if(!chart||!res||!tbl)return;
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function pick(k){
+ [].forEach.call(document.querySelectorAll('.prz-pick .chip'),function(b){var on=b.dataset.m===k;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false')});
+ [].forEach.call(tbl.querySelectorAll('tbody tr'),function(r){r.classList.toggle('on',r.dataset.m===k)});
+ [].forEach.call(chart.querySelectorAll('.pt'),function(g){g.classList.toggle('on',g.dataset.m===k)});
+ chart.classList.add('pick');
+ var d=D[k];
+ res.innerHTML='<h3>'+d.n+'</h3><div class="pv">'+d.p+'</div><p style="margin:0;color:var(--mute);font-size:14.5px">Что стоит обсудить до заказа:</p><ul>'+d.q.map(function(q){return '<li>'+esc(q)+'</li>'}).join('')+'</ul><a class="btn" href="#req" data-kind="prizma" data-model="'+d.n+'">Запросить описание и расчёт</a>';
+}
+document.querySelector('.prz-pick').addEventListener('click',function(e){var b=e.target.closest('.chip');if(b)pick(b.dataset.m)});
+})();
+document.addEventListener('click',function(e){
+ var a=e.target.closest('a[data-kind]');if(!a)return;
+ var s=document.getElementById('kindSel');if(!s)return;
+ s.value=a.dataset.kind;if(typeof mountReq==='function')mountReq();
+ if(a.dataset.model){var f=document.querySelector('#reqHost form select');if(f)f.value=a.dataset.model}
+});
+</script>
 </body>
 </html>
