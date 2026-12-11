@@ -1712,7 +1712,7 @@ document.addEventListener('visibilitychange',run);
 <section><div class="wrap">
   <div class="g2">
     <div class="card"><h3>Реквизиты</h3><p>ООО НПО «КвинтТех»<br>ОГРН 1077760630661, ИНН 7735533858<br>124498, Москва, Зеленоград, Георгиевский пр-т, д. 5, стр. 2<br>Банковские реквизиты и документы направляем по запросу.</p></div>
-    <div class="card"><h3>Поддержка инноваций</h3><a href="https://www.fasie.ru" target="_blank" rel="noopener" class="fslink" aria-label="Фонд содействия инновациям, fasie.ru"><img class="fs fs-d" src="assets/img/partners/fasie-dark.png" alt="Фонд содействия инновациям" width="334" height="190" loading="lazy" style="height:72px;width:auto"><img class="fs fs-l" src="assets/img/partners/fasie-light.png" alt="Фонд содействия инновациям" width="376" height="211" loading="lazy" style="height:72px;width:auto"></a><p style="margin-top:12px">Проекты компании поддерживает Фонд содействия инновациям.</p><p style="margin-top:10px"><a href="https://www.fasie.ru">fasie.ru</a></p></div>
+    <div class="card"><h3>Поддержка инноваций</h3><a href="https://www.fasie.ru" target="_blank" rel="noopener" class="fslink" aria-label="Фонд содействия инновациям, fasie.ru"><img class="fs fs-d" src="assets/img/partners/fasie-dark.png" alt="Фонд содействия инновациям" width="334" height="190" loading="lazy" style="height:104px;width:auto"><img class="fs fs-l" src="assets/img/partners/fasie-light.png" alt="Фонд содействия инновациям" width="376" height="211" loading="lazy" style="height:104px;width:auto"></a><p style="margin-top:12px">Проекты компании поддерживает Фонд содействия инновациям.</p><p style="margin-top:10px"><a href="https://www.fasie.ru">fasie.ru</a></p></div>
   </div>
   
 </div></section>
@@ -1743,8 +1743,8 @@ document.addEventListener('visibilitychange',run);
 
 <footer><div class="wrap ft">
   <div>ООО НПО «КвинтТех», 2007–2026<br>ОГРН 1077760630661 · ИНН 7735533858<br>Москва, Зеленоград, Георгиевский пр-т, д. 5, стр. 2</div>
-  <div>Связаться: <a href="#req">через форму запроса</a><br><a href="#" id="prBtn">Версия для печати</a><br><a href="#about">Политика обработки персональных данных</a> (текст нужен от вас)<br><a href="#consent" data-legal="consent">Согласие на обработку персональных данных</a><br><a href="#cookies" id="ckOpen">Настройки cookie</a></div>
-  <div class="fsft">При поддержке:<a href="https://www.fasie.ru" target="_blank" rel="noopener" class="fslink" aria-label="Фонд содействия инновациям, fasie.ru"><img class="fs fs-d" src="assets/img/partners/fasie-dark.png" alt="Фонд содействия инновациям" width="334" height="190" loading="lazy" style="height:48px;width:auto"><img class="fs fs-l" src="assets/img/partners/fasie-light.png" alt="Фонд содействия инновациям" width="376" height="211" loading="lazy" style="height:48px;width:auto"></a></div>
+  <div>Связаться: <a href="#req">через форму запроса</a><br><a href="#" id="prBtn">Версия для печати</a><br><a href="#privacy" data-legal="privacy">Политика обработки персональных данных</a><br><a href="#consent" data-legal="consent">Согласие на обработку персональных данных</a><br><a href="#cookies" id="ckOpen">Настройки cookie</a></div>
+  <div class="fsft">При поддержке:<a href="https://www.fasie.ru" target="_blank" rel="noopener" class="fslink" aria-label="Фонд содействия инновациям, fasie.ru"><img class="fs fs-d" src="assets/img/partners/fasie-dark.png" alt="Фонд содействия инновациям" width="334" height="190" loading="lazy" style="height:84px;width:auto"><img class="fs fs-l" src="assets/img/partners/fasie-light.png" alt="Фонд содействия инновациям" width="376" height="211" loading="lazy" style="height:84px;width:auto"></a></div>
 </div></footer>
 
 <dialog id="prDlg"><form method="dialog"><h3>Печать страницы</h3><p>Печатается текущая страница. Свёрнутые блоки раскрываются, карточки и строки таблиц не разрезаются границей листа.</p>
@@ -1835,7 +1835,7 @@ function buildForm(kind){
   else if(kind==='micro'){h+='<div class="full">'+MQ.map(function(g,gi){return '<details'+(gi===0?' open':'')+'><summary>'+g[0]+'</summary><div class="in" style="display:grid;gap:10px">'+g[1].map(function(q,qi){return fld(n+'m'+gi+'_'+qi,q[0],q[1])}).join('')+'</div></details>'}).join('')+'</div>'}
   else{h+=fld(n+'g0','Ваш вопрос','t')}
   h+='<div class="hp" aria-hidden="true"><label>Сайт<input type="text" name="hp" tabindex="-1" autocomplete="off"></label></div>';
-  h+='<label class="full chk"><input type="checkbox" name="ok"> Даю <a href="#consent" data-legal="consent">согласие на обработку персональных данных</a> в соответствии с Федеральным законом № 152‑ФЗ</label>';
+  h+='<label class="full chk"><input type="checkbox" name="ok"> Даю <a href="#consent" data-legal="consent">согласие на обработку персональных данных</a> в соответствии с Федеральным законом № 152‑ФЗ и ознакомлен с <a href="#privacy" data-legal="privacy">Политикой обработки персональных данных</a></label>';
   h+='<button class="btn full" type="submit">Отправить запрос</button><div class="full fmsg" role="status"></div></form>';
   return h;
 }
@@ -2564,8 +2564,61 @@ document.addEventListener('click',function(e){
 <h2>8. Связь с другими документами</h2>
 <p>Порядок обработки данных подробнее описан в Политике обработки персональных данных, которая размещена на сайте.</p>
 </template>
+<template id="tplPrivacy"><h1>Политика обработки персональных данных</h1>
+<p><small>Редакция от 11 декабря 2026 года. Действует с момента публикации на сайте.</small></p>
+
+<p>Настоящий документ определяет условия получения и обработки персональных данных пользователя, обратившегося к сайту qtsolar.com и его сервисам (далее — «Сайт», «Пользователь»), правообладателем сайта — обществом с ограниченной ответственностью НПО «КвинтТех», ОГРН 1077760630661, ИНН 7735533858, адрес: Москва, Зеленоград, Георгиевский пр-т, д. 5, стр. 2 (далее — «Оператор»).</p>
+<p>Пользователь передаёт Оператору персональные данные в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных». Данные поступают, когда Пользователь заполняет поля формы запроса на Сайте или сообщает их Оператору иным способом, например в переписке по этому запросу.</p>
+<p>Условия согласия на обработку данных изложены в отдельном документе «<a href="#consent" data-legal="consent">Согласие на обработку персональных данных</a>». Пользователь даёт его, когда отмечает поле согласия и отправляет форму. Простое посещение Сайта согласием не считается.</p>
+
+<h2>1. Какие данные обрабатываются</h2>
+<ul>
+<li>данные из формы запроса: организация, контактное лицо, рабочая электронная почта, телефон (по желанию), выбранное направление, тема и текст запроса;</li>
+<li>технические данные, которые передаёт браузер: IP-адрес, тип браузера и устройства, адрес страницы, время обращения; они нужны, чтобы Сайт работал и был защищён от сбоев, спама и злоупотреблений;</li>
+<li>данные счётчика «Яндекс Метрика» (cookie, идентификаторы, сведения о просмотренных страницах), только если Пользователь нажал «Принять» в уведомлении о cookie (раздел 7). Перечень таких данных приведён на сайте «Яндекс Метрики».</li>
+</ul>
+<p>Просим не указывать в запросе данные о здоровье, паспортные данные и сведения о третьих лицах: для работы над запросом они не нужны.</p>
+
+<h2>2. Достоверность данных</h2>
+<p>Пользователь подтверждает, что указанные данные принадлежат ему или организации, от имени которой он действует, и что он вправе их передавать. За последствия указания неточных или чужих данных отвечает Пользователь.</p>
+
+<h2>3. Цели обработки</h2>
+<ul>
+<li>ответить на запрос Пользователя, обсудить задачу и подготовить предложение;</li>
+<li>вести переписку и связываться с Пользователем по указанным им контактам по теме запроса;</li>
+<li>обеспечивать работу и безопасность Сайта и формы, защищать их от спама;</li>
+<li>при согласии на аналитические cookie: анализировать, как посетители пользуются Сайтом, и улучшать его.</li>
+</ul>
+<p>Данные из формы не используются для рекламных и информационных рассылок и профилирования. Для рассылок понадобится отдельное согласие.</p>
+
+<h2>4. Действия с данными</h2>
+<p>Оператор вправе совершать с данными следующие действия с использованием средств автоматизации и без них: сбор, запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передачу в случаях, указанных в разделе 5, блокирование, удаление и уничтожение.</p>
+
+<h2>5. Передача данных и защита</h2>
+<ul>
+<li>Запрос записывается на сервер Оператора на территории Российской Федерации и приходит сотрудникам Оператора по электронной почте. Доступ есть только у тех, кому он нужен для ответа.</li>
+<li>Для работы Сайта и почты Оператор может привлекать хостинг-провайдера и почтовый сервис. Они обрабатывают данные по поручению Оператора, только для этих целей и обязаны сохранять их конфиденциальность.</li>
+<li>Данные счётчика «Яндекс Метрика» (только при согласии на аналитические cookie) обрабатывает ООО «Яндекс» на условиях своей политики.</li>
+<li>Другим лицам данные не передаются, кроме случаев, прямо предусмотренных законом, например по запросу государственных органов.</li>
+<li>Сайт работает по защищённому протоколу HTTPS.</li>
+</ul>
+
+<h2>6. Срок хранения и отзыв согласия</h2>
+<p>Данные хранятся, пока идёт переписка и работа по запросу, и не дольше трёх лет после последнего контакта. После этого они удаляются. Данные счётчика хранятся в срок, который установлен настройками счётчика.</p>
+<p>Пользователь вправе в любое время отозвать согласие, а также узнать, какие данные о нём обрабатываются, потребовать исправить, ограничить или удалить их. Для этого нужно направить письменное заявление по адресу Оператора или отправить запрос через <a href="#req">форму на Сайте</a> с темой «Отзыв согласия». Чтобы данные не попали постороннему, Оператор может попросить подтвердить, что обращение исходит от Пользователя. После отзыва Оператор прекращает обработку и удаляет данные в срок, установленный законом, если нет иного законного основания для хранения.</p>
+<p>Если Пользователь считает, что его права нарушены, он вправе обратиться в Роскомнадзор или в суд.</p>
+
+<h2>7. Cookie и данные браузера</h2>
+<p>Сайт использует два вида данных в браузере. Необходимые: тема оформления, режим просмотра и положение на странице; они хранятся только на устройстве Пользователя и Оператору не передаются. Аналитические: счётчик «Яндекс Метрика», который собирает cookie, идентификаторы и IP-адрес. Cookie и IP-адрес Оператор считает персональными данными, поэтому счётчик запускается только после того, как Пользователь нажал «Принять» в уведомлении о cookie. Если выбрано «Только необходимые», счётчик не загружается. Запись действий посетителей на странице (Вебвизор) не используется. Выбор можно изменить в любой момент по ссылке «Настройки cookie» внизу Сайта.</p>
+
+<h2>8. Внешние ссылки</h2>
+<p>Часть материалов (брошюры и презентации) открывается на сторонних сайтах и в облачных хранилищах. Их политика обработки данных не связана с политикой Оператора.</p>
+
+<h2>9. Изменения</h2>
+<p>Оператор может обновлять эту политику. Актуальная версия всегда размещена по этому адресу.</p>
+</template>
 <dialog id="legalDlg" aria-label="Согласие на обработку персональных данных"><div class="lh"><button type="button" class="btn ghost" id="legalX">Закрыть</button></div><div class="lb" id="legalBody"></div></dialog>
-<div id="ckBar" role="region" aria-label="Уведомление о cookie" hidden><p>Сайт сохраняет в браузере настройки интерфейса. С вашего согласия мы также подключаем счётчик «Яндекс Метрика»: он использует cookie и IP-адрес, которые считаются персональными данными. Подробнее в <a href="#consent" data-legal="consent">согласии</a> и политике обработки данных.</p><div class="btns"><button type="button" class="btn" id="ckYes">Принять</button><button type="button" class="btn ghost" id="ckNo">Только необходимые</button></div></div>
+<div id="ckBar" role="region" aria-label="Уведомление о cookie" hidden><p>Сайт сохраняет в браузере настройки интерфейса. С вашего согласия мы также подключаем счётчик «Яндекс Метрика»: он использует cookie и IP-адрес, которые считаются персональными данными. Подробнее в <a href="#consent" data-legal="consent">согласии</a> и <a href="#privacy" data-legal="privacy">политике обработки данных</a>.</p><div class="btns"><button type="button" class="btn" id="ckYes">Принять</button><button type="button" class="btn ghost" id="ckNo">Только необходимые</button></div></div>
 <script>(function(){
 var KEY='qt_cookie_choice';
 // Analytics loaders run only after the visitor pressed "Принять". Add counter loaders here, e.g. Yandex Metrika.
@@ -2579,8 +2632,9 @@ document.getElementById('ckYes').addEventListener('click',function(){set('all');
 document.getElementById('ckNo').addEventListener('click',function(){set('necessary');apply()});
 document.getElementById('ckOpen').addEventListener('click',function(e){e.preventDefault();bar.hidden=false});
 var dlg=document.getElementById('legalDlg'),body=document.getElementById('legalBody');
-function openLegal(){body.innerHTML=document.getElementById('tplConsent').innerHTML;if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}
-document.addEventListener('click',function(e){var a=e.target.closest('a[data-legal]');if(!a)return;if(a.getAttribute('target')==='_blank')return;e.preventDefault();openLegal()});
+function openLegal(kind){var t=kind==='privacy'?'tplPrivacy':'tplConsent';body.innerHTML=document.getElementById(t).innerHTML;dlg.setAttribute('aria-label',kind==='privacy'?'Политика обработки персональных данных':'Согласие на обработку персональных данных');body.scrollTop=0;if(!dlg.open){if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}}
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-legal]');if(!a)return;if(a.getAttribute('target')==='_blank')return;e.preventDefault();openLegal(a.getAttribute('data-legal'))});
+document.getElementById('legalBody').addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(a&&!a.hasAttribute('data-legal')){dlg.close?dlg.close():dlg.removeAttribute('open')}});
 document.getElementById('legalX').addEventListener('click',function(){dlg.close?dlg.close():dlg.removeAttribute('open')});
 dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
 apply();
