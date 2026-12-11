@@ -60,7 +60,7 @@ section h2{font-size:clamp(25px,3vw,36px);font-weight:800;margin-bottom:12px}
 .card p,.card li{color:var(--mute);font-size:14.5px}
 .card h3{font-size:18px;margin-bottom:8px}
 .card ul{margin:8px 0 0;padding-left:18px}
-.g2,.g3,.g4,.g6{display:grid;gap:16px}.g6{grid-template-columns:repeat(6,minmax(0,1fr))}.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.cg .cl{display:flex;align-items:center;justify-content:center;min-height:96px;padding:18px 22px}.cg .lg{display:block;height:40px;max-width:100%;aspect-ratio:var(--ar);background:var(--text);opacity:.82;-webkit-mask:var(--u) center/contain no-repeat;mask:var(--u) center/contain no-repeat;transition:opacity .2s}.cg .cl:hover .lg{opacity:1}@media(max-width:620px){.cg{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.cg .cl{min-height:80px;padding:14px}.cg .lg{height:32px}}
+.g2,.g3,.g4,.g6{display:grid;gap:16px}.g6{grid-template-columns:repeat(6,minmax(0,1fr))}.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.cg .cl{display:flex;align-items:center;justify-content:center;min-height:96px;padding:18px 22px}.cg .lg{display:block;height:40px;max-width:100%;aspect-ratio:var(--ar);background:var(--text);opacity:.82;-webkit-mask:var(--u) center/contain no-repeat;mask:var(--u) center/contain no-repeat;transition:opacity .2s}.cg .cl:hover .lg{opacity:1}@media(max-width:620px){.cg{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.cg .cl{min-height:80px;padding:14px}.cg .lg{height:32px}}.fslink{display:inline-block;line-height:0}.fs-l{display:none}html[data-eff="light"] .fs-d{display:none}html[data-eff="light"] .fs-l{display:inline-block}.fsft{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
 .g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .tag{display:inline-block;font:600 12px var(--mono);color:var(--gold);border:1px solid #4a3d16;border-radius:999px;padding:2px 10px;margin:0 6px 6px 0}
 .tag.b{color:var(--blue);border-color:#17435a}
@@ -295,7 +295,7 @@ body[data-role=e] [data-r=m]{display:none!important}
 label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:700}
 label.full,.full{grid-column:1/-1}
 input[type=text],input[type=email],input[type=tel],select,textarea{padding:11px;border-radius:8px;border:1px solid #6f5413;font:inherit;background:#fff;color:#0a0c10;width:100%}
-.chk{flex-direction:row;gap:10px;font-weight:500;font-size:12.5px}
+.chk{display:block;font-weight:500;font-size:12.5px;line-height:1.5}.chk input{display:inline-block;width:auto;margin:0 8px 0 0;vertical-align:-2px}.chk a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .req .btn{background:#0a0c10;color:var(--gold)}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .fmsg{font-size:14px;font-weight:700}
@@ -1712,7 +1712,7 @@ document.addEventListener('visibilitychange',run);
 <section><div class="wrap">
   <div class="g2">
     <div class="card"><h3>Реквизиты</h3><p>ООО НПО «КвинтТех»<br>ОГРН 1077760630661, ИНН 7735533858<br>124498, Москва, Зеленоград, Георгиевский пр-т, д. 5, стр. 2<br>Банковские реквизиты и документы направляем по запросу.</p></div>
-    <div class="card"><h3>Поддержка инноваций</h3><p>Проекты компании поддерживает Фонд содействия инновациям.</p><p style="margin-top:10px"><a href="https://www.fasie.ru">fasie.ru</a></p></div>
+    <div class="card"><h3>Поддержка инноваций</h3><a href="https://www.fasie.ru" target="_blank" rel="noopener" class="fslink" aria-label="Фонд содействия инновациям, fasie.ru"><img class="fs fs-d" src="assets/img/partners/fasie-dark.png" alt="Фонд содействия инновациям" width="334" height="190" loading="lazy" style="height:72px;width:auto"><img class="fs fs-l" src="assets/img/partners/fasie-light.png" alt="Фонд содействия инновациям" width="376" height="211" loading="lazy" style="height:72px;width:auto"></a><p style="margin-top:12px">Проекты компании поддерживает Фонд содействия инновациям.</p><p style="margin-top:10px"><a href="https://www.fasie.ru">fasie.ru</a></p></div>
   </div>
   
 </div></section>
@@ -1744,7 +1744,7 @@ document.addEventListener('visibilitychange',run);
 <footer><div class="wrap ft">
   <div>ООО НПО «КвинтТех», 2007–2026<br>ОГРН 1077760630661 · ИНН 7735533858<br>Москва, Зеленоград, Георгиевский пр-т, д. 5, стр. 2</div>
   <div>Связаться: <a href="#req">через форму запроса</a><br><a href="#" id="prBtn">Версия для печати</a><br><a href="#about">Политика обработки персональных данных</a> (текст нужен от вас)<br><a href="#consent" data-legal="consent">Согласие на обработку персональных данных</a><br><a href="#cookies" id="ckOpen">Настройки cookie</a></div>
-  <div>При поддержке: <a href="https://www.fasie.ru">Фонд содействия инновациям (fasie.ru)</a></div>
+  <div class="fsft">При поддержке:<a href="https://www.fasie.ru" target="_blank" rel="noopener" class="fslink" aria-label="Фонд содействия инновациям, fasie.ru"><img class="fs fs-d" src="assets/img/partners/fasie-dark.png" alt="Фонд содействия инновациям" width="334" height="190" loading="lazy" style="height:48px;width:auto"><img class="fs fs-l" src="assets/img/partners/fasie-light.png" alt="Фонд содействия инновациям" width="376" height="211" loading="lazy" style="height:48px;width:auto"></a></div>
 </div></footer>
 
 <dialog id="prDlg"><form method="dialog"><h3>Печать страницы</h3><p>Печатается текущая страница. Свёрнутые блоки раскрываются, карточки и строки таблиц не разрезаются границей листа.</p>
