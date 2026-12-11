@@ -1885,7 +1885,7 @@ function open(id){
   var h='<div class="adg"><div class="amed">';
   if(hasP&&has3)h+='<div class="seg" role="group" aria-label="Что показать"><button type="button" data-t="p" class="on">Фото</button><button type="button" data-t="3">3D-модель</button></div>';
   if(hasP)h+='<div class="ap"><div class="apv"><img id="aMain" src="'+IMG+u.ph[0]+'.jpg" alt="'+esc(u.alt)+'"></div>'+(u.ph.length>1?'<div class="ath">'+u.ph.map(function(p,i){return '<button type="button" data-i="'+i+'" class="'+(i?'':'on')+'" aria-label="Фото '+(i+1)+'"><img loading="lazy" src="'+IMG+p+'.jpg" alt=""></button>';}).join('')+'</div>':'')+'</div>';
-  if(has3)h+='<div class="a3p"'+(hasP?' hidden':'')+'><div class="a3d" id="a3d"><div class="a3m" id="a3m">Загрузка модели…</div></div><div class="a3t"><button type="button" class="btn ghost sm" id="a3ex" aria-pressed="false">Разнести на узлы</button><button type="button" class="btn ghost sm" id="a3gl" aria-pressed="false">Корпус прозрачный</button><button type="button" class="btn ghost sm" id="a3rs">Сбросить вид</button><button type="button" class="btn ghost sm" id="a3zi" aria-label="Приблизить">+</button><button type="button" class="btn ghost sm" id="a3zo" aria-label="Отдалить">−</button></div><div class="ach" id="a3ch" role="group" aria-label="Узлы установки"></div><p class="a3h">Вращайте модель мышью или пальцем. Приближайте кнопками «+» и «−», щипком или колесом мыши при нажатом Ctrl: масштаб идёт к точке под курсором. Сдвиг модели: правая кнопка мыши или два пальца. Нажмите на узел в списке, чтобы выделить его.</p></div>';
+  if(has3)h+='<div class="a3p"'+(hasP?' hidden':'')+'><div class="a3d" id="a3d"><div class="a3m" id="a3m">Загрузка модели…</div></div><div class="a3t"><button type="button" class="btn ghost sm" id="a3ex" aria-pressed="false">Разнести на узлы</button><button type="button" class="btn ghost sm" id="a3gl" aria-pressed="false">Корпус прозрачный</button><button type="button" class="btn ghost sm" id="a3rs">Сбросить вид</button><button type="button" class="btn ghost sm" id="a3zi" aria-label="Приблизить">+</button><button type="button" class="btn ghost sm" id="a3zo" aria-label="Отдалить">−</button></div><div class="ach" id="a3ch" role="group" aria-label="Узлы установки"></div><p class="a3h">Вращайте модель мышью или пальцем. Приближайте кнопками «+» и «−», щипком или колесом мыши при нажатом Ctrl: масштаб идёт к точке под курсором. Сдвиг модели: правая кнопка мыши или два пальца. На телефоне страница прокручивается, если касаться вне модели. Нажмите на узел в списке, чтобы выделить его.</p></div>';
   h+='</div><div class="atx"><button type="button" class="btn ghost sm acl" id="aClose">Свернуть</button><h3>'+esc(u.name)+'</h3>'+lg(u)+'<span class="tag'+(u.tag==='промышленная'?' b':'')+'">'+u.tag+'</span>';
   h+='<p data-r="m" style="margin-top:8px">'+nb(u.m)+'</p>';
   h+='<div data-r="e"><p style="margin-top:8px">'+nb(u.text)+'</p>';
@@ -2930,9 +2930,11 @@ function AluViewer(host){
   const dl=new THREE.DirectionalLight(0xffffff,2.6);dl.position.set(1,2,1.5);sc.add(dl);sc.add(new THREE.HemisphereLight(0xdfe8f2,0x2a3340,1.1));
   const cam=new THREE.PerspectiveCamera(FOV,1,0.01,60);
   const ctl=new OrbitControls(cam,canvas);ctl.enableDamping=true;ctl.enableZoom=true;ctl.zoomSpeed=0.8;ctl.zoomToCursor=true;ctl.enablePan=true;ctl.screenSpacePanning=true;ctl.minPolarAngle=0.25;ctl.maxPolarAngle=Math.PI*0.56;
-  canvas.style.touchAction='pan-y';
+  canvas.style.touchAction='none'; /* one finger rotates the model only; the page scrolls by touching outside it */
   /* the wheel zooms only with Ctrl (or a trackpad pinch), so the page still scrolls over the model */
-  canvas.addEventListener('wheel',e=>{if(!e.ctrlKey)e.stopImmediatePropagation();},{capture:true});
+  canvas.addEventListener('wheel',e=>{if(!e.ctrlKey)e.stopImmediatePropagation();else ctl.zoomToCursor=true;},{capture:true});
+  /* zoom-to-cursor is for the mouse only: a pinch zooms towards the model centre (the three.js touch path mixes page and viewport coordinates) */
+  canvas.addEventListener('pointerdown',e=>{ctl.zoomToCursor=e.pointerType==='mouse';},{capture:true});
   let AZ=0.62,screens=[],model=null,G={},ex=0,exT=0,gh=0,ghT=0,sel=null,R0=1,C0=new THREE.Vector3(),vis=true,alive=true,raf=0,aspect=1;
   let lastBase=0;
   function place(keepDir){
