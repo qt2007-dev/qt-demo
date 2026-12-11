@@ -2934,7 +2934,22 @@ function AluViewer(host){
   /* the wheel zooms only with Ctrl (or a trackpad pinch), so the page still scrolls over the model */
   canvas.addEventListener('wheel',e=>{if(!e.ctrlKey)e.stopImmediatePropagation();else ctl.zoomToCursor=true;},{capture:true});
   /* zoom-to-cursor is for the mouse only: a pinch zooms towards the model centre (the three.js touch path mixes page and viewport coordinates) */
-  canvas.addEventListener('pointerdown',e=>{ctl.zoomToCursor=e.pointerType==='mouse';},{capture:true});
+  let lastPtr='';
+  canvas.addEventListener('pointerdown',e=>{lastPtr=e.pointerType;ctl.zoomToCursor=e.pointerType==='mouse';},{capture:true});
+  /* Safari on Mac sends a trackpad pinch as gesture* events (no wheel events), so zoom to the cursor here; touch pinch stays with OrbitControls */
+  const gzoom=(f,cx,cy)=>{
+    const r=canvas.getBoundingClientRect();if(!r.width)return;
+    const nx=((cx-r.left)/r.width)*2-1,ny=-((cy-r.top)/r.height)*2+1,th=Math.tan(THREE.MathUtils.degToRad(cam.fov)/2);
+    const v=cam.position.clone().sub(ctl.target),d=v.length();if(d<1e-6)return;
+    const k=Math.min(ctl.maxDistance,Math.max(ctl.minDistance,d*f))/d;
+    cam.updateMatrixWorld();
+    const P=cam.position.clone().addScaledVector(new THREE.Vector3(nx*th*cam.aspect,ny*th,-1).applyQuaternion(cam.quaternion),d);
+    cam.position.sub(P).multiplyScalar(k).add(P);ctl.target.sub(P).multiplyScalar(k).add(P);
+  };
+  let gs=1;
+  canvas.addEventListener('gesturestart',e=>{e.preventDefault();gs=e.scale||1;});
+  canvas.addEventListener('gesturechange',e=>{e.preventDefault();const s=e.scale||1,f=Math.pow(gs/s,1.6);gs=s;if(lastPtr!=='touch'&&isFinite(f))gzoom(f,e.clientX,e.clientY);});
+  canvas.addEventListener('gestureend',e=>{e.preventDefault();});
   let AZ=0.62,screens=[],model=null,G={},ex=0,exT=0,gh=0,ghT=0,sel=null,R0=1,C0=new THREE.Vector3(),vis=true,alive=true,raf=0,aspect=1;
   let lastBase=0;
   function place(keepDir){
@@ -2958,14 +2973,14 @@ function AluViewer(host){
       const dim=(sel&&sel!==k)?0.22:1;g.dim+=(dim-g.dim)*0.15;
       const shell=k==='frame';
       for(const m of g.mats){
-        const o=g.dim*(shell?(1-0.9*gh):1);
+        const o=g.dim*(shell?(1-0.965*gh):1);
         m.opacity=o;const tr=o<0.99;if(m.transparent!==tr){m.transparent=tr;m.needsUpdate=true;}
         m.depthWrite=o>0.6;
         if(m.emissive){m.emissive.setHex(0xf2bd3a);m.emissiveIntensity=(sel===k)?0.45:0;}
       }
     }
     if(screens.length){
-      const f=G.frame,o=f?f.dim*(1-0.9*gh):1,now=performance.now();
+      const f=G.frame,o=f?f.dim*(1-0.965*gh):1,now=performance.now();
       for(const q of screens){
         q.mat.opacity=o;const tr=o<0.99;if(q.mat.transparent!==tr){q.mat.transparent=tr;q.mat.needsUpdate=true;}
         if(q.ctx&&now-q.last>90){q.last=now;const cx=q.ctx,ch=cx.canvas.height;cx.setTransform(1,0,0,1,0,0);cx.fillStyle='#0a1017';cx.fillRect(0,0,HMI.W,ch);cx.save();cx.translate(0,(ch-HMI.H)/2);HMI.draw(cx,(now-q.t0)/1000,q.opt);cx.restore();q.tex.needsUpdate=true;}
