@@ -1842,7 +1842,7 @@ var ALU=[
   text:'Встраивается в многокамерную систему со своим блоком управления. Пластина Ø200 мм, нагрев 80 ±1 °С, давление загрузки 10⁻⁵ Па, три прекурсора, два термостабилизированы.',
   films:'Al₂O₃, ZnO, HfO₂',apps:'OLED-дисплеи, герметизация',
   ph:['cyclone-front','cyclone-angle','cyclone-side','cyclone-hmi-matrix','cyclone-hmi-process'],alt:'Установка ALD для ЦНИИ «Циклон»',
-  glb:'assets/models/ald/cyclone.glb',v3:{az:0.7,qt:[0,0.80,0.37,0],sub:'ЦНИИ «Циклон»',scr:{c:[-0.10,1.07,0.529],r:[1,0,0],w:0.19,h:0.15,bez:1}},
+  glb:'assets/models/ald/cyclone.glb',v3:{az:0.7,qt:{c:[0.02,0.17,-0.344],n:[0,0,1]},sub:'ЦНИИ «Циклон»',scr:{c:[0.0,1.08,0.529],r:[1,0,0],w:0.44,h:0.27,bez:1}},
   grp:[['frame','Рама и корпус'],['qtbox','Контроллер QT-BoX'],['chamber','Реакционная камера'],['pump','Система откачки'],['gas','Газовые линии с баллоном'],['weld','Клапанная панель'],['base','Контейнеры прекурсоров']]},
  {id:'ipchf',logo:['icpras',902,191],name:'ФИЦ ПХФ и МХ РАН',tag:'лабораторная',maker:true,
   m:'Лабораторная установка с собственной системой управления и удалённым доступом.',
@@ -1851,7 +1851,7 @@ var ALU=[
   rows:[['Подложка','Ø200 мм, одна за цикл, ручная загрузка'],['Покрытие','толщина до 150 нм, неоднородность не более 5 %'],['Нагрев','до 160 °С'],['Давление','5–500 Па'],['Импульс газа','0,1–20 с, процесс до 43 200 с'],['Газовые линии','5 и ещё 2 дополнительных порта'],['Термостат реагентов','15–80 °С'],['Габариты','1202 × 810 × 1060 мм, до 200 кг'],['Питание','380 В, 3 фазы, около 2,5 кВт']],
   films:'Al₂O₃, In₂O₃, ZnO, SnO₂, TiO₂, ZrO₂, MnS, TiN',apps:'солнечная энергетика, аккумуляторы, органическая электроника',
   ph:['ipchf-hmi-chamber','ipchf-lid-open','ipchf-panels-open','ipchf-gas-system'],alt:'Установка ALD для ФИЦ ПХФ и МХ РАН',
-  glb:'assets/models/ald/ipchf.glb',v3:{az:2.52,qt:[0.28,0.55,-0.30,3.14159],mon:1,sub:'ФИЦ ПХФ и МХ РАН'},
+  glb:'assets/models/ald/ipchf.glb',v3:{az:2.52,qt:{c:[0.43,0.50,0.368],n:[0,0,-1]},mon:1,sub:'ФИЦ ПХФ и МХ РАН'},
   grp:[['frame','Рама и корпус'],['qtbox','Контроллер QT-BoX'],['chamber','Вакуумная камера'],['pump','Система откачки и фильтрации'],['gas','Газовая схема с коллектором']]},
  {id:'kaznc',logo:['kaznc',875,898],name:'КазНЦ',tag:'лабораторная',maker:true,
   m:'Лабораторный комплекс с двумя камерами: термической и плазменной.',
@@ -1860,7 +1860,7 @@ var ALU=[
   rows:[['Подложка','Ø50–200 мм, одна за цикл, ручная загрузка'],['Покрытие','толщина до 150 нм, неоднородность не более 5 %'],['Нагрев','до 500 °С, два резистивных контура'],['Плазма','индуктивно связанная, 13,56 МГц, 500 Вт'],['Давление','5–500 Па, безмасляная откачка'],['Реагенты','3 контейнера прекурсоров, импульсы 0,1–20 с'],['Габариты','2000 × 1800 × 1600 мм, до 500 кг'],['Питание','380 В, 3 фазы, около 3,5 кВт']],
   films:'оксиды, сульфиды и нитриды металлов',apps:'исследования в области микроэлектроники',
   ph:[],poster:'assets/img/ald/kazan-3d.jpg',alt:'3D-модель установки ALD для КазНЦ',
-  glb:'assets/models/ald/kazan.glb',v3:{az:0.62,qt:[0.40,0.38,0.42,0],sub:'КазНЦ',scr:{c:[-0.7695,1.407,0.533],r:[0.7071,0,-0.7071],w:0.5,h:0.278}},
+  glb:'assets/models/ald/kazan.glb',v3:{az:0.62,qt:{c:[0.10,0.32,-0.723],n:[0,0,1]},sub:'КазНЦ',scr:{c:[-0.7695,1.407,0.533],r:[0.7071,0,-0.7071],w:0.5,h:0.278}},
   grp:[['frame','Рама, панели и монитор'],['qtbox','Контроллер QT-BoX'],['chamber','Камеры'],['lift','Подъёмно-поворотное устройство'],['pump','Вакуумная система'],['gas','Газовая система']]}
 ];
 var ALU_MAKER='<b>Изготовитель:</b> ООО «Микродатчик», партнёр КвинтТех. <b>КвинтТех:</b> автоматизация и интеграция, разработка технологических процессов, совместное проектирование, наладка и тестирование.';
@@ -1885,7 +1885,7 @@ function open(id){
   var h='<div class="adg"><div class="amed">';
   if(hasP&&has3)h+='<div class="seg" role="group" aria-label="Что показать"><button type="button" data-t="p" class="on">Фото</button><button type="button" data-t="3">3D-модель</button></div>';
   if(hasP)h+='<div class="ap"><div class="apv"><img id="aMain" src="'+IMG+u.ph[0]+'.jpg" alt="'+esc(u.alt)+'"></div>'+(u.ph.length>1?'<div class="ath">'+u.ph.map(function(p,i){return '<button type="button" data-i="'+i+'" class="'+(i?'':'on')+'" aria-label="Фото '+(i+1)+'"><img loading="lazy" src="'+IMG+p+'.jpg" alt=""></button>';}).join('')+'</div>':'')+'</div>';
-  if(has3)h+='<div class="a3p"'+(hasP?' hidden':'')+'><div class="a3d" id="a3d"><div class="a3m" id="a3m">Загрузка модели…</div></div><div class="a3t"><button type="button" class="btn ghost sm" id="a3ex" aria-pressed="false">Разнести на узлы</button><button type="button" class="btn ghost sm" id="a3gl" aria-pressed="false">Корпус прозрачный</button><button type="button" class="btn ghost sm" id="a3rs">Сбросить вид</button></div><div class="ach" id="a3ch" role="group" aria-label="Узлы установки"></div><p class="a3h">Вращайте модель мышью или пальцем. Нажмите на узел в списке, чтобы выделить его.</p></div>';
+  if(has3)h+='<div class="a3p"'+(hasP?' hidden':'')+'><div class="a3d" id="a3d"><div class="a3m" id="a3m">Загрузка модели…</div></div><div class="a3t"><button type="button" class="btn ghost sm" id="a3ex" aria-pressed="false">Разнести на узлы</button><button type="button" class="btn ghost sm" id="a3gl" aria-pressed="false">Корпус прозрачный</button><button type="button" class="btn ghost sm" id="a3rs">Сбросить вид</button><button type="button" class="btn ghost sm" id="a3zi" aria-label="Приблизить">+</button><button type="button" class="btn ghost sm" id="a3zo" aria-label="Отдалить">−</button></div><div class="ach" id="a3ch" role="group" aria-label="Узлы установки"></div><p class="a3h">Вращайте модель мышью или пальцем. Приближайте кнопками «+» и «−», щипком или колесом мыши при нажатом Ctrl. Нажмите на узел в списке, чтобы выделить его.</p></div>';
   h+='</div><div class="atx"><button type="button" class="btn ghost sm acl" id="aClose">Свернуть</button><h3>'+esc(u.name)+'</h3>'+lg(u)+'<span class="tag'+(u.tag==='промышленная'?' b':'')+'">'+u.tag+'</span>';
   h+='<p data-r="m" style="margin-top:8px">'+nb(u.m)+'</p>';
   h+='<div data-r="e"><p style="margin-top:8px">'+nb(u.text)+'</p>';
@@ -1915,6 +1915,7 @@ function open(id){
       ex.onclick=function(){var on=ex.getAttribute('aria-pressed')!=='true';ex.setAttribute('aria-pressed',on);ex.textContent=on?'Собрать':'Разнести на узлы';view.explode(on);if(on&&gl.getAttribute('aria-pressed')!=='true'){gl.setAttribute('aria-pressed','true');view.ghost(true);}};
       gl.onclick=function(){var on=gl.getAttribute('aria-pressed')!=='true';gl.setAttribute('aria-pressed',on);view.ghost(on);};
       $('a3rs').onclick=function(){view.reset();};
+      $('a3zi').onclick=function(){view.zoom(0.75);};$('a3zo').onclick=function(){view.zoom(1.33);};
       view.load(u.glb,u.v3).then(function(){if(msg)msg.hidden=true;}).catch(function(){if(msg){msg.hidden=false;msg.textContent='Не удалось показать 3D-модель в этом браузере.'+(hasP?' Фотографии доступны во вкладке «Фото».':'');}});
     });
   }
@@ -2876,19 +2877,48 @@ const HMI=(function(){
   return {W,H,draw};
 })();
 
-function qtBox(){
+/* QT-BoX: the real controller models (main.glb + ext.glb) on a DIN rail, mounted on a wall of the installation */
+let QTM=null;
+function loadQT(){return QTM||(QTM=(()=>{const l=new GLTFLoader();return Promise.all([l.loadAsync('assets/models/main.glb'),l.loadAsync('assets/models/ext.glb')]);})());}
+const QTF={main:{y:106.3,z1:50,cover:'NAUO16',shift:0,yo:0.0066},ext:{y:112.9,z1:25,cover:'NAUO15',shift:0.0066,yo:0}};
+const QTS={node:[130,420,1042,1642,1170,2406],di:[113,420,423,1713,537,2406],do:[116,420,426,1713,540,2406],ro:[111,420,423,1713,537,2406]};
+const QTLP=document.documentElement.lang==='en'?'':'ru/';
+function qtTex(u){const t=new THREE.TextureLoader().load(u);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=4;return t;}
+function qtModule(raw,kind,key,z0){
+  const r=raw.clone(true),top=r.children.length===1&&r.children[0].children.length?r.children[0]:r,F=QTF[kind];
+  const cover=top.children.find(c=>c.name===F.cover);
+  if(cover){cover.matrixAutoUpdate=false;cover.matrix.makeTranslation(0,F.shift,0);}
+  const H=0.094,W=H*(key==='node'?390/802:179/802),zc=F.z1/2000;
+  const quad=(y,pz,px,u0,u1,v0,v1,tex)=>{
+    const g=new THREE.BufferGeometry();
+    g.setAttribute('position',new THREE.Float32BufferAttribute([px(v0),y,pz(u0),px(v0),y,pz(u1),px(v1),y,pz(u1),px(v1),y,pz(u0)],3));
+    g.setAttribute('uv',new THREE.Float32BufferAttribute([0,0,1,0,1,1,0,1],2));g.setIndex([0,2,1,0,3,2]);
+    return new THREE.Mesh(g,new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide,toneMapped:false}));
+  };
+  const y=(F.y+0.15)/1000,pz=u=>zc-W/2+u*W,px=v=>-H/2+v*H;
+  const stk=quad(y,pz,px,0,1,0,1,qtTex('assets/stickers/'+QTLP+key+'.jpg'));top.add(stk);
+  const sr=QTS[key];
+  if(sr){const ys=(F.y+0.25)/1000,u0=sr[0]/sr[4],u1=sr[2]/sr[4],v1=1-sr[1]/sr[5],v0=1-sr[3]/sr[5];
+    const sc=quad(ys,pz,px,u0,u1,v0,v1,qtTex('assets/screens/'+QTLP+(key==='node'?'node-1-ok':key)+'.webp'));sc.renderOrder=1;stk.add(sc);}
+  const g=new THREE.Group();g.position.set(0,F.yo,z0);g.add(r);return g;
+}
+function qtRail(len,z0){
+  const k=0.001,pts=[[-17.5,6.6],[-13.5,6.6],[-13.5,-0.9],[13.5,-0.9],[13.5,6.6],[17.5,6.6],[17.5,5.6],[12.5,5.6],[12.5,0.1],[-12.5,0.1],[-12.5,5.6],[-17.5,5.6]];
+  const sh=new THREE.Shape();pts.forEach((q,i)=>i?sh.lineTo(q[0]*k,q[1]*k):sh.moveTo(q[0]*k,q[1]*k));
+  const m=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:len*k,bevelEnabled:false}),new THREE.MeshStandardMaterial({color:0xb8c0c8,metalness:0.85,roughness:0.35}));
+  m.position.z=z0*k;return m;
+}
+/* o.c: point of the rail centre on the wall, o.n: wall normal pointing into the cabinet (direction the controller faces) */
+function qtBuild(gl,o){
   const g=new THREE.Group();g.name='g_qtbox';
-  const M=(c,r,m)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m});
-  const body=M(0x39424c,0.55,0.2),dark=M(0x14181d,0.45,0.3),steel=M(0xa3acb4,0.35,0.8),gold=M(0xf2bd3a,0.5,0.1),led=M(0x3ddc97,0.4,0);
-  const add=(w,h,d,x,y,z,m)=>{const q=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);q.position.set(x,y,z);g.add(q);return q;};
-  add(0.31,0.035,0.007,0,0,0.0035,steel);
-  [-0.1,0,0.1].forEach((x,i)=>{
-    add(0.098,0.10,0.05,x,0,0.032,body);
-    add(0.09,0.012,0.014,x,0.056,0.04,dark);add(0.09,0.012,0.014,x,-0.056,0.04,dark);
-    add(0.086,0.06,0.002,x,0,0.058,dark);
-    if(i===0){add(0.098,0.012,0.003,x,0.03,0.0575,gold);for(let k=0;k<4;k++)add(0.006,0.006,0.002,x-0.03+k*0.014,-0.02,0.06,led);}
-    else for(let k=0;k<4;k++)add(0.006,0.006,0.002,x-0.03+k*0.014,-0.02,0.06,k%2?led:gold);
-  });
+  const pose=new THREE.Group();pose.matrixAutoUpdate=false;g.add(pose);
+  const keys=['node','di','do','ro'];
+  keys.forEach((k,i)=>pose.add(qtModule(i?gl[1].scene:gl[0].scene,i?'ext':'main',k,i?0.05+(i-1)*0.025:0)));
+  const total=0.05+(keys.length-1)*0.025;
+  pose.add(qtRail(total*1000+30,-15));
+  const up=new THREE.Vector3(0,1,0),N=new THREE.Vector3(...o.n).normalize(),Rv=new THREE.Vector3().crossVectors(up,N);
+  const B=new THREE.Matrix4().makeBasis(up,N,Rv);
+  pose.matrix.makeTranslation(...o.c).multiply(B).multiply(new THREE.Matrix4().makeTranslation(0,0.0009,-total/2));
   return g;
 }
 function AluViewer(host){
@@ -2899,13 +2929,20 @@ function AluViewer(host){
   const pm=new THREE.PMREMGenerator(R);sc.environment=pm.fromScene(new RoomEnvironment(),0.04).texture;
   const dl=new THREE.DirectionalLight(0xffffff,2.6);dl.position.set(1,2,1.5);sc.add(dl);sc.add(new THREE.HemisphereLight(0xdfe8f2,0x2a3340,1.1));
   const cam=new THREE.PerspectiveCamera(FOV,1,0.01,60);
-  const ctl=new OrbitControls(cam,canvas);ctl.enableDamping=true;ctl.enableZoom=false;ctl.enablePan=false;ctl.minPolarAngle=0.25;ctl.maxPolarAngle=Math.PI*0.56;
+  const ctl=new OrbitControls(cam,canvas);ctl.enableDamping=true;ctl.enableZoom=true;ctl.zoomSpeed=0.8;ctl.enablePan=false;ctl.minPolarAngle=0.25;ctl.maxPolarAngle=Math.PI*0.56;
   canvas.style.touchAction='pan-y';
+  /* the wheel zooms only with Ctrl (or a trackpad pinch), so the page still scrolls over the model */
+  canvas.addEventListener('wheel',e=>{if(!e.ctrlKey)e.stopImmediatePropagation();},{capture:true});
   let AZ=0.62,screens=[],model=null,G={},ex=0,exT=0,gh=0,ghT=0,sel=null,R0=1,C0=new THREE.Vector3(),vis=true,alive=true,raf=0,aspect=1;
+  let lastBase=0;
   function place(keepDir){
-    const d=R0*1.3/TH/Math.min(1,aspect*0.95)*(1+0.55*ex);
-    const v=cam.position.clone().sub(ctl.target);if(v.lengthSq()<1e-9||!keepDir)v.set(Math.sin(AZ)*Math.cos(0.3),Math.sin(0.3),Math.cos(AZ)*Math.cos(0.3));
-    v.normalize();cam.position.copy(ctl.target).addScaledVector(v,d);
+    const base=R0*1.3/TH/Math.min(1,aspect*0.95)*(1+0.55*ex);
+    const v=cam.position.clone().sub(ctl.target);
+    let d=base;
+    if(keepDir&&lastBase&&v.lengthSq()>1e-9)d=v.length()*base/lastBase;
+    if(v.lengthSq()<1e-9||!keepDir)v.set(Math.sin(AZ)*Math.cos(0.3),Math.sin(0.3),Math.cos(AZ)*Math.cos(0.3));
+    lastBase=base;ctl.minDistance=R0*0.15;ctl.maxDistance=base*3;
+    v.normalize();cam.position.copy(ctl.target).addScaledVector(v,Math.min(ctl.maxDistance,Math.max(ctl.minDistance,d)));
   }
   function resize(){const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;R.setSize(w,h,false);aspect=w/h;cam.aspect=aspect;cam.updateProjectionMatrix();place(true);}
   const ro=new ResizeObserver(resize);ro.observe(host);
@@ -2922,14 +2959,14 @@ function AluViewer(host){
         const o=g.dim*(shell?(1-0.9*gh):1);
         m.opacity=o;const tr=o<0.99;if(m.transparent!==tr){m.transparent=tr;m.needsUpdate=true;}
         m.depthWrite=o>0.6;
-        const em=(sel===k)?0.45:0;m.emissive.setHex(0xf2bd3a);m.emissiveIntensity=em;
+        if(m.emissive){m.emissive.setHex(0xf2bd3a);m.emissiveIntensity=(sel===k)?0.45:0;}
       }
     }
     if(screens.length){
       const f=G.frame,o=f?f.dim*(1-0.9*gh):1,now=performance.now();
       for(const q of screens){
         q.mat.opacity=o;const tr=o<0.99;if(q.mat.transparent!==tr){q.mat.transparent=tr;q.mat.needsUpdate=true;}
-        if(q.ctx&&now-q.last>90){q.last=now;const cx=q.ctx,ch=cx.canvas.height;cx.setTransform(1,0,0,1,0,0);cx.fillStyle='#0a1017';cx.fillRect(0,0,HMI.W,ch);cx.save();cx.translate(0,(ch-HMI.H)/2);HMI.draw(cx,now/1000,q.opt);cx.restore();q.tex.needsUpdate=true;}
+        if(q.ctx&&now-q.last>90){q.last=now;const cx=q.ctx,ch=cx.canvas.height;cx.setTransform(1,0,0,1,0,0);cx.fillStyle='#0a1017';cx.fillRect(0,0,HMI.W,ch);cx.save();cx.translate(0,(ch-HMI.H)/2);HMI.draw(cx,(now-q.t0)/1000,q.opt);cx.restore();q.tex.needsUpdate=true;}
       }
     }
     ctl.update();R.render(sc,cam);
@@ -2938,15 +2975,16 @@ function AluViewer(host){
   return {
     async load(url,opt){
       opt=opt||{};if(opt.az!=null)AZ=opt.az;
-      const gl=await new GLTFLoader().loadAsync(url);
+      const [gl,qtm]=await Promise.all([new GLTFLoader().loadAsync(url),opt.qt?loadQT():null]);
       model=gl.scene;sc.add(model);
       let monG=null;
-      if(opt.qt){const qb=qtBox();qb.position.set(opt.qt[0],opt.qt[1],opt.qt[2]);qb.rotation.y=opt.qt[3];model.add(qb);}
+      if(opt.qt)model.add(qtBuild(qtm,opt.qt));
       if(opt.mon){
         const fr=model.children.find(n=>n.name==='g_frame')||model;
         const dm=new THREE.MeshStandardMaterial({color:0x0b0e12,roughness:0.55,metalness:0.35}),sm=new THREE.MeshStandardMaterial({color:0x8a949e,roughness:0.4,metalness:0.8});
-        monG=new THREE.Group();monG.position.set(0.40,1.104,-0.22);
+        monG=new THREE.Group();monG.position.set(0.385,1.011,-0.34);
         const bp=new THREE.Mesh(new THREE.BoxGeometry(0.2,0.012,0.14),sm);bp.position.y=0.006;monG.add(bp);
+        [[-0.08,-0.05],[0.08,-0.05],[-0.08,0.05],[0.08,0.05]].forEach(q=>{const bt=new THREE.Mesh(new THREE.CylinderGeometry(0.008,0.008,0.006,6),dm);bt.position.set(q[0],0.015,q[1]);monG.add(bt);});
         const pl=new THREE.Mesh(new THREE.CylinderGeometry(0.014,0.014,0.26,16),sm);pl.position.y=0.142;monG.add(pl);
         const hd=new THREE.Group();hd.position.set(0,0.40,0);hd.rotation.x=0.17;monG.add(hd);
         const bz=new THREE.Mesh(new THREE.BoxGeometry(0.57,0.335,0.03),dm);hd.add(bz);
@@ -2973,13 +3011,15 @@ function AluViewer(host){
           mesh=new THREE.Mesh(new THREE.PlaneGeometry(s.w,s.h),mat);mesh.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(r,up,nn));
           mesh.position.set(...s.c).addScaledVector(nn,s.bez?0.02:0.003);sc.add(mesh);
           if(s.bez){const bm=new THREE.Mesh(new THREE.BoxGeometry(s.w+0.04,s.h+0.04,0.024),new THREE.MeshStandardMaterial({color:0x0b0e12,roughness:0.5,metalness:0.3}));bm.quaternion.copy(mesh.quaternion);bm.position.set(...s.c).addScaledVector(nn,0.006);sc.add(bm);screens.push({mat:bm.material,last:0});}}
-        screens.push({mat,tex,ctx,mesh,last:-1e9,opt:{sub:opt.sub}});
+        screens.push({mat,tex,ctx,mesh,last:-1e9,t0:performance.now(),opt:{sub:opt.sub}});
       }
       ctl.target.copy(C0);place(false);ctl.update();resize();
+      const t0=performance.now();screens.forEach(q=>{q.t0=t0;});
     },
     explode(on){exT=on?1:0;},
     ghost(on){ghT=on?1:0;},
     focus(k){sel=k;},
+    zoom(f){const v=cam.position.clone().sub(ctl.target),d=Math.min(ctl.maxDistance,Math.max(ctl.minDistance,v.length()*f));cam.position.copy(ctl.target).addScaledVector(v.normalize(),d);},
     reset(){ctl.target.copy(C0);place(false);ctl.update();},
     destroy(){
       alive=false;cancelAnimationFrame(raf);ro.disconnect();io.disconnect();ctl.dispose();
