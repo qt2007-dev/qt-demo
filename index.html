@@ -531,6 +531,55 @@ html[data-eff=light] .prz-cols td[data-m=p]{background:rgba(242,189,58,.16)}
 html[data-eff=light] .prz-fan .pr{fill:rgba(242,189,58,.18);stroke:#b07a00}html[data-eff=light] .prz-st{color:#8a5a00;border-color:#b07a00}html[data-eff=light] .prz-st::before{background:#b07a00}
 html[data-eff=light] .prz-res .pv{color:#8a5a00}html[data-eff=light] .arch .bx.ob{background:rgba(120,135,150,.10)}
 html[data-eff=light] .prz-chart .pt rect{fill:#c58a00}html[data-eff=light] .prz-chart .pt.m .rg{stroke:#c58a00}
+/* ALD units: card grid and detail panel */
+.alu{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin:0 0 16px}
+.alc{display:flex;flex-direction:column;text-align:left;padding:0;overflow:hidden;cursor:pointer;color:var(--text);font:inherit;background:rgba(15,22,29,.78);border:1px solid var(--line);border-radius:14px;transition:border-color .15s,transform .15s}
+.alc:hover{border-color:#33414f}.alc[aria-expanded=true]{border-color:var(--gold)}
+.alc .alp{aspect-ratio:4/3;background:#0b1118;overflow:hidden;position:relative}
+.alc .alp img{width:100%;height:100%;object-fit:cover;display:block}
+.alc .b3{position:absolute;right:8px;bottom:8px;font:700 11px var(--mono);color:#0a0c10;background:var(--gold);border-radius:999px;padding:2px 9px}
+.alc .alb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:2px;flex:1}
+.alc h3{font-size:16px;margin:4px 0 4px}
+.alc p{font-size:13.5px;line-height:1.45;color:var(--mute)}
+.alc .aml{margin-top:auto;padding-top:10px;font-size:12.5px;color:var(--blue)}
+.alud{border:1px solid var(--line);border-radius:14px;background:rgba(15,22,29,.78);padding:20px;margin:0 0 18px;scroll-margin-top:92px}
+.alud[hidden]{display:none}
+.alud .adg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px}
+.alud .amed{min-width:0}.alud .atx{min-width:0}
+.alud .amed .seg{margin:0 0 10px}
+.alud h3{font-size:22px;margin:0 0 6px}
+.alud h4{margin:16px 0 6px}
+.alud .apv{background:#0b1118;border:1px solid var(--line);border-radius:10px;overflow:hidden;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
+.alud .apv img{width:100%;height:100%;object-fit:contain;display:block}
+.alud .ath{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.alud .ath button{padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;width:68px;height:50px;background:#0b1118;cursor:pointer}
+.alud .ath button.on{border-color:var(--gold)}
+.alud .ath img{width:100%;height:100%;object-fit:cover;display:block}
+.alud .a3d{position:relative;aspect-ratio:4/3;min-height:280px;background:radial-gradient(ellipse at 50% 40%,#16202b 0%,#0b1118 70%);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.alud .a3d canvas{width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
+.alud .a3m[hidden]{display:none}
+.alud .a3m{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;font-size:14px;color:var(--mute);pointer-events:none}
+.alud .a3t{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.alud .a3t button[aria-pressed=true]{background:var(--gold);color:#0a0c10;border-color:var(--gold)}
+.alud .a3h{font-size:12.5px;color:var(--mute);margin-top:8px}
+.alud .ach{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.alud .ach button{font:600 12.5px var(--display);color:#cdd6e0;background:transparent;border:1px solid #33414f;border-radius:999px;padding:5px 12px;cursor:pointer}
+.alud .ach button[aria-pressed=true]{border-color:var(--gold);color:var(--gold);background:rgba(242,189,58,.08)}
+.alud .akp{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none}
+.alud .akp li{font:600 12.5px var(--mono);color:#cdd6e0;border:1px solid var(--line);border-radius:8px;padding:4px 10px;background:rgba(255,255,255,.03)}
+.alud .atb{width:100%;min-width:0;table-layout:fixed;border-collapse:collapse;font-size:14px;margin-top:6px}
+.alud .atb th,.alud .atb td{overflow-wrap:break-word;font-size:14px;text-align:left;vertical-align:top;padding:7px 10px 7px 0;border-bottom:1px solid var(--line)}
+.alud .atb th{font-weight:500;color:var(--mute);width:42%}
+.alud .amk{margin-top:16px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:13.5px;color:#cdd6e0;background:rgba(255,255,255,.03)}
+.alud .amk b{color:var(--text)}
+.alud .acl{float:right}.alog{display:block;height:28px;width:auto;max-width:100%;aspect-ratio:var(--ar);background:var(--text);opacity:.82;-webkit-mask:var(--u) left center/contain no-repeat;mask:var(--u) left center/contain no-repeat;margin:2px 0 8px}.alud .alog{height:34px;max-width:240px}
+@media (max-width:860px){.alud .adg{grid-template-columns:1fr}.alu{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.alu{grid-template-columns:1fr}.alud{padding:14px}.alud .a3d{min-height:240px}}
+html[data-eff=light] .alc,html[data-eff=light] .alud{background:rgba(255,255,255,.92)}
+html[data-eff=light] .alc p,html[data-eff=light] .alud .atb th,html[data-eff=light] .alud .a3h{color:#44525f}
+html[data-eff=light] .alud .akp li,html[data-eff=light] .alud .ach button,html[data-eff=light] .alud .amk{color:var(--text)}
+html[data-eff=light] .alud .a3t button{color:var(--text)}
+html[data-eff=light] .alud .a3t button[aria-pressed=true]{color:#0a0c10}
 </style>
 </head>
 <body data-role="e">
@@ -566,9 +615,9 @@ html[data-eff=light] .prz-chart .pt rect{fill:#c58a00}html[data-eff=light] .prz-
 </div></div></section>
 <section style="padding-top:0"><div class="wrap">
   <h2>Наши заказчики</h2>
-  <div class="cg"><div class="card cl"><span class="lg" role="img" aria-label="Айвок" style="--ar:179/45;--u:url(assets/img/clients/mono/aivok.png)"></span></div><div class="card cl"><span class="lg" role="img" aria-label="ДЕУС (Световые технологии)" style="--ar:198/109;--u:url(assets/img/clients/mono/deus.png)"></span></div><div class="card cl"><span class="lg" role="img" aria-label="НИИМЭ" style="--ar:600/188;--u:url(assets/img/clients/mono/niime.png)"></span></div><div class="card cl"><span class="lg" role="img" aria-label="Смартком" style="--ar:331/108;--u:url(assets/img/clients/mono/smartcom.png)"></span></div><div class="card cl"><span class="lg" role="img" aria-label="МИЭТ, Национальный исследовательский университет" style="--ar:600/93;--u:url(assets/img/clients/mono/miet.png)"></span></div><div class="card cl"><span class="lg" role="img" aria-label="АйТи Умный город (Unilight)" style="--ar:160/64;--u:url(assets/img/clients/mono/unilight.png)"></span></div><div class="card cl"><span class="lg" role="img" aria-label="ЛЕД-Эффект" style="--ar:600/380;--u:url(assets/img/clients/mono/led-effect.png)"></span></div></div>
+  <div class="cg"><div class="card cl"><span class="lg" role="img" aria-label="Айвок" style="--ar:179/45;--u:url(assets/img/clients/mono/aivok.png)"></span></div><div class="card cl"><span class="lg" role="img" aria-label="ДЕУС (Световые технологии)" style="--ar:198/109;--u:url(assets/img/clients/mono/deus.png)"></span></div><div class="card cl"><span class="lg" role="img" aria-label="НИИМЭ" style="--ar:600/188;--u:url(assets/img/clients/mono/niime.png)"></span></div><div class="card cl"><span class="lg" role="img" aria-label="Смартком" style="--ar:331/108;--u:url(assets/img/clients/mono/smartcom.png)"></span></div><div class="card cl"><span class="lg" role="img" aria-label="МИЭТ, Национальный исследовательский университет" style="--ar:600/93;--u:url(assets/img/clients/mono/miet.png)"></span></div><div class="card cl"><span class="lg" role="img" aria-label="АйТи Умный город (Unilight)" style="--ar:160/64;--u:url(assets/img/clients/mono/unilight.png)"></span></div><div class="card cl"><span class="lg" role="img" aria-label="ЛЕД-Эффект" style="--ar:600/380;--u:url(assets/img/clients/mono/led-effect.png)"></span></div><div class="card cl"><span class="lg" role="img" aria-label="ФИЦ ПХФ и МХ РАН" style="--ar:902/191;--u:url(assets/img/clients/mono/icpras.png)"></span></div><div class="card cl"><span class="lg" role="img" aria-label="ИСВЧПЭ РАН" style="--ar:317/145;--u:url(assets/img/clients/mono/isvchpe.png)"></span></div></div>
   <p style="margin:12px 0 0;color:var(--mute)">и другие.</p>
-  <div class="need"><b>Нужно от вас:</b> подтвердить разрешение на публикацию (по «Айвок» разрешение есть). Логотип «АйТи Умный город» (Unilight) пока маленький, лучше прислать SVG.</div>
+  <div class="need"><b>Нужно от вас:</b> Подтвердить разрешение на публикацию (по «Айвок» разрешение есть). Логотип «АйТи Умный город» (Unilight) пока маленький, лучше прислать SVG.</div>
 </div></section>
 <section><div class="wrap">
   <h2>Чем мы занимаемся</h2>
@@ -730,7 +779,7 @@ html[data-eff=light] .prz-chart .pt rect{fill:#c58a00}html[data-eff=light] .prz-
   </div>
   </div>
   <p class="fxn">Эмулятор работает прямо в браузере, ни к какому серверу страница не подключается. На макете верхняя лампа модуля горит, пока модуль на связи, нижняя показывает активные каналы или обмен по шине. Модель можно вращать мышью или пальцем. Точное назначение индикаторов на реальных модулях уточняется.</p>
-  <div class="need" data-r="e"><b>Другие протоколы:</b> OSDP и SEMI SECS/GEM подключаем по запросу. По запросу возможна и интеграция в MES. Оформим отдельным блоком.</div></div>
+  <div class="need" data-r="e"><b>Другие протоколы:</b> OSDP и SEMI SECS/GEM HSMS подключаем по запросу. По запросу возможна и интеграция в MES. Оформим отдельным блоком.</div></div>
   <div data-r="m"><h2>Что это даёт заказчику</h2>
   <div class="g3">
     <div class="card"><h3>Открытые стандарты</h3><p>MQTT Sparkplug и Linux без лицензионных отчислений. Данные может читать любая SCADA с поддержкой MQTT Sparkplug.</p></div>
@@ -799,8 +848,8 @@ html[data-eff=light] .prz-chart .pt rect{fill:#c58a00}html[data-eff=light] .prz-
     <tr><th>CAN</th><td>Подключить устройства по шине CAN</td><td>Датчики, приводы и платы с CAN</td><td>В контроллере</td><td data-r="e">до 1 Мбит/⁠с, скорость из ряда 50, 100, 125, 250, 500, 1000 кбит/⁠с</td></tr>
     <tr><th>FUXA, Node-RED</th><td>Экраны оператора (свой редактор интерфейсов), потоки обработки данных</td><td>Открытые системы, которые читают MQTT</td><td>Поддерживается</td><td data-r="e">Лицензии и способы подключения в таблице ниже</td></tr>
     <tr><th>OpenPLC</th><td>Логика по МЭК 61131-3 на узле. У среды исполнения (v4) нет веб-интерфейса, программу загружают из OpenPLC Editor (есть веб-версия). Собственного редактора экранов нет: интерфейсы делают в ScadaBR или во внешней SCADA по Modbus TCP</td><td>Программа на узле, экраны во внешней системе</td><td>Поддерживается</td><td data-r="e">Лицензия и способ подключения в таблице ниже</td></tr>
-    <tr><th>SEMI SECS/GEM</th><td>Установки для микроэлектроники: связь оборудования с заводской системой</td><td>Хост-системы производства</td><td>По запросу</td><td data-r="e">Состав сообщений согласуем на предпроекте</td></tr>
-    <tr><th>MES</th><td>Передавать выпуск, состояние и события оборудования в систему управления производством</td><td>MES предприятия</td><td>По запросу</td><td data-r="e">Способ подключения (MQTT Sparkplug B, SECS/GEM, свой интерфейс) выбираем на предпроекте</td></tr>
+    <tr><th>SEMI SECS/GEM HSMS</th><td>Установки для микроэлектроники: связь оборудования с заводской системой</td><td>Хост-системы производства</td><td>По запросу</td><td data-r="e">Состав сообщений согласуем на предпроекте</td></tr>
+    <tr><th>MES</th><td>Передавать выпуск, состояние и события оборудования в систему управления производством</td><td>MES предприятия</td><td>По запросу</td><td data-r="e">Способ подключения (MQTT Sparkplug B, SECS/GEM HSMS, свой интерфейс) выбираем на предпроекте</td></tr>
     <tr><th>Другие системы</th><td>Своя SCADA, ERP, облако, внутренние сервисы</td><td>Система заказчика</td><td>По запросу</td><td data-r="e">Обсуждаем на предпроекте</td></tr>
   </tbody></table></div>
   <p class="fxn">«В контроллере» означает, что интерфейс есть в модулях QT-BoX. «По запросу» значит, что делаем отдельной работой под ваш проект.</p>
@@ -1463,7 +1512,7 @@ document.addEventListener('visibilitychange',run);
       <ul data-r="e"><li>достаточно значений, трендов, тревог и кнопок, а привязка тегов делается в редакторе</li><li>данные идут по протоколам, которые SCADA читает сама (например, MQTT с текстом и JSON)</li><li>хватает набора анимаций: цвет по диапазону, поворот, перемещение, мигание</li><li>экраны нужно менять без программиста</li><li>нужны готовые архив, тревоги и разграничение прав</li></ul></div>
     <div class="card" style="border-color:rgba(242,189,58,.55)"><h3>Делаем свой интерфейс, если</h3>
       <ul data-r="m"><li>экран входит в состав вашего изделия или установки, и его видят ваши заказчики</li><li>важна наглядность процесса: ход цикла, потоки, схема установки</li><li>нужен фирменный стиль и свой порядок работы оператора</li><li>оператор работает у оборудования, и экран должен быть простым и быстрым</li><li>изделие должно выглядеть как ваш продукт, а не как чужая SCADA</li></ul>
-      <ul data-r="e"><li>нужна своя анимация процесса или эффекты, которых нет в действиях SCADA: свечение, частицы, плавные переходы</li><li>данные приходят в формате, который SCADA не читает напрямую: Sparkplug B без моста, свой протокол, SECS/GEM</li><li>на экране нужна логика: рецепты, последовательности, блокировки</li><li>экран должен работать без отдельного сервера SCADA</li></ul></div>
+      <ul data-r="e"><li>нужна своя анимация процесса или эффекты, которых нет в действиях SCADA: свечение, частицы, плавные переходы</li><li>данные приходят в формате, который SCADA не читает напрямую: Sparkplug B без моста, свой протокол, SECS/GEM HSMS</li><li>на экране нужна логика: рецепты, последовательности, блокировки</li><li>экран должен работать без отдельного сервера SCADA</li></ul></div>
   </div>
   <p class="sub" style="margin:14px 0 0"><b>Часто лучше вместе.</b> Главный экран процесса делаем собственный, а архив, тревоги и тренды отдаём стандартной SCADA. Так сохраняется наглядность и не тратится бюджет на то, что в SCADA уже есть.</p>
 </div></section>
@@ -1582,7 +1631,7 @@ document.addEventListener('visibilitychange',run);
 <section class="prz-sec" data-r="e" id="prz-e-arch"><div class="wrap">
   <h2>Архитектура</h2>
   <p class="sub">Прибор загружается в слот ПЛИС за секунды, остальные слоты продолжают работать. Коммутатор соединяет порты, приборы и объект испытаний без ручной перекоммутации.</p>
-  <div class="card arch" role="group" aria-label="Архитектура платформы: объект испытаний, коммутатор портов, аналоговый тракт и модули SMU, ПЛИС/SoC, API, «Дирижёр», клиент, MES/ERP"><div class="col"><div class="bx ob"><b>Объект испытаний</b>термокамера, зондовая станция, технологическая установка</div></div><div class="cn"><div class="ar">↔</div></div><div class="col"><div class="bx hw"><b>Коммутатор портов</b>ВЧ-матрица до 2 ГГц<br>DC-матрица (Кельвин, триакс)<br>запрет опасных маршрутов</div></div><div class="cn"><div class="ar">↔</div><div class="ar">↔</div></div><div class="col"><div class="bx hw"><b>Аналоговый тракт</b>АЦП до 5 Гвыб/⁠с<br>ЦАП до 10 Гвыб/⁠с</div><div class="bx hw"><b>Модули SMU</b>автономные, 4 квадранта</div></div><div class="cn"><div class="ar">↔</div><div class="ar">↔</div></div><div class="col"><div class="bx hw"><b>ПЛИС / SoC</b>слоты 1…8: виртуальные приборы (осциллограф, ПИД, синхронный детектор, SMU…)<br>аппаратные лимиты, interlock</div></div><div class="cn"><div class="ar">↔</div></div><div class="col"><div class="bx sw"><b>API</b>Python, REST / gRPC, SCPI / IVI, OPC UA, MQTT Sparkplug, MCP</div></div><div class="cn"><div class="ar">↔</div><div class="ar">↔</div><div class="ar">↔</div></div><div class="col"><div class="bx sw"><b>«Дирижёр»</b>LLM</div><div class="bx sw"><b>Клиент</b>ПК, веб</div><div class="bx sw"><b>MES / ERP</b>SECS/GEM</div></div><div class="sync">Синхронизация 10/100 МГц, 1PPS, триггеры · калибровка трактов</div><div class="lg"><span class="h"><i></i>аппаратная часть</span><span class="s"><i></i>программная часть</span></div></div>
+  <div class="card arch" role="group" aria-label="Архитектура платформы: объект испытаний, коммутатор портов, аналоговый тракт и модули SMU, ПЛИС/SoC, API, «Дирижёр», клиент, MES/ERP"><div class="col"><div class="bx ob"><b>Объект испытаний</b>термокамера, зондовая станция, технологическая установка</div></div><div class="cn"><div class="ar">↔</div></div><div class="col"><div class="bx hw"><b>Коммутатор портов</b>ВЧ-матрица до 2 ГГц<br>DC-матрица (Кельвин, триакс)<br>запрет опасных маршрутов</div></div><div class="cn"><div class="ar">↔</div><div class="ar">↔</div></div><div class="col"><div class="bx hw"><b>Аналоговый тракт</b>АЦП до 5 Гвыб/⁠с<br>ЦАП до 10 Гвыб/⁠с</div><div class="bx hw"><b>Модули SMU</b>автономные, 4 квадранта</div></div><div class="cn"><div class="ar">↔</div><div class="ar">↔</div></div><div class="col"><div class="bx hw"><b>ПЛИС / SoC</b>слоты 1…8: виртуальные приборы (осциллограф, ПИД, синхронный детектор, SMU…)<br>аппаратные лимиты, interlock</div></div><div class="cn"><div class="ar">↔</div></div><div class="col"><div class="bx sw"><b>API</b>Python, REST / gRPC, SCPI / IVI, OPC UA, MQTT Sparkplug, MCP</div></div><div class="cn"><div class="ar">↔</div><div class="ar">↔</div><div class="ar">↔</div></div><div class="col"><div class="bx sw"><b>«Дирижёр»</b>LLM</div><div class="bx sw"><b>Клиент</b>ПК, веб</div><div class="bx sw"><b>MES / ERP</b>SECS/GEM HSMS</div></div><div class="sync">Синхронизация 10/100 МГц, 1PPS, триггеры · калибровка трактов</div><div class="lg"><span class="h"><i></i>аппаратная часть</span><span class="s"><i></i>программная часть</span></div></div>
   <div class="g3" style="margin-top:16px">
     <div class="card prz-card"><h3>Слоты ПЛИС и коммутатор</h3><p>Прибор загружается в слот за секунды (частичная реконфигурация), остальные слоты продолжают работу. Обмен сигналами идёт по внутренней шине с детерминированной задержкой. ВЧ- и DC-матрицы соединяют порты, приборы и объект испытаний без ручной перекоммутации, опасные маршруты запрещены аппаратно.</p></div>
     <div class="card prz-card"><h3>Без лицевой панели</h3><p>Управление с ПК, планшета или из АСУ через API: Python, MATLAB, LabVIEW, REST/gRPC, MQTT Sparkplug, SCPI/IVI для наследуемого ATE-кода, OPC UA, MCP.</p></div>
@@ -1599,7 +1648,7 @@ document.addEventListener('visibilitychange',run);
   <div class="g2">
     <div class="card prz-card"><h3>Библиотека приборов (20+)</h3><div class="prz-lib"><span class="tag b">осциллограф и регистратор</span><span class="tag b">спектроанализатор</span><span class="tag b">генератор произвольной формы</span><span class="tag b">анализатор АЧХ/ФЧХ</span><span class="tag b">векторный анализатор цепей</span><span class="tag b">синхронный детектор</span><span class="tag b">фазометр</span><span class="tag b">ПИД</span><span class="tag b">цифровые фильтры</span><span class="tag b">логический и протокольный анализ</span><span class="tag b">измеритель коэффициента шума</span><span class="tag b">измеритель фазовых шумов</span><span class="tag b">LCR-метр</span><span class="tag b">рефлектометр</span><span class="tag b">стабилизация лазера</span><span class="tag b">нейросетевой фильтр в ПЛИС</span></div></div>
     <div class="card prz-card"><h3>SMU</h3><p>Четырёхквадрантные каналы (кроме У): развёртки ВАХ, compliance, Кельвин, импульсы. У <span class="nw">Призма-Х</span> модули трёх типов: прецизионные (до 0,1 фА, C-V), сильноточные (импульсы до 20 А) и 4-канальные. Те же модули ставятся в <span class="nw">Призма-М</span>. Выше ±42 В только с interlock.</p></div>
-    <div class="card prz-card"><h3>In-situ</h3><p>Измерения прямо в термокамере, на зондовой станции, под электрическим стрессом или в процессе осаждения, без извлечения объекта. Переход «стресс → измерение» не более 10 мкс, синхронизация с внешним оборудованием по триггерам, OPC UA и SECS/GEM.</p></div>
+    <div class="card prz-card"><h3>In-situ</h3><p>Измерения прямо в термокамере, на зондовой станции, под электрическим стрессом или в процессе осаждения, без извлечения объекта. Переход «стресс → измерение» не более 10 мкс, синхронизация с внешним оборудованием по триггерам, OPC UA и SECS/GEM HSMS.</p></div>
     <div class="card prz-card"><h3>Типовые задачи</h3><p>ВЧ-тракты и усилители (АЧХ, КСВ, коэффициент шума), источники питания (петли регулирования, переходные процессы), полупроводниковые приборы (ВАХ, C-V, надёжность), ФИС-приёмопередатчики (лазеры, модуляторы, фотодетекторы, юстировка волокна), стабилизация лазеров, материалы и датчики, солнечные элементы и аккумуляторы.</p></div>
   </div>
 </div></section>
@@ -1613,7 +1662,7 @@ document.addEventListener('visibilitychange',run);
   <h2>Безопасность</h2>
   <div class="g3">
     <div class="card prz-card"><h3>Оборудование и объект испытаний</h3><p>LLM не замкнута в контур реального времени. Лимиты, interlock и запрет опасных маршрутов реализованы аппаратно и программно не снимаются. Сгенерированные спецификации проходят проверку по схеме, песочницу и прогон на цифровом двойнике, методику и критерии годности утверждает инженер.</p></div>
-    <div class="card prz-card"><h3>Доступ и данные</h3><p>Только аутентифицированный API с ролями и неизменяемым журналом, сервисный порт пломбируется. mTLS/802.1X, порты закрыты по умолчанию, SECS/GEM и MQTT через шлюз в выделенном сегменте. Доверенная загрузка, подписанные обновления, шифрование данных и протоколов. Криптопрофили: «РФ» (ГОСТ, сертифицированные СКЗИ) и «международный» (в том числе постквантовые алгоритмы).</p></div>
+    <div class="card prz-card"><h3>Доступ и данные</h3><p>Только аутентифицированный API с ролями и неизменяемым журналом, сервисный порт пломбируется. mTLS/802.1X, порты закрыты по умолчанию, SECS/GEM HSMS и MQTT через шлюз в выделенном сегменте. Доверенная загрузка, подписанные обновления, шифрование данных и протоколов. Криптопрофили: «РФ» (ГОСТ, сертифицированные СКЗИ) и «международный» (в том числе постквантовые алгоритмы).</p></div>
     <div class="card prz-card"><h3>Размещение LLM</h3><p>Для П, Х и М данные и LLM не покидают контур предприятия. Для У и Л внешний агент подключается только по явному разрешению администратора.</p></div>
   </div>
 </div></section>
@@ -1621,7 +1670,7 @@ document.addEventListener('visibilitychange',run);
   <h2>Метрология и интеграция</h2>
   <div class="g2">
     <div class="card prz-card"><h3>Метрология</h3><p>Измерительный тракт относится к средствам измерений утверждённого типа. Метрологически значимое ПО идентифицируется по ГОСТ Р 8.654, калибровка учитывает маршруты коммутатора, перед сменой выполняется самопроверка loopback.</p></div>
-    <div class="card prz-card"><h3>Интеграция</h3><p>OPC UA, REST/MQTT в MES/ERP, SECS/GEM для полупроводниковых линий.</p></div>
+    <div class="card prz-card"><h3>Интеграция</h3><p>OPC UA, REST/MQTT в MES/ERP, SECS/GEM HSMS для полупроводниковых линий.</p></div>
   </div>
 </div></section>
 
@@ -1661,18 +1710,15 @@ document.addEventListener('visibilitychange',run);
     </div>
     
   </div></div>
-  <div class="rbar"><button class="btn ghost sm" type="button" id="aldOpen">Развернуть все</button><button class="btn sm" type="button" id="aldClose">Свернуть все</button></div>
-  <div id="ald"></div>
+  <div class="alu" id="alu" role="list"></div>
+  <div class="alud" id="alud" hidden></div>
   <div class="dlrow"><a href="https://qtsolar.com/wp-content/uploads/2025/05/ald-quinttech-portfolio.pdf" target="_blank" rel="noopener">Примеры разработанных установок (PDF)</a><a href="https://www.dropbox.com/s/csphao2wfj9m3mq/ALD-01-2018.pdf?dl=0" target="_blank" rel="noopener">Брошюра «Оборудование ALD» (PDF)</a></div>
-  <div class="need"><b>Нужно от вас:</b> данные по установке ALD для КазНЦ (название организации, тип, параметры, материалы, сферы применения). Новые фото установок добавим по мере появления.</div>
-  <div class="g2" style="margin-top:16px">
-    <div class="gap"><h3>Эмулятор установки ALD</h3><p>Анимация цикла осаждения уже показана на примере экрана SCADA. Собственный эмулятор установки добавим позже.</p></div>
-    <div class="gap"><h3>3D-модели установок</h3><p>Подключим после получения моделей.</p></div>
-  </div>
+  <div class="need"><b>Нужно от вас:</b> логотип ООО «Микродатчик» (SVG) и подтверждение текста про роль партнёра; фото установки для КазНЦ (пока только 3D-модель); паспортные цифры, которые расходятся (в карточках взяты нижние значения); для МИЭТ, ИСВЧПЭ РАН и «Циклона» паспортов нет, показано только то, что известно.</div>
+  <div class="gap" style="margin-top:16px"><h3>Эмулятор установки ALD</h3><p>Анимация цикла осаждения уже показана на примере экрана SCADA. Собственный эмулятор установки добавим позже.</p></div>
 </div></section>
 <section style="padding-top:0"><div class="wrap">
   <h2>Связь установки с заводской системой</h2>
-  <p class="sub">Для установок возможна поддержка SEMI SECS/GEM, чтобы заводская система могла запускать рецепты и получать данные процесса. По запросу возможна и интеграция в MES: выпуск, состояние и события оборудования попадают в систему управления производством. Состав обмена согласуем на предпроекте.</p>
+  <p class="sub">Для установок возможна поддержка SEMI SECS/GEM HSMS, чтобы заводская система могла запускать рецепты и получать данные процесса. По запросу возможна и интеграция в MES: выпуск, состояние и события оборудования попадают в систему управления производством. Состав обмена согласуем на предпроекте.</p>
 </div></section>
 <section style="padding-top:0"><div class="wrap">
   <h2 id="micro-svc">Узлы и услуги</h2>
@@ -1777,14 +1823,118 @@ var WORKS=[
 function wlink(t){var u='';if(/освещени/.test(t))u='https://dropbox.com/s/sm3qitfpsvddm03/C%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%20%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BE%D1%81%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%D0%BC%20QT.pdf?dl=0';if(!u)return '';return '<a class="wdl" href="'+u+'"'+(u.charAt(0)==='#'?'':' target="_blank" rel="noopener"')+'>'+(u.charAt(0)==='#'?'Материалы':'Презентация (PDF)')+'</a>'}
 $('works').innerHTML=WORKS.map(function(w){return '<div class="card"><div class="ph"><img loading="lazy" src="'+WIMG[WORKS.indexOf(w)]+'" alt="'+w[0]+'"></div><span class="tag">'+w[1]+'</span><h3>'+w[0]+'</h3><p>'+w[2]+'</p>'+wlink(w[0])+'</div>'}).join('');
 
-var ALD=[
- ['НИУ МИЭТ','лабораторная','Две камеры: большая для пластин Ø100 мм в оснастке (внутренний Ø660 мм, высота 600 мм) и малая для одной пластины Ø200 мм или двух Ø100 мм. Нагрев 80–200 °C четырьмя ИК-нагревателями по 1 кВт, до трёх прекурсоров одновременно, до 1000 циклов.','Al₂O₃, ZnO, HfO₂','солнечные элементы, суперконденсаторы, микроэлектроника'],
- ['ИСВЧПЭ РАН','лабораторная','Камера из титана без резиновых уплотнений для пластины Ø100 мм, нагрев 100–500 °C, защитная камера с азотом 1000–1500 Па, пневматический подъём.','Al₂O₃, ZnO, SiO₂, AlN, HfO₂, TiN','СВЧ-приборы, микроэлектроника'],
- ['ЦНИИ «Циклон»','промышленная','Встраивается в многокамерную систему со своим блоком управления. Пластина Ø200 мм, нагрев 80 ±1 °C, давление загрузки 10⁻⁵ Па, три прекурсора, два термостабилизированы.','Al₂O₃, ZnO, HfO₂','OLED-дисплеи, герметизация'],
- ['ИПХФ РАН','лабораторная','Изделия до 200 мм, 25–250 °C, газовые и жидкие прекурсоры, сменная верхняя крышка для подключения оборудования. Собственная система управления (Индустрия 4.0, IIoT) с удалённым доступом и журналом.','Al₂O₃, ZnO, TiO₂, TCO, TiN','солнечная энергетика, аккумуляторы, органическая электроника']
+var ALU=[
+ {id:'miet',logo:['miet',600,93],name:'НИУ МИЭТ',tag:'лабораторная',
+  m:'Лабораторная установка с двумя камерами для пластин до Ø200 мм.',
+  chips:['Две камеры','Пластины Ø100 и Ø200 мм','Нагрев 80–200 °С','До 3 прекурсоров','До 1000 циклов'],
+  text:'Две камеры: большая для пластин Ø100 мм в оснастке (внутренний Ø660 мм, высота 600 мм) и малая для одной пластины Ø200 мм или двух Ø100 мм. Нагрев 80–200 °С четырьмя ИК-нагревателями по 1 кВт, до трёх прекурсоров одновременно, до 1000 циклов.',
+  films:'Al₂O₃, ZnO, HfO₂',apps:'солнечные элементы, суперконденсаторы, микроэлектроника',
+  ph:['miet-cabinet','miet-reactor','miet-gas-panel','miet-panel','miet-wafer'],alt:'Установка ALD для НИУ МИЭТ'},
+ {id:'isvchpe',logo:['isvchpe',317,145],name:'ИСВЧПЭ РАН',tag:'лабораторная',
+  m:'Лабораторная установка с титановой камерой без резиновых уплотнений.',
+  chips:['Камера из титана','Пластина Ø100 мм','Нагрев 100–500 °С','Защитная камера с азотом'],
+  text:'Камера из титана без резиновых уплотнений для пластины Ø100 мм, нагрев 100–500 °С, защитная камера с азотом 1000–1500 Па, пневматический подъём.',
+  films:'Al₂O₃, ZnO, SiO₂, AlN, HfO₂, TiN',apps:'СВЧ-приборы, микроэлектроника',
+  ph:['niisvchpe-overview','niisvchpe-top','niisvchpe-electrics','niisvchpe-front','niisvchpe-hmi'],alt:'Установка ALD для ИСВЧПЭ РАН'},
+ {id:'cyclone',logo:['cyclone',480,142],name:'ЦНИИ «Циклон»',tag:'промышленная',maker:true,
+  m:'Промышленная установка, встраивается в многокамерную систему.',
+  chips:['Встраивается в многокамерную систему','Пластина Ø200 мм','Нагрев 80 ±1 °С','3 прекурсора'],
+  text:'Встраивается в многокамерную систему со своим блоком управления. Пластина Ø200 мм, нагрев 80 ±1 °С, давление загрузки 10⁻⁵ Па, три прекурсора, два термостабилизированы.',
+  films:'Al₂O₃, ZnO, HfO₂',apps:'OLED-дисплеи, герметизация',
+  ph:['cyclone-front','cyclone-angle','cyclone-side','cyclone-hmi-matrix','cyclone-hmi-process'],alt:'Установка ALD для ЦНИИ «Циклон»',
+  glb:'assets/models/ald/cyclone.glb',
+  grp:[['frame','Рама и корпус'],['chamber','Реакционная камера'],['pump','Система откачки'],['gas','Газовые линии с баллоном'],['weld','Клапанная панель'],['base','Контейнеры прекурсоров']]},
+ {id:'ipchf',logo:['icpras',902,191],name:'ФИЦ ПХФ и МХ РАН',tag:'лабораторная',maker:true,
+  m:'Лабораторная установка с собственной системой управления и удалённым доступом.',
+  chips:['Изделия до Ø200 мм','Нагрев до 160 °С','5 газовых линий','Своя система управления'],
+  text:'Изделия до 200 мм, нагрев до 160 °С, газовые и жидкие прекурсоры, сменная верхняя крышка для подключения оборудования. Собственная система управления (Индустрия 4.0, IIoT) с удалённым доступом и журналом.',
+  rows:[['Подложка','Ø200 мм, одна за цикл, ручная загрузка'],['Покрытие','толщина до 150 нм, неоднородность не более 5 %'],['Нагрев','до 160 °С'],['Давление','5–500 Па'],['Импульс газа','0,1–20 с, процесс до 43 200 с'],['Газовые линии','5 и ещё 2 дополнительных порта'],['Термостат реагентов','15–80 °С'],['Габариты','1202 × 810 × 1060 мм, до 200 кг'],['Питание','380 В, 3 фазы, около 2,5 кВт']],
+  films:'Al₂O₃, In₂O₃, ZnO, SnO₂, TiO₂, ZrO₂, MnS, TiN',apps:'солнечная энергетика, аккумуляторы, органическая электроника',
+  ph:['ipchf-hmi-chamber','ipchf-lid-open','ipchf-panels-open','ipchf-gas-system'],alt:'Установка ALD для ФИЦ ПХФ и МХ РАН',
+  glb:'assets/models/ald/ipchf.glb',
+  grp:[['frame','Рама и корпус'],['chamber','Вакуумная камера'],['pump','Система откачки и фильтрации'],['gas','Газовая схема с коллектором']]},
+ {id:'kaznc',logo:['kaznc',875,898],name:'КазНЦ',tag:'лабораторная',maker:true,
+  m:'Лабораторный комплекс с двумя камерами: термической и плазменной.',
+  chips:['2 камеры: термическая и плазменная','Подложки Ø50–200 мм','Нагрев до 500 °С','Плазма ICP 13,56 МГц, 500 Вт'],
+  text:'Лабораторный комплекс атомно-слоевого осаждения плёнок оксидов, сульфидов и нитридов металлов. Одна камера для термических процессов, вторая для плазменных. Набор реагентов и номенклатуру плёнок можно расширять.',
+  rows:[['Подложка','Ø50–200 мм, одна за цикл, ручная загрузка'],['Покрытие','толщина до 150 нм, неоднородность не более 5 %'],['Нагрев','до 500 °С, два резистивных контура'],['Плазма','индуктивно связанная, 13,56 МГц, 500 Вт'],['Давление','5–500 Па, безмасляная откачка'],['Реагенты','3 контейнера прекурсоров, импульсы 0,1–20 с'],['Габариты','2000 × 1800 × 1600 мм, до 500 кг'],['Питание','380 В, 3 фазы, около 3,5 кВт']],
+  films:'оксиды, сульфиды и нитриды металлов',apps:'исследования в области микроэлектроники',
+  ph:[],poster:'assets/img/ald/kazan-3d.jpg',alt:'3D-модель установки ALD для КазНЦ',
+  glb:'assets/models/ald/kazan.glb',
+  grp:[['frame','Рама, панели и монитор'],['chamber','Камеры'],['lift','Подъёмно-поворотное устройство'],['pump','Вакуумная система'],['gas','Газовая система']]}
 ];
-var AIMG=['assets/ald/a1.webp','assets/ald/a2.webp','assets/ald/a3.webp','assets/ald/a4.webp'];
-$('ald').innerHTML=ALD.map(function(a,i){return '<details><summary><span>'+a[0]+' <span class="tag b">'+a[1]+'</span></span></summary><div class="in alrow"><div class="alph"><img class="aimg'+(i===3?' tall':'')+'" loading="lazy" src="'+AIMG[i]+'" alt="Установка для '+a[0]+'">'+(i===3?'<figure class="uif"><img loading="lazy" src="https://qtsolar.com/wp-content/uploads/2013/06/quinttech_ald_ui-1024x574.png" alt="Веб-интерфейс установки ALD для ИПХФ РАН" onerror="this.parentNode.hidden=true"><figcaption>Веб-интерфейс управления установки для ИПХФ РАН (Черноголовка)</figcaption></figure>':'')+'</div><div class="altx"><p data-r="e">'+a[2]+'</p><h4 data-r="e">Материалы</h4><p data-r="e">'+a[3]+'</p><h4>Применение</h4><p>'+a[4]+'</p><p data-r="m" style="margin-top:10px">Срок и стоимость определяются по техническому заданию. Для расчёта заполните опросник ниже.</p></div></div></details>'}).join('');
+var ALU_MAKER='<b>Изготовитель:</b> ООО «Микродатчик», партнёр КвинтТех. <b>КвинтТех:</b> автоматизация и интеграция, разработка технологических процессов, совместное проектирование, наладка и тестирование.';
+
+(function(){
+var NB=' ';
+function nb(s){return String(s).replace(/(\d) (°С|мм|кг|кВт|Па|МГц|Вт|нм|мин|см|%|В|с)(?![\wа-яё])/g,'$1'+NB+'$2').replace(/(\d) (МПа|л\/с|м³\/ч)/g,'$1'+NB+'$2').replace(/ (×|–) /g,NB+'$1 ');}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+var IMG='assets/img/ald/',grid=$('alu'),det=$('alud'),cur=null,view=null;
+function lg(u){return u.logo?'<span class="lg alog" role="img" aria-label="'+esc(u.name)+'" style="--ar:'+u.logo[1]+'/'+u.logo[2]+';--u:url(assets/img/clients/mono/'+u.logo[0]+'.png)"></span>':'';}
+function thumb(u){return u.ph.length?IMG+u.ph[0]+'.jpg':u.poster;}
+grid.innerHTML=ALU.map(function(u){
+  return '<button type="button" class="alc" role="listitem" data-id="'+u.id+'" aria-expanded="false" aria-controls="alud"><span class="alp"><img loading="lazy" src="'+thumb(u)+'" alt="'+esc(u.alt)+'">'+(u.glb?'<span class="b3">3D</span>':'')+'</span><span class="alb"><span><span class="tag'+(u.tag==='промышленная'?' b':'')+'">'+u.tag+'</span></span><h3>'+esc(u.name)+'</h3>'+lg(u)+'<p data-r="m">'+nb(u.m)+'</p><p data-r="e">'+nb(u.chips.slice(0,3).join(' · '))+'</p><span class="aml">Подробнее</span></span></button>';
+}).join('');
+function stop(){if(view){view.destroy();view=null;}}
+function open(id){
+  var u=ALU.filter(function(x){return x.id===id})[0];if(!u)return;
+  if(cur===id){close();return;}
+  stop();cur=id;
+  Array.prototype.forEach.call(grid.children,function(b){b.setAttribute('aria-expanded',b.getAttribute('data-id')===id?'true':'false');});
+  var hasP=u.ph.length>0,has3=!!u.glb;
+  var h='<div class="adg"><div class="amed">';
+  if(hasP&&has3)h+='<div class="seg" role="group" aria-label="Что показать"><button type="button" data-t="p" class="on">Фото</button><button type="button" data-t="3">3D-модель</button></div>';
+  if(hasP)h+='<div class="ap"><div class="apv"><img id="aMain" src="'+IMG+u.ph[0]+'.jpg" alt="'+esc(u.alt)+'"></div>'+(u.ph.length>1?'<div class="ath">'+u.ph.map(function(p,i){return '<button type="button" data-i="'+i+'" class="'+(i?'':'on')+'" aria-label="Фото '+(i+1)+'"><img loading="lazy" src="'+IMG+p+'.jpg" alt=""></button>';}).join('')+'</div>':'')+'</div>';
+  if(has3)h+='<div class="a3p"'+(hasP?' hidden':'')+'><div class="a3d" id="a3d"><div class="a3m" id="a3m">Загрузка модели…</div></div><div class="a3t"><button type="button" class="btn ghost sm" id="a3ex" aria-pressed="false">Разнести на узлы</button><button type="button" class="btn ghost sm" id="a3gl" aria-pressed="false">Корпус прозрачный</button><button type="button" class="btn ghost sm" id="a3rs">Сбросить вид</button></div><div class="ach" id="a3ch" role="group" aria-label="Узлы установки"></div><p class="a3h">Вращайте модель мышью или пальцем. Нажмите на узел в списке, чтобы выделить его.</p></div>';
+  h+='</div><div class="atx"><button type="button" class="btn ghost sm acl" id="aClose">Свернуть</button><h3>'+esc(u.name)+'</h3>'+lg(u)+'<span class="tag'+(u.tag==='промышленная'?' b':'')+'">'+u.tag+'</span>';
+  h+='<p data-r="m" style="margin-top:8px">'+nb(u.m)+'</p>';
+  h+='<div data-r="e"><p style="margin-top:8px">'+nb(u.text)+'</p>';
+  if(u.rows)h+='<h4>Параметры</h4><table class="atb">'+u.rows.map(function(r){return '<tr><th>'+r[0]+'</th><td>'+nb(r[1])+'</td></tr>';}).join('')+'</table>';
+  else h+='<ul class="akp">'+u.chips.map(function(c){return '<li>'+nb(c)+'</li>';}).join('')+'</ul>';
+  h+='<h4>Материалы плёнок</h4><p>'+u.films+'</p></div>';
+  h+='<h4>Применение</h4><p>'+u.apps+'</p>';
+  if(u.maker)h+='<div class="amk">'+ALU_MAKER+'</div>';
+  h+='<p data-r="m" style="margin-top:12px">Срок и стоимость определяются по техническому заданию. Для расчёта заполните опросник ниже.</p>';
+  if(id==='ipchf')h+='<figure class="uif"><img loading="lazy" src="https://qtsolar.com/wp-content/uploads/2013/06/quinttech_ald_ui-1024x574.png" alt="Веб-интерфейс установки ALD для ФИЦ ПХФ и МХ РАН" onerror="this.parentNode.hidden=true"><figcaption>Веб-интерфейс управления установки для ФИЦ ПХФ и МХ РАН (Черноголовка)</figcaption></figure>';
+  h+='</div></div>';
+  det.innerHTML=h;det.hidden=false;
+  det.setAttribute('role','region');det.setAttribute('aria-label','Установка '+u.name);
+  $('aClose').onclick=close;
+  var main=$('aMain');
+  Array.prototype.forEach.call(det.querySelectorAll('.ath button'),function(b){b.onclick=function(){main.src=IMG+u.ph[+b.getAttribute('data-i')]+'.jpg';Array.prototype.forEach.call(det.querySelectorAll('.ath button'),function(x){x.classList.toggle('on',x===b);});};});
+  function show3(){
+    if(view||!has3)return;
+    var host=$('a3d'),msg=$('a3m');
+    (window.AluV?Promise.resolve(window.AluV):new Promise(function(r){addEventListener('alu-ready',function(){r(window.AluV);},{once:true});})).then(function(V){
+      if(cur!==id||view)return;
+      view=V(host);
+      var ch=$('a3ch');
+      ch.innerHTML=u.grp.map(function(g){return '<button type="button" data-k="'+g[0]+'" aria-pressed="false">'+g[1]+'</button>';}).join('');
+      Array.prototype.forEach.call(ch.children,function(b){b.onclick=function(){var on=b.getAttribute('aria-pressed')!=='true';Array.prototype.forEach.call(ch.children,function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed',on?'true':'false');view.focus(on?b.getAttribute('data-k'):null);};});
+      var ex=$('a3ex'),gl=$('a3gl');
+      ex.onclick=function(){var on=ex.getAttribute('aria-pressed')!=='true';ex.setAttribute('aria-pressed',on);ex.textContent=on?'Собрать':'Разнести на узлы';view.explode(on);if(on&&gl.getAttribute('aria-pressed')!=='true'){gl.setAttribute('aria-pressed','true');view.ghost(true);}};
+      gl.onclick=function(){var on=gl.getAttribute('aria-pressed')!=='true';gl.setAttribute('aria-pressed',on);view.ghost(on);};
+      $('a3rs').onclick=function(){view.reset();};
+      view.load(u.glb).then(function(){if(msg)msg.hidden=true;}).catch(function(){if(msg){msg.hidden=false;msg.textContent='Не удалось показать 3D-модель в этом браузере.'+(hasP?' Фотографии доступны во вкладке «Фото».':'');}});
+    });
+  }
+  var tabs=det.querySelectorAll('.amed .seg button');
+  Array.prototype.forEach.call(tabs,function(b){b.onclick=function(){
+    var t=b.getAttribute('data-t');
+    Array.prototype.forEach.call(tabs,function(x){x.classList.toggle('on',x===b);});
+    det.querySelector('.ap').hidden=t!=='p';det.querySelector('.a3p').hidden=t!=='3';
+    if(t==='3')show3();
+  };});
+  if(!hasP&&has3)show3();
+  setTimeout(function(){det.scrollIntoView({behavior:'smooth',block:'start'});},30);
+}
+function close(){
+  stop();cur=null;det.hidden=true;det.innerHTML='';
+  Array.prototype.forEach.call(grid.children,function(b){b.setAttribute('aria-expanded','false');});
+}
+grid.addEventListener('click',function(e){var b=e.target.closest('.alc');if(b)open(b.getAttribute('data-id'));});
+})();
+
 
 var RND=[
  ['Навигация и радионавигация',[
@@ -1813,8 +1963,6 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!b.hidden)c
 new MutationObserver(function(){[].forEach.call(L.querySelectorAll('img.fig:not([tabindex])'),function(i){i.tabIndex=0;i.setAttribute('role','button');if(!i.alt){var s=i.closest('details');var t=s&&s.querySelector('summary');i.alt=t?t.textContent.trim():''}i.title='Увеличить'})}).observe(L,{childList:true,subtree:true});
 [].forEach.call(L.querySelectorAll('img.fig'),function(i){i.tabIndex=0;i.setAttribute('role','button');var t=i.closest('details').querySelector('summary');i.alt=t?t.textContent.trim():'';i.title='Увеличить'})});
 function rndAll(o){var d=$('rndList').querySelectorAll('details');for(var i=0;i<d.length;i++)d[i].open=o}
-function aldAll(o){var d=$('ald').querySelectorAll('details');for(var i=0;i<d.length;i++)d[i].open=o}
-$('aldOpen').onclick=function(){aldAll(true)};$('aldClose').onclick=function(){aldAll(false)};
 $('rndOpen').onclick=function(){rndAll(true)};$('rndClose').onclick=function(){rndAll(false)};
 
 /* ---------- формы ---------- */
@@ -2640,5 +2788,80 @@ document.getElementById('legalX').addEventListener('click',function(){dlg.close?
 dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
 apply();
 })();</script>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+/* ALD unit viewer: lazy GLB with groups (g_<key> nodes), explode, translucent shell, group highlight */
+(function(){
+const FOV=35,TH=Math.tan(THREE.MathUtils.degToRad(FOV/2));
+function AluViewer(host){
+  const canvas=document.createElement('canvas');host.appendChild(canvas);
+  const R=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
+  R.setPixelRatio(Math.min(devicePixelRatio,2));R.toneMapping=THREE.ACESFilmicToneMapping;
+  const sc=new THREE.Scene();
+  const pm=new THREE.PMREMGenerator(R);sc.environment=pm.fromScene(new RoomEnvironment(),0.04).texture;
+  const dl=new THREE.DirectionalLight(0xffffff,2.6);dl.position.set(1,2,1.5);sc.add(dl);sc.add(new THREE.HemisphereLight(0xdfe8f2,0x2a3340,1.1));
+  const cam=new THREE.PerspectiveCamera(FOV,1,0.01,60);
+  const ctl=new OrbitControls(cam,canvas);ctl.enableDamping=true;ctl.enableZoom=false;ctl.enablePan=false;ctl.minPolarAngle=0.25;ctl.maxPolarAngle=Math.PI*0.56;
+  canvas.style.touchAction='pan-y';
+  let model=null,G={},ex=0,exT=0,gh=0,ghT=0,sel=null,R0=1,C0=new THREE.Vector3(),vis=true,alive=true,raf=0,aspect=1;
+  function place(keepDir){
+    const d=R0*1.3/TH/Math.min(1,aspect*0.95)*(1+0.55*ex);
+    const v=cam.position.clone().sub(ctl.target);if(v.lengthSq()<1e-9||!keepDir)v.set(Math.sin(0.62)*Math.cos(0.3),Math.sin(0.3),Math.cos(0.62)*Math.cos(0.3));
+    v.normalize();cam.position.copy(ctl.target).addScaledVector(v,d);
+  }
+  function resize(){const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;R.setSize(w,h,false);aspect=w/h;cam.aspect=aspect;cam.updateProjectionMatrix();place(true);}
+  const ro=new ResizeObserver(resize);ro.observe(host);
+  const io=new IntersectionObserver(e=>{vis=e[0].isIntersecting;});io.observe(host);
+  function tick(){
+    if(!alive)return;raf=requestAnimationFrame(tick);if(!vis||document.hidden)return;
+    const de=exT-ex;if(Math.abs(de)>0.0008){ex+=de*0.09;place(true);}else ex=exT;
+    gh+=(ghT-gh)*0.12;
+    for(const k in G){
+      const g=G[k];g.node.position.copy(g.base).addScaledVector(g.off,ex);
+      const dim=(sel&&sel!==k)?0.22:1;g.dim+=(dim-g.dim)*0.15;
+      const shell=k==='frame';
+      for(const m of g.mats){
+        const o=g.dim*(shell?(1-0.9*gh):1);
+        m.opacity=o;const tr=o<0.99;if(m.transparent!==tr){m.transparent=tr;m.needsUpdate=true;}
+        m.depthWrite=o>0.6;
+        const em=(sel===k)?0.45:0;m.emissive.setHex(0xf2bd3a);m.emissiveIntensity=em;
+      }
+    }
+    ctl.update();R.render(sc,cam);
+  }
+  tick();
+  return {
+    async load(url){
+      const gl=await new GLTFLoader().loadAsync(url);
+      model=gl.scene;sc.add(model);
+      const box=new THREE.Box3().setFromObject(model),size=box.getSize(new THREE.Vector3());
+      box.getCenter(C0);R0=size.length()*0.4;
+      model.children.forEach(n=>{
+        const key=n.name.replace(/^g_/,'');const mats=[];
+        n.traverse(o=>{if(o.isMesh){const m=o.material.clone();m.flatShading=true;m.needsUpdate=true;o.material=m;mats.push(m);}});
+        const b=new THREE.Box3().setFromObject(n),c=b.getCenter(new THREE.Vector3()),dv=c.clone().sub(C0);
+        let off=new THREE.Vector3(dv.x*1.3,dv.y*1.9,dv.z*1.3);
+        const mn=R0*0.32;if(key==='frame')off.set(0,0,0);else if(off.length()<mn){const dir=dv.lengthSq()>1e-6?dv.clone().normalize():new THREE.Vector3(0,1,0);off=dir.multiplyScalar(mn);}
+        G[key]={node:n,mats,base:n.position.clone(),off,dim:1};
+      });
+      ctl.target.copy(C0);place(false);ctl.update();resize();
+    },
+    explode(on){exT=on?1:0;},
+    ghost(on){ghT=on?1:0;},
+    focus(k){sel=k;},
+    reset(){ctl.target.copy(C0);place(false);ctl.update();},
+    destroy(){
+      alive=false;cancelAnimationFrame(raf);ro.disconnect();io.disconnect();ctl.dispose();
+      sc.traverse(o=>{if(o.isMesh){o.geometry.dispose();}});for(const k in G)G[k].mats.forEach(m=>m.dispose());
+      if(sc.environment)sc.environment.dispose();pm.dispose();R.dispose();R.forceContextLoss();canvas.remove();
+    }
+  };
+}
+window.AluV=AluViewer;dispatchEvent(new Event('alu-ready'));
+})();
+</script>
 </body>
 </html>
