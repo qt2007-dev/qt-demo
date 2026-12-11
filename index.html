@@ -1842,7 +1842,7 @@ var ALU=[
   text:'Встраивается в многокамерную систему со своим блоком управления. Пластина Ø200 мм, нагрев 80 ±1 °С, давление загрузки 10⁻⁵ Па, три прекурсора, два термостабилизированы.',
   films:'Al₂O₃, ZnO, HfO₂',apps:'OLED-дисплеи, герметизация',
   ph:['cyclone-front','cyclone-angle','cyclone-side','cyclone-hmi-matrix','cyclone-hmi-process'],alt:'Установка ALD для ЦНИИ «Циклон»',
-  glb:'assets/models/ald/cyclone.glb',v3:{az:0.7,qt:{c:[0.02,0.17,-0.344],n:[0,0,1]},sub:'ЦНИИ «Циклон»',scr:{c:[0.0,1.08,0.529],r:[1,0,0],w:0.44,h:0.27,bez:1}},
+  glb:'assets/models/ald/cyclone.glb',v3:{az:0.7,qt:{c:[0.0,0.80,0.371],n:[0,0,1]},sub:'ЦНИИ «Циклон»',scr:{c:[0.0,1.08,0.529],r:[1,0,0],w:0.44,h:0.27,bez:1}},
   grp:[['frame','Рама и корпус'],['qtbox','Контроллер QT-BoX'],['chamber','Реакционная камера'],['pump','Система откачки'],['gas','Газовые линии с баллоном'],['weld','Клапанная панель'],['base','Контейнеры прекурсоров']]},
  {id:'ipchf',logo:['icpras',902,191],name:'ФИЦ ПХФ и МХ РАН',tag:'лабораторная',maker:true,
   m:'Лабораторная установка с собственной системой управления и удалённым доступом.',
@@ -1851,7 +1851,7 @@ var ALU=[
   rows:[['Подложка','Ø200 мм, одна за цикл, ручная загрузка'],['Покрытие','толщина до 150 нм, неоднородность не более 5 %'],['Нагрев','до 160 °С'],['Давление','5–500 Па'],['Импульс газа','0,1–20 с, процесс до 43 200 с'],['Газовые линии','5 и ещё 2 дополнительных порта'],['Термостат реагентов','15–80 °С'],['Габариты','1202 × 810 × 1060 мм, до 200 кг'],['Питание','380 В, 3 фазы, около 2,5 кВт']],
   films:'Al₂O₃, In₂O₃, ZnO, SnO₂, TiO₂, ZrO₂, MnS, TiN',apps:'солнечная энергетика, аккумуляторы, органическая электроника',
   ph:['ipchf-hmi-chamber','ipchf-lid-open','ipchf-panels-open','ipchf-gas-system'],alt:'Установка ALD для ФИЦ ПХФ и МХ РАН',
-  glb:'assets/models/ald/ipchf.glb',v3:{az:2.52,qt:{c:[0.43,0.50,0.368],n:[0,0,-1]},mon:1,sub:'ФИЦ ПХФ и МХ РАН'},
+  glb:'assets/models/ald/ipchf.glb',v3:{az:2.52,qt:{c:[0.22,0.50,0.364],n:[0,0,-1]},mon:1,sub:'ФИЦ ПХФ и МХ РАН'},
   grp:[['frame','Рама и корпус'],['qtbox','Контроллер QT-BoX'],['chamber','Вакуумная камера'],['pump','Система откачки и фильтрации'],['gas','Газовая схема с коллектором']]},
  {id:'kaznc',logo:['kaznc',875,898],name:'КазНЦ',tag:'лабораторная',maker:true,
   m:'Лабораторный комплекс с двумя камерами: термической и плазменной.',
@@ -1859,7 +1859,7 @@ var ALU=[
   text:'Лабораторный комплекс атомно-слоевого осаждения плёнок оксидов, сульфидов и нитридов металлов. Одна камера для термических процессов, вторая для плазменных. Набор реагентов и номенклатуру плёнок можно расширять.',
   rows:[['Подложка','Ø50–200 мм, одна за цикл, ручная загрузка'],['Покрытие','толщина до 150 нм, неоднородность не более 5 %'],['Нагрев','до 500 °С, два резистивных контура'],['Плазма','индуктивно связанная, 13,56 МГц, 500 Вт'],['Давление','5–500 Па, безмасляная откачка'],['Реагенты','3 контейнера прекурсоров, импульсы 0,1–20 с'],['Габариты','2000 × 1800 × 1600 мм, до 500 кг'],['Питание','380 В, 3 фазы, около 3,5 кВт']],
   films:'оксиды, сульфиды и нитриды металлов',apps:'исследования в области микроэлектроники',
-  ph:[],poster:'assets/img/ald/kazan-3d.jpg',alt:'3D-модель установки ALD для КазНЦ',
+  ph:['kazan-lab-front','kazan-plasma-chamber','kazan-chambers-top','kazan-gas-panel','kazan-workshop-view','kazan-top-view','kazan-control-cabinet'],poster:'assets/img/ald/kazan-3d.jpg',alt:'Установка ALD для КазНЦ',
   glb:'assets/models/ald/kazan.glb',v3:{az:0.62,qt:{c:[0.10,0.32,-0.723],n:[0,0,1]},sub:'КазНЦ',scr:{c:[-0.7695,1.407,0.533],r:[0.7071,0,-0.7071],w:0.5,h:0.278}},
   grp:[['frame','Рама, панели и монитор'],['qtbox','Контроллер QT-BoX'],['chamber','Камеры'],['lift','Подъёмно-поворотное устройство'],['pump','Вакуумная система'],['gas','Газовая система']]}
 ];
@@ -1885,7 +1885,7 @@ function open(id){
   var h='<div class="adg"><div class="amed">';
   if(hasP&&has3)h+='<div class="seg" role="group" aria-label="Что показать"><button type="button" data-t="p" class="on">Фото</button><button type="button" data-t="3">3D-модель</button></div>';
   if(hasP)h+='<div class="ap"><div class="apv"><img id="aMain" src="'+IMG+u.ph[0]+'.jpg" alt="'+esc(u.alt)+'"></div>'+(u.ph.length>1?'<div class="ath">'+u.ph.map(function(p,i){return '<button type="button" data-i="'+i+'" class="'+(i?'':'on')+'" aria-label="Фото '+(i+1)+'"><img loading="lazy" src="'+IMG+p+'.jpg" alt=""></button>';}).join('')+'</div>':'')+'</div>';
-  if(has3)h+='<div class="a3p"'+(hasP?' hidden':'')+'><div class="a3d" id="a3d"><div class="a3m" id="a3m">Загрузка модели…</div></div><div class="a3t"><button type="button" class="btn ghost sm" id="a3ex" aria-pressed="false">Разнести на узлы</button><button type="button" class="btn ghost sm" id="a3gl" aria-pressed="false">Корпус прозрачный</button><button type="button" class="btn ghost sm" id="a3rs">Сбросить вид</button><button type="button" class="btn ghost sm" id="a3zi" aria-label="Приблизить">+</button><button type="button" class="btn ghost sm" id="a3zo" aria-label="Отдалить">−</button></div><div class="ach" id="a3ch" role="group" aria-label="Узлы установки"></div><p class="a3h">Вращайте модель мышью или пальцем. Приближайте кнопками «+» и «−», щипком или колесом мыши при нажатом Ctrl. Нажмите на узел в списке, чтобы выделить его.</p></div>';
+  if(has3)h+='<div class="a3p"'+(hasP?' hidden':'')+'><div class="a3d" id="a3d"><div class="a3m" id="a3m">Загрузка модели…</div></div><div class="a3t"><button type="button" class="btn ghost sm" id="a3ex" aria-pressed="false">Разнести на узлы</button><button type="button" class="btn ghost sm" id="a3gl" aria-pressed="false">Корпус прозрачный</button><button type="button" class="btn ghost sm" id="a3rs">Сбросить вид</button><button type="button" class="btn ghost sm" id="a3zi" aria-label="Приблизить">+</button><button type="button" class="btn ghost sm" id="a3zo" aria-label="Отдалить">−</button></div><div class="ach" id="a3ch" role="group" aria-label="Узлы установки"></div><p class="a3h">Вращайте модель мышью или пальцем. Приближайте кнопками «+» и «−», щипком или колесом мыши при нажатом Ctrl: масштаб идёт к точке под курсором. Сдвиг модели: правая кнопка мыши или два пальца. Нажмите на узел в списке, чтобы выделить его.</p></div>';
   h+='</div><div class="atx"><button type="button" class="btn ghost sm acl" id="aClose">Свернуть</button><h3>'+esc(u.name)+'</h3>'+lg(u)+'<span class="tag'+(u.tag==='промышленная'?' b':'')+'">'+u.tag+'</span>';
   h+='<p data-r="m" style="margin-top:8px">'+nb(u.m)+'</p>';
   h+='<div data-r="e"><p style="margin-top:8px">'+nb(u.text)+'</p>';
@@ -2929,7 +2929,7 @@ function AluViewer(host){
   const pm=new THREE.PMREMGenerator(R);sc.environment=pm.fromScene(new RoomEnvironment(),0.04).texture;
   const dl=new THREE.DirectionalLight(0xffffff,2.6);dl.position.set(1,2,1.5);sc.add(dl);sc.add(new THREE.HemisphereLight(0xdfe8f2,0x2a3340,1.1));
   const cam=new THREE.PerspectiveCamera(FOV,1,0.01,60);
-  const ctl=new OrbitControls(cam,canvas);ctl.enableDamping=true;ctl.enableZoom=true;ctl.zoomSpeed=0.8;ctl.enablePan=false;ctl.minPolarAngle=0.25;ctl.maxPolarAngle=Math.PI*0.56;
+  const ctl=new OrbitControls(cam,canvas);ctl.enableDamping=true;ctl.enableZoom=true;ctl.zoomSpeed=0.8;ctl.zoomToCursor=true;ctl.enablePan=true;ctl.screenSpacePanning=true;ctl.minPolarAngle=0.25;ctl.maxPolarAngle=Math.PI*0.56;
   canvas.style.touchAction='pan-y';
   /* the wheel zooms only with Ctrl (or a trackpad pinch), so the page still scrolls over the model */
   canvas.addEventListener('wheel',e=>{if(!e.ctrlKey)e.stopImmediatePropagation();},{capture:true});
