@@ -2081,7 +2081,7 @@ $('rEng').onclick=function(){setRole('e')};$('rMgr').onclick=function(){setRole(
 $('lgx').onclick=function(){$('legend').hidden=true};
 /* видео: играет всегда, пока человек сам не остановит */
 var bgv=$('bgv'),vb=$('vidBtn');
-function playBg(){var p=bgv.play();if(p&&p.catch)p.catch(function(){})}
+function playBg(){bgv.defaultPlaybackRate=0.5;bgv.playbackRate=0.5;var p=bgv.play();if(p&&p.catch)p.catch(function(){})}
 playBg();bgv.addEventListener('loadeddata',playBg);document.addEventListener('pointerdown',function once(){if(bgv.paused&&!bgv.dataset.off)playBg();document.removeEventListener('pointerdown',once)});
 vb.onclick=function(){if(bgv.paused){bgv.dataset.off='';playBg();vb.textContent='Остановить фон'}else{bgv.dataset.off='1';bgv.pause();vb.textContent='Запустить фон'}};
 /* конфигуратор */
@@ -2882,12 +2882,15 @@ let QTM=null;
 function loadQT(){return QTM||(QTM=(()=>{const l=new GLTFLoader();return Promise.all([l.loadAsync('assets/models/main.glb'),l.loadAsync('assets/models/ext.glb')]);})());}
 const QTF={main:{y:106.3,z1:50,cover:'NAUO16',shift:0,yo:0.0066},ext:{y:112.9,z1:25,cover:'NAUO15',shift:0.0066,yo:0}};
 const QTS={node:[130,420,1042,1642,1170,2406],di:[113,420,423,1713,537,2406],do:[116,420,426,1713,540,2406],ro:[111,420,423,1713,537,2406]};
+const QTCOV=0.1;
 const QTLP=document.documentElement.lang==='en'?'':'ru/';
 function qtTex(u){const t=new THREE.TextureLoader().load(u);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=4;return t;}
 function qtModule(raw,kind,key,z0){
   const r=raw.clone(true),top=r.children.length===1&&r.children[0].children.length?r.children[0]:r,F=QTF[kind];
   const cover=top.children.find(c=>c.name===F.cover);
-  if(cover){cover.matrixAutoUpdate=false;cover.matrix.makeTranslation(0,F.shift,0);}
+  if(cover){cover.matrixAutoUpdate=false;cover.matrix.makeTranslation(0,F.shift,0);
+    /* the plastic lid over the module screens: a clear tinted glass, so stickers and screens read through it */
+    cover.traverse(o=>{if(o.isMesh){const gm=new THREE.MeshStandardMaterial({color:0xdfeaf5,roughness:0.12,metalness:0,transparent:true,opacity:QTCOV,depthWrite:false});gm.userData.baseOp=QTCOV;o.material=gm;o.renderOrder=2;}});}
   const H=0.094,W=H*(key==='node'?390/802:179/802),zc=F.z1/2000;
   const quad=(y,pz,px,u0,u1,v0,v1,tex)=>{
     const g=new THREE.BufferGeometry();
@@ -2973,7 +2976,7 @@ function AluViewer(host){
       const dim=(sel&&sel!==k)?0.22:1;g.dim+=(dim-g.dim)*0.15;
       const shell=k==='frame';
       for(const m of g.mats){
-        const o=g.dim*(shell?(1-0.965*gh):1);
+        const o=g.dim*(shell?(1-0.965*gh):1)*(m.userData.baseOp==null?1:m.userData.baseOp);
         m.opacity=o;const tr=o<0.99;if(m.transparent!==tr){m.transparent=tr;m.needsUpdate=true;}
         m.depthWrite=o>0.6;
         if(m.emissive){m.emissive.setHex(0xf2bd3a);m.emissiveIntensity=(sel===k)?0.45:0;}
