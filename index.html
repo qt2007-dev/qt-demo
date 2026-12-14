@@ -5,8 +5,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Сайт КвинтТех</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/vendor/fonts/Manrope-var.woff" as="font" type="font/woff" crossorigin>
+<style>@font-face{font-family:Manrope;src:url(assets/vendor/fonts/Manrope-var.woff) format("woff");font-weight:200 800;font-style:normal;font-display:swap}@font-face{font-family:"JetBrains Mono";src:url(assets/vendor/fonts/JetBrainsMono-var.woff) format("woff");font-weight:100 800;font-style:normal;font-display:swap}</style>
 <script>(function(){var t='auto';try{t=localStorage.getItem('qtTheme')||'auto'}catch(e){}
 var mq=window.matchMedia?matchMedia('(prefers-color-scheme: light)'):null;
 function eff(){return t==='light'||(t==='auto'&&mq&&mq.matches)?'light':'dark'}
@@ -1799,7 +1799,7 @@ document.addEventListener('visibilitychange',run);
 <label><input type="radio" name="prm" value="bg"><span>С подложкой<small>Оформление как на экране. В окне печати включите «Фоновая графика», иначе фон не напечатается.</small></span></label>
 <div class="cta"><button class="btn" value="print">Печать</button><button class="btn ghost" value="cancel">Отмена</button></div></form></dialog>
 <script type="importmap">
-{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+{"imports":{"three":"./assets/vendor/three/build/three.module.min.js","three/addons/":"./assets/vendor/three/examples/jsm/"}}
 </script>
 <script>
 var $=function(id){return document.getElementById(id)};
