@@ -2085,9 +2085,17 @@ $('rEng').onclick=function(){setRole('e')};$('rMgr').onclick=function(){setRole(
 $('lgx').onclick=function(){$('legend').hidden=true};
 /* видео: играет всегда, пока человек сам не остановит */
 var bgv=$('bgv'),vb=$('vidBtn');
-function playBg(){var p=bgv.play();if(p&&p.catch)p.catch(function(){})}
-playBg();bgv.addEventListener('loadeddata',playBg);document.addEventListener('pointerdown',function once(){if(bgv.paused&&!bgv.dataset.off)playBg();document.removeEventListener('pointerdown',once)});
-vb.onclick=function(){if(bgv.paused){bgv.dataset.off='';playBg();vb.textContent='Остановить фон'}else{bgv.dataset.off='1';bgv.pause();vb.textContent='Запустить фон'}};
+function bgLbl(){vb.textContent=bgv.paused?'Запустить фон':'Остановить фон'}
+function playBg(){bgv.muted=true;var p=bgv.play();if(p&&p.catch)p.catch(bgLbl)}
+function tryBg(){if(bgv.paused&&!bgv.dataset.off)playBg()}
+['play','playing','pause'].forEach(function(e){bgv.addEventListener(e,bgLbl)});
+['loadeddata','canplay'].forEach(function(e){bgv.addEventListener(e,tryBg)});
+addEventListener('pageshow',tryBg);
+playBg();
+/* If the browser blocks autoplay, start on the first user gesture anywhere except the video button itself */
+function bgKick(e){if(!bgv.paused){['pointerdown','touchend','keydown','click'].forEach(function(n){document.removeEventListener(n,bgKick,true)});return}if(vb.contains(e.target))return;tryBg()}
+['pointerdown','touchend','keydown','click'].forEach(function(n){document.addEventListener(n,bgKick,true)});
+vb.onclick=function(){if(bgv.paused){bgv.dataset.off='';playBg()}else{bgv.dataset.off='1';bgv.pause()}};
 /* конфигуратор */
 (function(){
   var RULES={maxExt:16};
