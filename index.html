@@ -7,6 +7,8 @@
 <title>Сайт КвинтТех</title>
 <link rel="preload" href="assets/vendor/fonts/Manrope-var.woff" as="font" type="font/woff" crossorigin>
 <style>@font-face{font-family:Manrope;src:url(assets/vendor/fonts/Manrope-var.woff) format("woff");font-weight:200 800;font-style:normal;font-display:swap}@font-face{font-family:"JetBrains Mono";src:url(assets/vendor/fonts/JetBrainsMono-var.woff) format("woff");font-weight:100 800;font-style:normal;font-display:swap}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>addEventListener("load",function(){setTimeout(function(){var l=document.createElement("link");l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap";document.head.appendChild(l)},0)})</script>
 <script>(function(){var t='auto';try{t=localStorage.getItem('qtTheme')||'auto'}catch(e){}
 var mq=window.matchMedia?matchMedia('(prefers-color-scheme: light)'):null;
 function eff(){return t==='light'||(t==='auto'&&mq&&mq.matches)?'light':'dark'}
@@ -596,7 +598,7 @@ html[data-eff=light] .alud .a3t button[aria-pressed=true]{color:#0a0c10}
 <!-- ============ ГЛАВНАЯ ============ -->
 <div class="page" id="p-home">
 <div class="hero">
-  <video id="bgv" autoplay muted loop playsinline preload="auto" poster="assets/video/poster.jpg"><source src="assets/video/bg.webm" type="video/webm"></video>
+  <video id="bgv" autoplay muted loop playsinline preload="auto" poster="assets/video/poster.jpg"><source src="assets/video/bg-slow.webm" type="video/webm"></video>
   <div class="wrap">
     <div>
       <div class="eyebrow">ООО НПО «КвинтТех» · Зеленоград · с 2007 года</div>
@@ -2081,7 +2083,7 @@ $('rEng').onclick=function(){setRole('e')};$('rMgr').onclick=function(){setRole(
 $('lgx').onclick=function(){$('legend').hidden=true};
 /* видео: играет всегда, пока человек сам не остановит */
 var bgv=$('bgv'),vb=$('vidBtn');
-function playBg(){bgv.defaultPlaybackRate=0.5;bgv.playbackRate=0.5;var p=bgv.play();if(p&&p.catch)p.catch(function(){})}
+function playBg(){var p=bgv.play();if(p&&p.catch)p.catch(function(){})}
 playBg();bgv.addEventListener('loadeddata',playBg);document.addEventListener('pointerdown',function once(){if(bgv.paused&&!bgv.dataset.off)playBg();document.removeEventListener('pointerdown',once)});
 vb.onclick=function(){if(bgv.paused){bgv.dataset.off='';playBg();vb.textContent='Остановить фон'}else{bgv.dataset.off='1';bgv.pause();vb.textContent='Запустить фон'}};
 /* конфигуратор */
