@@ -551,12 +551,14 @@ html[data-eff=light] .prz-chart .pt rect{fill:#c58a00}html[data-eff=light] .prz-
 .alud .amed .seg{margin:0 0 10px}
 .alud h3{font-size:22px;margin:0 0 6px}
 .alud h4{margin:16px 0 6px}
-.alud .apv{background:#0b1118;border:1px solid var(--line);border-radius:10px;overflow:hidden;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
-.alud .apv img{width:100%;height:100%;object-fit:contain;display:block}
+.alud .apv{position:relative;background:#0b1118;border:1px solid var(--line);border-radius:10px;overflow:hidden;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
+.alud .apv::before{content:'';position:absolute;inset:-30px;background:var(--bg) center/cover;filter:blur(26px) brightness(.55) saturate(1.1)}
+.alud .apv img{position:relative;width:100%;height:100%;object-fit:contain;display:block}
 .alud .ath{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
 .alud .ath button{padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;width:68px;height:50px;background:#0b1118;cursor:pointer}
 .alud .ath button.on{border-color:var(--gold)}
 .alud .ath img{width:100%;height:100%;object-fit:cover;display:block}
+.alud h4+p{text-align:left;hyphens:manual;-webkit-hyphens:manual}
 .alud .a3d{position:relative;aspect-ratio:4/3;min-height:280px;background:radial-gradient(ellipse at 50% 40%,#16202b 0%,#0b1118 70%);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .alud .a3d canvas{width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
 .alud .a3m[hidden]{display:none}
@@ -1863,7 +1865,7 @@ var ALU=[
   text:'Лабораторный комплекс атомно-слоевого осаждения плёнок оксидов, сульфидов и нитридов металлов. Одна камера для термических процессов, вторая для плазменных. Набор реагентов и номенклатуру плёнок можно расширять.',
   rows:[['Подложка','Ø50–200 мм, одна за цикл, ручная загрузка'],['Покрытие','толщина до 150 нм, неоднородность не более 5 %'],['Нагрев','до 500 °С, два резистивных контура'],['Плазма','индуктивно связанная, 13,56 МГц, 500 Вт'],['Давление','5–500 Па, безмасляная откачка'],['Реагенты','3 контейнера прекурсоров, импульсы 0,1–20 с'],['Габариты','2000 × 1800 × 1600 мм, до 500 кг'],['Питание','380 В, 3 фазы, около 3,5 кВт']],
   films:'оксиды, сульфиды и нитриды металлов',apps:'исследования в области микроэлектроники',
-  ph:['kazan-lab-front','kazan-plasma-chamber','kazan-chambers-top','kazan-gas-panel','kazan-workshop-view','kazan-top-view','kazan-control-cabinet'],poster:'assets/img/ald/kazan-3d.jpg',alt:'Установка ALD для КазНЦ',
+  ph:['kazan-front','kazan-3q','kazan-side','kazan-plasma-chamber','kazan-chambers-top','kazan-gas-panel'],poster:'assets/img/ald/kazan-3d.jpg',alt:'Установка ALD для КазНЦ',
   glb:'assets/models/ald/kazan.glb',v3:{az:0.62,qt:{c:[0.10,0.32,-0.723],n:[0,0,1]},sub:'КазНЦ',scr:{c:[-0.7695,1.407,0.533],r:[0.7071,0,-0.7071],w:0.5,h:0.278}},
   grp:[['frame','Рама, панели и монитор'],['qtbox','Контроллер QT-BoX'],['chamber','Камеры'],['lift','Подъёмно-поворотное устройство'],['pump','Вакуумная система'],['gas','Газовая система']]}
 ];
@@ -1888,7 +1890,7 @@ function open(id){
   var hasP=u.ph.length>0,has3=!!u.glb;
   var h='<div class="adg"><div class="amed">';
   if(hasP&&has3)h+='<div class="seg" role="group" aria-label="Что показать"><button type="button" data-t="p" class="on">Фото</button><button type="button" data-t="3">3D-модель</button></div>';
-  if(hasP)h+='<div class="ap"><div class="apv"><img id="aMain" src="'+IMG+u.ph[0]+'.jpg" alt="'+esc(u.alt)+'"></div>'+(u.ph.length>1?'<div class="ath">'+u.ph.map(function(p,i){return '<button type="button" data-i="'+i+'" class="'+(i?'':'on')+'" aria-label="Фото '+(i+1)+'"><img loading="lazy" src="'+IMG+p+'.jpg" alt=""></button>';}).join('')+'</div>':'')+'</div>';
+  if(hasP)h+='<div class="ap"><div class="apv" style="--bg:url(\''+IMG+u.ph[0]+'.jpg\')"><img id="aMain" src="'+IMG+u.ph[0]+'.jpg" alt="'+esc(u.alt)+'"></div>'+(u.ph.length>1?'<div class="ath">'+u.ph.map(function(p,i){return '<button type="button" data-i="'+i+'" class="'+(i?'':'on')+'" aria-label="Фото '+(i+1)+'"><img loading="lazy" src="'+IMG+p+'.jpg" alt=""></button>';}).join('')+'</div>':'')+'</div>';
   if(has3)h+='<div class="a3p"'+(hasP?' hidden':'')+'><div class="a3d" id="a3d"><div class="a3m" id="a3m">Загрузка модели…</div></div><div class="a3t"><button type="button" class="btn ghost sm" id="a3ex" aria-pressed="false">Разнести на узлы</button><button type="button" class="btn ghost sm" id="a3gl" aria-pressed="false">Корпус прозрачный</button><button type="button" class="btn ghost sm" id="a3rs">Сбросить вид</button><button type="button" class="btn ghost sm" id="a3zi" aria-label="Приблизить">+</button><button type="button" class="btn ghost sm" id="a3zo" aria-label="Отдалить">−</button></div><div class="ach" id="a3ch" role="group" aria-label="Узлы установки"></div><p class="a3h">Вращайте модель мышью или пальцем. Приближайте кнопками «+» и «−», щипком или колесом мыши при нажатом Ctrl: масштаб идёт к точке под курсором. Сдвиг модели: правая кнопка мыши или два пальца. На телефоне страница прокручивается, если касаться вне модели. Нажмите на узел в списке, чтобы выделить его.</p></div>';
   h+='</div><div class="atx"><button type="button" class="btn ghost sm acl" id="aClose">Свернуть</button><h3>'+esc(u.name)+'</h3>'+lg(u)+'<span class="tag'+(u.tag==='промышленная'?' b':'')+'">'+u.tag+'</span>';
   h+='<p data-r="m" style="margin-top:8px">'+nb(u.m)+'</p>';
@@ -1905,7 +1907,7 @@ function open(id){
   det.setAttribute('role','region');det.setAttribute('aria-label','Установка '+u.name);
   $('aClose').onclick=close;
   var main=$('aMain');
-  Array.prototype.forEach.call(det.querySelectorAll('.ath button'),function(b){b.onclick=function(){main.src=IMG+u.ph[+b.getAttribute('data-i')]+'.jpg';Array.prototype.forEach.call(det.querySelectorAll('.ath button'),function(x){x.classList.toggle('on',x===b);});};});
+  Array.prototype.forEach.call(det.querySelectorAll('.ath button'),function(b){b.onclick=function(){var src=IMG+u.ph[+b.getAttribute('data-i')]+'.jpg';main.src=src;main.parentNode.style.setProperty('--bg',"url('"+src+"')");Array.prototype.forEach.call(det.querySelectorAll('.ath button'),function(x){x.classList.toggle('on',x===b);});};});
   function show3(){
     if(view||!has3)return;
     var host=$('a3d'),msg=$('a3m');
