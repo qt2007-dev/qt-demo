@@ -1567,24 +1567,27 @@ document.addEventListener('visibilitychange',run);
     <div class="gap"><h3>Ваши идеи</h3><p>Это мои предложения по документации. Нужно выбрать, что оставить, и добавить реальные кейсы.</p></div>
   </div>
 </div></section>
-</div><div class="csub" data-sub="compare"><div class="pagehead"><div class="wrap"><div class="eyebrow">QT-BOX</div><h1>Сравнение с аналогами</h1><p>Сопоставление по возможностям для промышленного интернета вещей.</p></div></div><section style="padding-top:0"><div class="wrap"><div class="need"><b>На уточнении у заказчика:</b> значения QT-BoX для облака, SCADA, предписывающего обслуживания и стоимости; сертификаты ОВЕН; значения QT-BoX по температуре, сертификатам и OPC UA (в таблице пока с пометкой «возможна доработка»).</div></div></section>
+</div><div class="csub" data-sub="compare"><div class="pagehead"><div class="wrap"><div class="eyebrow">QT-BOX</div><h1>Сравнение с аналогами</h1><p>Сопоставление по возможностям для промышленного интернета вещей.</p></div></div><section style="padding-top:0"><div class="wrap"><div class="need"><b>На уточнении у заказчика:</b> значения QT-BoX для облака, SCADA, предписывающего обслуживания и стоимости; сертификаты ОВЕН; цены и сроки поставки; значения QT-BoX по температуре, сертификатам и OPC UA (в таблице пока с пометкой «возможна доработка»).</div></div></section>
 <section style="padding-top:0"><div class="wrap">
   <h2>Сравнение с аналогами</h2><p class="sub">Сопоставление по возможностям для промышленного интернета вещей.</p>
   <div class="tw hl"><table><thead><tr><th></th><th style="color:var(--gold)">QT-BoX</th><th>ОВЕН ПЛК2xx</th><th>Revolution Pi</th><th>Opto 22 groov EPIC</th></tr></thead><tbody>
     <tr><th>Производитель</th><td>КвинтТех, Россия</td><td>ОВЕН, Россия</td><td>KUNBUS, Германия</td><td>Opto 22, США</td></tr>
-    <tr><th>Серия контроллеров</th><td>Узел NODE</td><td>ПЛК2xx</td><td>RevPi Connect</td><td>GRV-EPIC-PR1</td></tr>
+    <tr><th>Серия контроллеров</th><td>Узел NODE</td><td>ПЛК2xx</td><td>RevPi Connect 5</td><td>GRV-EPIC-PR1</td></tr>
     <tr><th>Серия модулей ввода и вывода</th><td>Модули расширения QT-BoX</td><td>Мх210</td><td>RevPi I/O (DIO, AIO, MIO)</td><td>groov I/O modules</td></tr>
-    <tr><th>Процессорный модуль</th><td>Cortex-A72 1,5 ГГц (ОЗУ 4–16 ГБ, ПЗУ 16–64 ГБ) или Cortex-A55 2,0 ГГц (ОЗУ 2–8 ГБ, ПЗУ 8–32 ГБ); Linux</td><td>4× Cortex-A55 1,8 ГГц</td><td>4× Cortex-A72 1,5 ГГц (RevPi Connect 4)</td><td>Встроенный Linux-контроллер, ОЗУ 2 ГБ (GRV-EPIC-PR1)</td></tr>
-    <tr><th>Полевая шина</th><td>CAN, Ethernet</td><td>Ethernet</td><td>Ethernet, RS-485, PiBridge</td><td>Собственная</td></tr>
+    <tr><th>Процессорный модуль</th><td>Cortex-A72 1,5 ГГц (ОЗУ 4–16 ГБ, ПЗУ 16–64 ГБ) или Cortex-A55 2,0 ГГц (ОЗУ 2–8 ГБ, ПЗУ 8–32 ГБ); Linux</td><td>4× Cortex-A55 1,8 ГГц</td><td>4× Cortex-A76 2,4 ГГц (RevPi Connect 5)</td><td>Встроенный Linux-контроллер, ОЗУ 2 ГБ (GRV-EPIC-PR1)</td></tr>
+    <tr><th>Полевая шина</th><td>CAN, Ethernet</td><td>Ethernet</td><td>Ethernet, RS-485, CAN FD, PiBridge</td><td>Собственная</td></tr>
     <tr><th>Отечественная элементная база</th><td>До 70 %, в отдельной линейке по запросу</td><td data-m="w">Нет</td><td data-m="w">Нет</td><td data-m="w">Нет</td></tr>
     <tr><th>MQTT</th><td>Да</td><td data-m="e">Да</td><td data-m="e">Да</td><td data-m="e">Да</td></tr>
-    <tr><th>MQTT Sparkplug</th><td>Да</td><td data-m="w">Нет</td><td>Не заявлено</td><td data-m="e">Да</td></tr>
+    <tr><th>MQTT Sparkplug</th><td>Да, штатно и бесплатно</td><td data-m="w">Не штатно (через библиотеки CODESYS)</td><td data-m="w">Нет</td><td data-m="e">Да, через платный Ignition</td></tr>
     <tr><th>Прогнозное обслуживание</th><td>Да, на узле</td><td data-m="w">Частично</td><td>Не заявлено</td><td data-m="e">Да, через Ignition</td></tr>
     <tr><th>Открытая SCADA</th><td>Да (FUXA, Node-RED)</td><td data-m="w">Частично</td><td data-m="e">Да (Node-RED)</td><td data-m="e">Да (Node-RED)</td></tr>
-    <tr><th>Рабочая температура</th><td>0…+40 °C. Возможна доработка</td><td data-m="b">−40…+55 °C</td><td data-m="b">−25…+55 °C</td><td data-m="b">−20…+70 °C</td></tr>
-    <tr><th>Сертификаты</th><td>Пока нет. Возможна доработка</td><td>Уточняется</td><td data-m="b">CE, UKCA</td><td data-m="b">UL/cUL (Class 1 Div. 2), CE, ATEX, UKCA</td></tr>
-    <tr><th>OPC UA</th><td>Пока нет. Возможна доработка</td><td data-m="b">Да (сервер)</td><td data-m="b">Да (сервер)</td><td data-m="b">Да (сервер)</td></tr>
-    <tr><th>Среда по МЭК 61131-3</th><td>OpenPLC на узле. Возможна доработка</td><td data-m="e">CODESYS V3.5</td><td data-m="e">CODESYS</td><td data-m="e">CODESYS</td></tr>
+    <tr><th>Рабочая температура</th><td>0…+40 °C. Возможна доработка</td><td data-m="b">−40…+55 °C</td><td data-m="b">−25…+60 °C</td><td data-m="b">−20…+70 °C</td></tr>
+    <tr><th>Сертификаты</th><td>Не опубликованы. Возможна доработка</td><td>Уточняется</td><td data-m="b">CE, UKCA</td><td data-m="b">UL/cUL (Class 1 Div. 2), CE, ATEX, UKCA</td></tr>
+    <tr><th>OPC UA</th><td>Нет в описании изделия. Возможна доработка</td><td data-m="b">Да (сервер)</td><td data-m="b">Да (сервер)</td><td data-m="b">Да (сервер)</td></tr>
+    <tr><th>Среда по МЭК 61131-3</th><td>OpenPLC на узле (открытая). Возможна доработка</td><td data-m="e">CODESYS V3.5</td><td data-m="e">CODESYS</td><td data-m="e">CODESYS, PAC Control</td></tr>
+    <tr><th>Лицензии на среду исполнения</th><td>Не нужны</td><td>Уточняется</td><td data-m="w">CODESYS по лицензии</td><td data-m="w">CODESYS и Ignition по лицензии</td></tr>
+    <tr><th>Предметные модули (DALI, учёт, СКУД)</th><td>Да, в одной системе</td><td data-m="w">Нет</td><td data-m="w">Нет</td><td data-m="w">Нет</td></tr>
+    <tr><th>Доработка под заказчика</th><td>Да, модули и прошивка</td><td>Нет данных</td><td>Да, по запросу KUNBUS</td><td>Нет данных</td></tr>
   </tbody></table></div><p class="mleg"><span class="mk e">так же</span><span class="mk w">хуже QT-BoX</span><span class="mk b">лучше QT-BoX</span></p>
 </div></section>
 </div><section style="padding-top:0"><div class="wrap"><div class="req"><div><h2>Запрос на контроллер</h2><p>Расскажите, что нужно автоматизировать, и мы подберём состав модулей.</p></div><div data-form="ctrl"></div></div></div></section>
