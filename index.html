@@ -52,10 +52,10 @@ nav a.on{color:var(--text);border-color:var(--gold)}
 .page{display:none}.page.on{display:block}
 section{padding:60px 0}
 section h2{font-size:clamp(25px,3vw,36px);font-weight:800;margin-bottom:12px}
-.sub{color:var(--mute);max-width:760px;margin:0 0 28px;font-size:16.5px}
+.sub{color:var(--mute);max-width:none;margin:0 0 28px;font-size:16.5px}
 .pagehead{padding:56px 0 20px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(15,22,29,.7),transparent)}
 .pagehead h1{font-size:clamp(30px,4vw,48px);font-weight:800;line-height:1.1;max-width:900px}
-.pagehead p{color:#c3cdd8;max-width:760px;margin-top:14px;font-size:17.5px}
+.pagehead p{color:#c3cdd8;max-width:none;margin-top:14px;font-size:17.5px}
 .pagehead .cta{margin-top:22px}
 .pricebar{display:flex;align-items:center;flex-wrap:wrap;gap:14px 28px;margin-top:24px;padding:18px 24px;max-width:760px;border:1px solid var(--gold);border-left-width:6px;border-radius:6px;background:rgba(242,189,58,.07)}.pricebar .pv{font:800 clamp(30px,4.4vw,46px)/1 var(--display);color:var(--gold);white-space:nowrap}.pricebar .pv small{font-size:.42em;font-weight:700;color:var(--text);margin-left:8px}.pricebar p{margin:0;flex:1 1 260px;max-width:none;font-size:15px;color:#c3cdd8}.pricebar p b{color:var(--text)}.pricebar .pn{flex:1 1 100%;padding-top:14px;border-top:1px solid rgba(242,189,58,.3);font-size:14px;color:var(--mute)}
 .card{background:rgba(15,22,29,.78);border:1px solid var(--line);border-radius:14px;padding:22px;backdrop-filter:blur(6px)}
@@ -101,7 +101,7 @@ table{border-collapse:collapse;width:100%;min-width:700px}
 th,td{padding:12px 15px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:14px}
 thead th{font-size:15px}
 /* body text justified to the column width; headings, labels, tables, forms and centred blocks stay as they are */
-.page p,.page li,.csub p,.csub li{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+.page p,.page li,.csub p,.csub li{text-align:justify;text-justify:inter-word;hyphens:manual;-webkit-hyphens:manual}
 .page :is(.eyebrow,.tag,.p,.mleg,.draftlab,.need,.gap) ,.page :is(.eyebrow,.tag,.p,.mleg) *,.page :is(table,pre,form,button,.csubnav,nav,.scada,.bxw,.cfg,.card,.case,.dcard,.mcard,.cr,.steps,details,.fund,.fxv,.nrd,.oplv,.hav,.aldw,.aihl,.facts,.pricebar,.uif,.alk) :is(p,li,div,span),.page li,.csub li,.page figcaption,.page [style*="center"] p,.page [style*="right"] p{text-align:left;hyphens:manual;-webkit-hyphens:manual}
 .nw{white-space:nowrap;hyphens:none}
 /* QT-BoX column highlight in the analogue comparison */
@@ -1706,12 +1706,13 @@ document.addEventListener('visibilitychange',run);
   <div class="g2">
     <div class="card"><h3>Технологическое оборудование</h3><ul><li>Полупроводниковое оборудование разных классов: имплантеры, установки сборки и корпусирования</li><li>Эпитаксиальные системы: A3B5 (аналоги установок Aixtron), LP/RPCVD SiGe</li><li>Литографическое оборудование, в том числе китайские литографы с электронным пучком 100 кВ, возможна организация демопоказа</li><li>Новое и восстановленное оборудование с сохранением гарантии</li><li>Прямая работа с поставщиками из Европы, США, Японии, КНР и ЮВА, подбор технически обоснованных альтернатив</li></ul></div>
     <div class="card"><h3>Измерительная и контрольная техника</h3><ul><li>Системы для PCM-тестов: микроскопы, профилометры, CD-SEM, SEM, FIB-SEM</li><li>Оборудование для функциональных измерений: анализаторы цепей, осциллографы, лазерные системы</li><li>Зондовые станции, в том числе для фотоники</li></ul></div>
-    <div class="card"><h3>Материалы для полупроводниковых производств</h3><ul><li>Пластины кремния, арсенида галлия, фосфида индия и другие</li><li>Выводные рамки</li><li>Фотошаблоны и заготовки под фотошаблоны</li></ul></div>
+    <div class="card"><h3>Материалы для полупроводниковых производств</h3><ul><li>Пластины кремния, арсенида галлия, фосфида индия и другие</li><li><a href="#micro" data-scroll="micro-frames">Выводные рамки</a></li><li>Фотошаблоны и заготовки под фотошаблоны</li></ul></div>
     <div class="card"><h3>Комплектующие для оборудования</h3><ul><li>Клапаны</li><li>Регуляторы расхода газа (РРГ)</li><li>Насосы и другие комплектующие</li></ul></div>
     <div class="card"><h3>Сопровождение линии целиком</h3><ul><li>Генеральный план производства</li><li>Технологическое задание (ТХЗ) и задание на проектирование (ЗнП)</li><li>Общий технологический маршрут (process flow model): движение пластин и лотов (wafer movement)</li><li>Помощь в формировании технических требований и RFQ, сопровождение FAT и SAT</li><li>Раздел «Технологические решения» для проектной документации</li><li>План размещения технологического и инженерного оборудования</li><li>Подбор оборудования, поставка, ввод в эксплуатацию, сопровождение запуска технологического процесса</li></ul></div>
     <div class="card"><h3>Разработка под заказ</h3><ul><li>Специализированные <a href="#micro" data-scroll="micro-ald">установки (например, ALD)</a> и <a href="#micro" data-scroll="micro-svc">вакуумные компоненты</a> под задачи заказчика</li><li><a href="#dev">Разработка РЭА</a>: полный цикл от проектирования до серийного производства</li><li>Собственная <a href="#ctrl">линейка ПЛК</a> для задач Индустрии 4.0 и промышленной автоматизации</li></ul></div>
   </div>
   <p class="sub" style="margin-top:16px">Поможем составить технические требования и RFQ, а если они уже есть, проработаем их и подготовим конкурентное предложение для участия в тендерных процедурах на общих основаниях. Обеспечиваем санкционную устойчивость поставок: работаем с производителями из КНР и ЮВА, данные конечного пользователя защищены.</p>
+  <div class="cta" style="margin-top:16px"><a class="btn" href="#micro-form" data-scroll="micro-form">Заполнить опросник</a></div>
 </div></section>
 <section id="micro-asm"><div class="wrap">
   <h2>Сборка, корпусирование и финальный контроль</h2>
@@ -1720,7 +1721,7 @@ document.addEventListener('visibilitychange',run);
     <div class="card"><h3>Автоматизация финального контроля и упаковки</h3><ul><li>Линия для дискретных приборов после герметизации и разделения: изделия загружаются россыпью, без ручной перекладки</li><li>Электрические измерения, лазерная маркировка, оптический 2D/3D-контроль, сортировка, упаковка в ленту</li><li>Связь с предприятием по SECS/GEM, подключение к MES</li></ul></div>
     <div class="card"><h3>Оборудование для сборки и корпусирования</h3><ul><li>Высокоскоростные установщики кристаллов на эвтектику, серебряную пасту и мягкий припой</li><li>Линия Clip-сборки: замена разварки алюминиевой и медной проволокой</li><li>Тестовые обработчики и сортировщики для разных корпусов, от SOT и DFN до TO, IGBT и IPM</li></ul></div>
     <div class="card"><h3>Зондовые станции для входного контроля пластин</h3><ul><li>Автоматические станции для пластин 4–8 дюймов</li><li>Высоковольтные и сильноточные измерения, многобинная классификация, картирование параметров</li><li>Станция 200 мм для исследований и контроля</li></ul></div>
-    <div class="card"><h3>Выводные рамки и материалы сборки</h3><ul><li>Свинцовые и бессвинцовые рамки под корпуса TO, DFN, SOT, SOP и другие</li><li>Медные рамки без покрытия и с покрытием Ni-Au или Ni-Pd-Au</li><li>Оснастка и оборудование для обработки выводных рамок</li></ul></div>
+    <div class="card" id="micro-frames"><h3>Выводные рамки и материалы сборки</h3><ul><li>Свинцовые и бессвинцовые рамки под корпуса TO, DFN, SOT, SOP и другие</li><li>Медные рамки без покрытия и с покрытием Ni-Au или Ni-Pd-Au</li><li>Оснастка и оборудование для обработки выводных рамок</li></ul></div>
   </div>
   <div class="cta" style="margin-top:16px"><a class="btn" href="#micro-form" data-scroll="micro-form">Запросить спецификации</a></div>
 </div></section>
