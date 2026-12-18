@@ -5,6 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Сайт КвинтТех</title>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png"><link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png"><link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/vendor/fonts/Manrope-var.woff" as="font" type="font/woff" crossorigin>
 <style>@font-face{font-family:Manrope;src:url(assets/vendor/fonts/Manrope-var.woff) format("woff");font-weight:200 800;font-style:normal;font-display:swap}@font-face{font-family:"JetBrains Mono";src:url(assets/vendor/fonts/JetBrainsMono-var.woff) format("woff");font-weight:100 800;font-style:normal;font-display:swap}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,6 +16,22 @@ function eff(){return t==='light'||(t==='auto'&&mq&&mq.matches)?'light':'dark'}
 function apply(){var d=document.documentElement;d.dataset.theme=t;d.dataset.eff=eff();var b=document.getElementById('thBtn');if(b){var L={auto:'Авто',light:'Светлая',dark:'Тёмная'};b.innerHTML={auto:'<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 2a7 7 0 0 1 0 14z" fill="currentColor"/></svg>',light:'<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="3.6" fill="currentColor"/><path d="M9 1.5v2M9 14.5v2M1.5 9h2M14.5 9h2M3.7 3.7l1.4 1.4M12.9 12.9l1.4 1.4M3.7 14.3l1.4-1.4M12.9 5.1l1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>',dark:'<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M14 11.6A6.2 6.2 0 0 1 6.4 4a6.2 6.2 0 1 0 7.6 7.6z" fill="currentColor"/></svg>'}[t];b.title='Тема: '+L[t];b.setAttribute('aria-label','Тема оформления: '+L[t]+'. Нажмите, чтобы переключить')}}
 window.qtTheme={cycle:function(){t=t==='auto'?'light':t==='light'?'dark':'auto';try{localStorage.setItem('qtTheme',t)}catch(e){}apply()},apply:apply,get:function(){return t}};
 if(mq&&mq.addEventListener)mq.addEventListener('change',apply);apply()})();</script>
+<script>/* QTA: one switch for every animation (3D, canvases, background video). Saved choice: qtAnim=on|off; without it, off for reduced motion and for software WebGL */
+(function(){var on=true,saved=null,until=0,subs=[],auto=false;
+try{saved=localStorage.getItem('qtAnim')}catch(e){}
+if(saved==='off')on=false;else if(saved!=='on'&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){on=false;auto=true}
+function now(){return performance.now()}
+function wake(ms){until=now()+(ms||1800)}
+['pointerdown','wheel','keydown','touchstart','click'].forEach(function(n){addEventListener(n,function(){wake()},{passive:true,capture:true})});
+addEventListener('pointermove',function(e){if(e.buttons)wake(900)},{passive:true,capture:true});
+function paint(){var d=document.documentElement;d.dataset.anim=on?'on':'off';[].forEach.call(document.querySelectorAll('[data-anim-btn]'),function(b){var t=on?'Остановить анимацию':'Запустить анимацию';b.setAttribute('aria-pressed',on?'false':'true');b.title=t;b.setAttribute('aria-label',t);var l=b.querySelector('.al');if(l)l.textContent=t;b.classList.toggle('off',!on)})}
+function set(v,keep){if(on===v)return;on=v;auto=!keep;if(keep){try{localStorage.setItem('qtAnim',v?'on':'off')}catch(e){}}wake();paint();subs.forEach(function(f){try{f(on)}catch(e){}})}
+window.QTA={get on(){return on},gate:function(){return on||now()<until},idle:function(){return now()>=until},wake:wake,sub:function(f){subs.push(f)},toggle:function(){set(!on,true)},
+/* software WebGL (no hardware acceleration): stop animation unless the person chose otherwise */
+software:function(gl){try{var e=gl.getExtension('WEBGL_debug_renderer_info'),r=e?String(gl.getParameter(e.UNMASKED_RENDERER_WEBGL)):'';if(/swiftshader|llvmpipe|softpipe|software|basic render/i.test(r)){if(saved!=='on')set(false,false);return true}}catch(x){}return false},
+paint:paint};
+document.addEventListener('DOMContentLoaded',function(){paint();[].forEach.call(document.querySelectorAll('[data-anim-btn]'),function(b){b.addEventListener('click',function(){QTA.toggle()})})});
+paint()})();</script>
 <style>
 /* Идея: тёмная «лаборатория» на фирменной подложке; видео в шапке главной, 3D-контроллер вращается рядом с заголовком */
 :root{
@@ -76,7 +93,7 @@ section h2{font-size:clamp(25px,3vw,36px);font-weight:800;margin-bottom:12px}
 .hero3d{position:relative;height:560px;margin:-20px 0}
 .hero3d canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
 .vctl{position:absolute;right:24px;bottom:12px;z-index:2}
-.vctl button{background:rgba(15,22,29,.8);border:1px solid var(--line);color:var(--mute);border-radius:999px;padding:5px 12px;font:600 12px var(--display);cursor:pointer}
+.vctl .al{position:static;width:auto;height:auto;clip:auto}.vctl button{background:rgba(15,22,29,.8);border:1px solid var(--line);color:var(--mute);border-radius:999px;padding:5px 12px;font:600 12px var(--display);cursor:pointer}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .facts{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:34px;font-family:var(--mono);font-size:12px;color:var(--mute)}
 .facts b{display:block;font:800 20px var(--display);color:var(--text)}
@@ -372,6 +389,8 @@ html[data-eff=light] .btn{background:#f2bd3a;color:#0a0c10}
 html[data-eff=light] .btn.ghost{background:transparent;color:var(--text);border-color:#9aa8b6}
 .thbtn{font:inherit;font-size:13px;border:1px solid var(--line);background:transparent;color:var(--text);border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap}
 .thbtn:hover{border-color:var(--gold)}
+.animb svg{width:16px;height:16px;fill:currentColor;display:block}.animb .al{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.animb .ic-play{display:none}.animb.off .ic-play{display:block}.animb.off .ic-pause{display:none}.animb.off{border-color:var(--gold)}
+html[data-anim=off] *,html[data-anim=off] *::before,html[data-anim=off] *::after{animation-play-state:paused!important}
 
 html[data-eff=light] :is(.hero,.fxv,.nrd,.oplv,#sbrView,.hav,.scada,.aldw,.hero3d){--ink:#07090c;--panel:#0f161d;--line:#1f2933;--text:#e9edf2;--mute:#9aa6b4;--gold:#f2bd3a;--blue:#2aa5e0;color:var(--text)}
 html[data-eff=light] .seg button{color:var(--text)}html[data-eff=light] .seg button.on{color:#0a0c10}
@@ -395,6 +414,8 @@ html[data-eff=light] .bxw{background:#e9eef5;border:1px solid var(--line)}html[d
 html[data-eff=light] .seg button.on,html[data-eff=light] .csubnav a.on{background:#f2bd3a;border-color:#f2bd3a}
 
 .seg .thbtn{width:auto;height:auto;border:0;border-radius:999px;padding:7px 10px;margin-left:2px;display:inline-flex;align-items:center}
+@media (max-width:620px){.seg.tools{padding:3px}.seg.tools .thbtn{padding:7px 7px;margin-left:0}.hd{column-gap:8px}}
+@media (max-width:400px){.hd .seg button{padding:6px 8px}.seg.tools .thbtn{padding:7px 6px}.hd{column-gap:6px}.logo .mark{width:46px}}
 
 dialog#prDlg{border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--text);padding:22px;max-width:460px;width:calc(100% - 32px)}
 dialog#prDlg::backdrop{background:rgba(0,0,0,.55)}
@@ -591,7 +612,7 @@ html[data-eff=light] .alud .a3t button[aria-pressed=true]{color:#0a0c10}
   <nav aria-label="Разделы" id="nav">
     <a href="#dev" data-p="dev">Разработка электроники</a><a href="#ctrl" data-p="ctrl">Контроллер QT-BoX</a><a href="#prizma" data-p="prizma">Призма</a><a href="#micro" data-p="micro">Микроэлектроника</a><a href="#rnd" data-p="rnd">НИОКР</a><a href="#about" data-p="about">О компании</a><a href="#req" data-p="req" style="color:var(--gold);font-weight:700">Запрос</a>
   </nav>
-  <div class="seg" role="group" aria-label="Режим"><button id="rEng" class="on">Я инженер</button><button id="rMgr">Я руководитель</button></div><div class="seg tools" role="group" aria-label="Оформление"><button id="thBtn" class="thbtn" type="button" aria-label="Тема оформления"></button></div>
+  <div class="seg" role="group" aria-label="Режим"><button id="rEng" class="on">Я инженер</button><button id="rMgr">Я руководитель</button></div><div class="seg tools" role="group" aria-label="Оформление"><button id="thBtn" class="thbtn" type="button" aria-label="Тема оформления"></button><button class="thbtn animb" type="button" data-anim-btn title="Остановить анимацию" aria-label="Остановить анимацию"><svg class="ic-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.4" height="12" rx="1"/><rect x="9.6" y="2" width="3.4" height="12" rx="1"/></svg><svg class="ic-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.2v11.6a.8.8 0 0 0 1.2.7l9-5.8a.8.8 0 0 0 0-1.4l-9-5.8A.8.8 0 0 0 4 2.2z"/></svg><span class="al">Остановить анимацию</span></button></div>
 </div></header>
 
 <div id="legend" class="legend"><div class="wrap"><span><span class="sw"></span> Жёлтые пунктирные блоки показывают, чего в прототипе пока не хватает и что нужно от вас. На боевом сайте их не будет.</span><button id="lgx" type="button" aria-label="Закрыть подсказку">Скрыть</button></div></div>
@@ -609,7 +630,7 @@ html[data-eff=light] .alud .a3t button[aria-pressed=true]{color:#0a0c10}
       <div class="facts"><div data-r="m"><b>от 2 млн ₽ в месяц</b>разработка электроники</div><div data-r="m"><b>с 2007 года</b>инженерный центр в Зеленограде</div><div data-r="m"><b>4 направления</b>один исполнитель на весь цикл</div><div data-r="e"><b>MQTT Sparkplug B</b>данные и команды модулей</div><div data-r="e"><b>до 16 модулей</b>на одной DIN-рейке</div><div data-r="e"><b>FUXA, Node-RED, OpenPLC</b>открытые системы</div></div>
     </div>
     <div class="hero3d" id="heroHost"><canvas id="heroCv" aria-label="Контроллер QT-BoX, 3D-модель вращается"></canvas><div class="ld" id="heroLd">Загрузка 3D-модели…</div>
-      <div class="vctl"><button id="vidBtn" type="button">Остановить фон</button></div></div>
+      <div class="vctl"><button id="vidBtn" type="button" data-anim-btn><span class="al">Остановить анимацию</span></button></div></div>
   </div>
 </div>
 <section style="padding-bottom:0"><div class="wrap"><div class="mswrap"><span class="msl">Режим просмотра сайта:</span><div class="seg" role="group" aria-label="Режим просмотра"><button type="button" class="on" data-rs="e">Я инженер</button><button type="button" data-rs="m">Я руководитель</button></div></div><p class="sub" style="margin:10px 0 14px">Переключатель меняет подачу на всём сайте: протоколы и характеристики или сроки, права и модели сотрудничества.</p><div class="g2 mcards">
@@ -867,7 +888,7 @@ html[data-eff=light] .alud .a3t button[aria-pressed=true]{color:#0a0c10}
       <tr><th>FUXA</th><td>Веб-SCADA: мнемосхемы, тренды, тревоги в браузере. Данные берёт из MQTT.</td><td>MIT</td><td>Ограничений почти нет: можно поставлять в составе изделия, в том числе в закрытом решении. Нужно сохранить текст лицензии и указание авторов, гарантий автор не даёт. Встраиваем как отдельное приложение (Docker или Node.js) на модуль NODE или на сервер заказчика. К контроллеру подключается по MQTT.</td></tr>
       <tr><th>Node-RED</th><td>Потоки обработки данных и интеграции с внешними сервисами.</td><td>Apache 2.0</td><td>Поставлять можно, в том числе коммерчески. Сохраняем лицензию и уведомления об авторстве, свои изменения в коде самого Node-RED отмечаем. Встраиваем отдельным процессом на NODE. Наши потоки остаются нашими. Узлы из каталога имеют свои лицензии, проверяем каждый.</td></tr>
       <tr><th>OpenPLC</th><td>Логика по МЭК 61131-3, исполняется на узле.</td><td>GPL v3 (среда исполнения)</td><td>Копилефт (GPL v3): при поставке изделия с OpenPLC передаём заказчику исходный код среды исполнения вместе с нашими правками. Закрытый код внутрь этого процесса добавлять нельзя. Встраиваем отдельным процессом, общаемся по Modbus или MQTT, закрытые части держим снаружи. У редактора лицензия другая (GPL v2, часть кода GPL v3 и LGPL). Условия для сгенерированного кода проверит юрист.</td></tr>
-      <tr><th>Jupyter</th><td>Аналитика и обучение моделей на данных контроллера.</td><td>BSD 3-Clause</td><td>Ограничений мало: сохраняем уведомление об авторстве, имя проекта в рекламе без разрешения не используем. Встраиваем как сервис на сервере или на NODE. Ноутбуки и модели заказчика остаются его собственностью. Библиотеки машинного обучения внутри имеют свои лицензии, проверяем отдельно.</td></tr>
+      <tr><th>Jupyter</th><td>Написание скриптов и их проверка на данных контроллера.</td><td>BSD 3-Clause</td><td>Ограничений мало: сохраняем уведомление об авторстве, имя проекта в рекламе без разрешения не используем. Встраиваем как сервис на сервере или на NODE. Ноутбуки и скрипты заказчика остаются его собственностью. Библиотеки внутри имеют свои лицензии, проверяем отдельно.</td></tr>
       <tr><th>Home Assistant</th><td>Умный дом, интеграция через MQTT.</td><td>Apache 2.0</td><td>Как у Node-RED: можно поставлять, сохраняя лицензию и авторство. Встраиваем отдельным приложением (Docker или собственная ОС проекта), обмен идёт через MQTT. Интеграции и дополнения из сторонних каталогов имеют свои лицензии.</td></tr>
       <tr><th>MasterSCADA</th><td>Отечественная SCADA, подключение по MQTT.</td><td>Коммерческая, лицензия у разработчика</td><td>Встроить в наше изделие нельзя. Лицензию на неё заказчик покупает у разработчика, цена обычно зависит от числа тегов и рабочих мест. Мы поддерживаем только обмен данными по MQTT.</td></tr>
       <tr><th>Linux на модуле NODE</th><td>Операционная система узла.</td><td>GPL v2 и другие, зависит от пакета</td><td>Ядро под GPL v2: при поставке образа отдаём исходники ядра и GPL-пакетов с нашими правками и перечень пакетов с их лицензиями. Образ собираем сами (Yocto или Buildroot). Свой прикладной код запускаем отдельными процессами, лицензия у него может быть любой. Статическую линковку с GPL-библиотеками не используем.</td></tr>
@@ -2140,19 +2161,18 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 [].forEach.call(document.querySelectorAll('[data-rs]'),function(b){b.onclick=function(){setRole(b.dataset.rs)}});
 $('rEng').onclick=function(){setRole('e')};$('rMgr').onclick=function(){setRole('m')};
 $('lgx').onclick=function(){$('legend').hidden=true};
-/* видео: играет всегда, пока человек сам не остановит */
-var bgv=$('bgv'),vb=$('vidBtn');
-function bgLbl(){vb.textContent=bgv.paused?'Запустить фон':'Остановить фон'}
-function playBg(){bgv.muted=true;var p=bgv.play();if(p&&p.catch)p.catch(bgLbl)}
-function tryBg(){if(bgv.paused&&!bgv.dataset.off)playBg()}
-['play','playing','pause'].forEach(function(e){bgv.addEventListener(e,bgLbl)});
-['loadeddata','canplay'].forEach(function(e){bgv.addEventListener(e,tryBg)});
-addEventListener('pageshow',tryBg);
-playBg();
-/* If the browser blocks autoplay, start on the first user gesture anywhere except the video button itself */
-function bgKick(e){if(!bgv.paused){['pointerdown','touchend','keydown','click'].forEach(function(n){document.removeEventListener(n,bgKick,true)});return}if(vb.contains(e.target))return;tryBg()}
+/* видео: играет, пока включена анимация и фон на экране */
+var bgv=$('bgv'),bgVis=true;
+function playBg(){if(!QTA.on||!bgVis||document.hidden)return;bgv.muted=true;var p=bgv.play();if(p&&p.catch)p.catch(function(){})}
+function syncBg(){if(QTA.on&&bgVis&&!document.hidden){if(bgv.paused)playBg()}else if(!bgv.paused)bgv.pause()}
+QTA.sub(syncBg);document.addEventListener('visibilitychange',syncBg);
+['loadeddata','canplay'].forEach(function(e){bgv.addEventListener(e,syncBg)});
+addEventListener('pageshow',syncBg);
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){bgVis=e[0].isIntersecting;syncBg()}).observe(bgv);
+syncBg();
+/* if the browser blocks autoplay, start on the first user gesture anywhere */
+function bgKick(){if(!bgv.paused){['pointerdown','touchend','keydown','click'].forEach(function(n){document.removeEventListener(n,bgKick,true)});return}syncBg()}
 ['pointerdown','touchend','keydown','click'].forEach(function(n){document.addEventListener(n,bgKick,true)});
-vb.onclick=function(){if(bgv.paused){bgv.dataset.off='';playBg()}else{bgv.dataset.off='1';bgv.pause()}};
 /* конфигуратор */
 (function(){
   var RULES={maxExt:16};
@@ -2412,7 +2432,7 @@ function makeRail(len,z0){
 async function viewer(canvas,host,o){
   const V={insts:[],glass:o.glass!==false,exK:0,exT:0};V.explode=on=>{V.exT=on?1:0;};
   const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
-  renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.toneMapping=THREE.ACESFilmicToneMapping;
+  const SW=QTA.software(renderer.getContext());renderer.setPixelRatio(SW?1:Math.min(devicePixelRatio,1.5));renderer.toneMapping=THREE.ACESFilmicToneMapping;
   const scene=new THREE.Scene();
   scene.environment=new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(),0.04).texture;
   const key=new THREE.DirectionalLight(0xffffff,1.6);key.position.set(1,2,1.5);scene.add(key);
@@ -2439,9 +2459,10 @@ async function viewer(canvas,host,o){
   };
   V.build(o.keys||ORDER);resize();
   const P=new THREE.Matrix4(),Pi=new THREE.Matrix4(),R=new THREE.Matrix4(),T=new THREE.Matrix4();
-  let vis=true;new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(host);
-  (function tick(){
-    requestAnimationFrame(tick);if(!vis)return;
+  let vis=true,tPrev=0;new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)QTA.wake(600)}).observe(host);
+  QTA.sub(()=>QTA.wake(600));
+  (function tick(tn){
+    requestAnimationFrame(tick);if(!vis||document.hidden||!QTA.gate())return;if(QTA.idle()&&tn-tPrev<33)return;const dt=Math.min((tn-tPrev)/1000||0.016,0.1);tPrev=tn;
     const dk=V.exT-V.exK;if(Math.abs(dk)>0.0005){V.exK+=dk*0.07;place();}else V.exK=V.exT;
     const e=V.exK;
     V.insts.forEach((i,idx)=>{
@@ -2453,7 +2474,7 @@ async function viewer(canvas,host,o){
       i.stk.position.set(i.stkOff.x*e,i.stkOff.y*e,0);
       i.g.position.z=i.z0+idx*0.02*e;i.sl+=((i.sel?1:0)-i.sl)*0.12;i.g.position.y=i.y0+0.024*i.sl;
     });
-    ctl.update();renderer.render(scene,cam);
+    ctl.update(QTA.on?dt:0);renderer.render(scene,cam);
   })();
   if(o.click){
     const ray=new THREE.Raycaster(),v=new THREE.Vector2();let dn=null;
@@ -2653,8 +2674,8 @@ function draw(){
   if(p.t==='A'||p.t==='B'){cx.strokeStyle='rgba(255,255,255,.35)';cx.lineWidth=1;cx.beginPath();cx.arc(p.x,p.y,r+1.6,0,6.2832);cx.stroke()}}
  cx.globalAlpha=1}
 function frame(t){
- requestAnimationFrame(frame);if(!vis)return;
- var dt=Math.min((t-last)/1000||0,.05);last=t;if(run)tick(dt*speed);draw()}
+ requestAnimationFrame(frame);if(!vis||document.hidden||!QTA.gate())return;
+ var dt=Math.min((t-last)/1000||0,.05);last=t;if(run&&QTA.on)tick(dt*speed);draw()}
 reset();
 if(false){run=false;$(P+'Play').textContent='Пуск';$(P+'Play').classList.remove('on')}
 if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis&&fitW!==innerWidth){fitW=innerWidth;fitCap()}}).observe(cv);else vis=true;setInterval(function(){if(!vis&&cv.offsetParent!==null){var r=cv.getBoundingClientRect();vis=r.bottom>0&&r.top<innerHeight}},500);
@@ -2996,7 +3017,7 @@ function qtBuild(gl,o){
 function AluViewer(host){
   const canvas=document.createElement('canvas');host.appendChild(canvas);
   const R=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
-  R.setPixelRatio(Math.min(devicePixelRatio,2));R.toneMapping=THREE.ACESFilmicToneMapping;
+  R.setPixelRatio(QTA.software(R.getContext())?1:Math.min(devicePixelRatio,1.5));R.toneMapping=THREE.ACESFilmicToneMapping;
   const sc=new THREE.Scene();
   const pm=new THREE.PMREMGenerator(R);sc.environment=pm.fromScene(new RoomEnvironment(),0.04).texture;
   const dl=new THREE.DirectionalLight(0xffffff,2.6);dl.position.set(1,2,1.5);sc.add(dl);sc.add(new THREE.HemisphereLight(0xdfe8f2,0x2a3340,1.1));
@@ -3035,9 +3056,9 @@ function AluViewer(host){
   }
   function resize(){const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;R.setSize(w,h,false);aspect=w/h;cam.aspect=aspect;cam.updateProjectionMatrix();place(true);}
   const ro=new ResizeObserver(resize);ro.observe(host);
-  const io=new IntersectionObserver(e=>{vis=e[0].isIntersecting;});io.observe(host);
-  function tick(){
-    if(!alive)return;raf=requestAnimationFrame(tick);if(!vis||document.hidden)return;
+  let tPrev=0;const io=new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)QTA.wake(600)});io.observe(host);QTA.sub(()=>QTA.wake(600));
+  function tick(tn){
+    if(!alive)return;raf=requestAnimationFrame(tick);if(!vis||document.hidden||!QTA.gate())return;if(QTA.idle()&&tn-tPrev<33)return;tPrev=tn;
     const de=exT-ex;if(Math.abs(de)>0.0008){ex+=de*0.09;place(true);}else ex=exT;
     gh+=(ghT-gh)*0.12;
     for(const k in G){
