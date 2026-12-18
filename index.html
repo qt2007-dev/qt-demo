@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Сайт КвинтТех</title>
-<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png"><link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png"><link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png"><link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png"><link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/vendor/fonts/Manrope-var.woff" as="font" type="font/woff" crossorigin>
 <style>@font-face{font-family:Manrope;src:url(assets/vendor/fonts/Manrope-var.woff) format("woff");font-weight:200 800;font-style:normal;font-display:swap}@font-face{font-family:"JetBrains Mono";src:url(assets/vendor/fonts/JetBrainsMono-var.woff) format("woff");font-weight:100 800;font-style:normal;font-display:swap}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2152,7 +2152,7 @@ function roleAnchor(){var W=innerWidth,H=innerHeight;
   return null}
 function setRole(r){if(document.body.dataset.role===r)return;var an=roleAnchor(),mx=$('more-ex'),inx=false;
   if(mx&&mx.open){var q=mx.getBoundingClientRect();inx=q.top<0&&q.bottom>innerHeight*0.3}
-  document.body.dataset.role=r;if(mx&&!mx.dataset.u)mx.open=(r==='e');
+  document.body.dataset.role=r;
   if(inx&&!mx.open&&!an){mx.scrollIntoView({block:'center',behavior:'instant'})}
   if(an&&an.el.isConnected){var d=an.el.getBoundingClientRect().top-an.top;if(d)scrollBy({top:d,behavior:'instant'})}
 $('rEng').classList.toggle('on',r==='e');$('rMgr').classList.toggle('on',r==='m');[].forEach.call(document.querySelectorAll('[data-rs]'),function(b){b.classList.toggle('on',b.dataset.rs===r)})}
