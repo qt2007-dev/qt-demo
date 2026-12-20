@@ -596,7 +596,8 @@ html[data-eff=light] .prz-chart .pt rect{fill:#c58a00}html[data-eff=light] .prz-
 .alud .atb th{font-weight:500;color:var(--mute);width:42%}
 .alud .amk{margin-top:16px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:13.5px;color:#cdd6e0;background:rgba(255,255,255,.03)}
 .alud .amk b{color:var(--text)}
-.alud .acl{float:right}.alog{display:block;height:28px;width:auto;max-width:100%;aspect-ratio:var(--ar);background:var(--text);opacity:.82;-webkit-mask:var(--u) left center/contain no-repeat;mask:var(--u) left center/contain no-repeat;margin:2px 0 8px}.alud .alog{height:34px;max-width:240px}
+.alud .acl{float:right}.mdrow{display:flex;align-items:center;gap:22px;margin:0 0 18px;padding:16px 20px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}.mdrow p{margin:0;max-width:none;text-align:left;font-size:14.5px}.alog.md{height:76px;margin:0;flex:none}.alud .amk .alog.md{height:60px;margin:0 0 12px}@media (max-width:620px){.mdrow{flex-direction:column;align-items:flex-start;gap:12px}.alog.md{height:56px}}
+.alog{display:block;height:28px;width:auto;max-width:100%;aspect-ratio:var(--ar);background:var(--text);opacity:.82;-webkit-mask:var(--u) left center/contain no-repeat;mask:var(--u) left center/contain no-repeat;margin:2px 0 8px}.alud .alog{height:34px;max-width:240px}
 @media (max-width:860px){.alud .adg{grid-template-columns:1fr}.alu{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:420px){.alu{grid-template-columns:1fr}.alud{padding:14px}.alud .a3d{min-height:240px}}
 html[data-eff=light] .alc,html[data-eff=light] .alud{background:rgba(255,255,255,.92)}
@@ -1792,11 +1793,11 @@ document.addEventListener('visibilitychange',run);
     </div>
     
   </div></div>
+  <div class="mdrow"><span class="alog md" role="img" aria-label="ООО «Микродатчик»" style="--ar:884/480;--u:url(assets/img/partners/microdatchik.png)"></span><p>Установки изготавливает партнёр КвинтТех, ООО «Микродатчик». КвинтТех отвечает за автоматизацию и интеграцию, разработку процессов, совместное проектирование, наладку и тестирование.</p></div>
   <div class="alu" id="alu" role="list"></div>
   <div class="alud" id="alud" hidden></div>
   <div class="dlrow"><a href="https://qtsolar.com/wp-content/uploads/2025/05/ald-quinttech-portfolio.pdf" target="_blank" rel="noopener">Примеры разработанных установок (PDF)</a><a href="https://www.dropbox.com/s/csphao2wfj9m3mq/ALD-01-2018.pdf?dl=0" target="_blank" rel="noopener">Брошюра «Оборудование ALD» (PDF)</a></div>
-  <div class="need"><b>Нужно от вас:</b> логотип ООО «Микродатчик» (SVG); текст про роль партнёра подтверждает заказчик.</div>
-  <div class="gap" style="margin-top:16px"><h3>Эмулятор установки ALD</h3><p>Анимация цикла осаждения уже показана на примере экрана SCADA. Собственный эмулятор установки добавим позже.</p></div>
+    <div class="gap" style="margin-top:16px"><h3>Эмулятор установки ALD</h3><p>Анимация цикла осаждения уже показана на примере экрана SCADA. Собственный эмулятор установки добавим позже.</p></div>
 </div></section>
 <section style="padding-top:0"><div class="wrap">
   <h2>Связь установки с заводской системой</h2>
@@ -1945,7 +1946,7 @@ var ALU=[
   glb:'assets/models/ald/kazan.glb',v3:{az:0.62,qt:{c:[0.10,0.32,-0.723],n:[0,0,1]},sub:'КазНЦ',scr:{c:[-0.7695,1.407,0.533],r:[0.7071,0,-0.7071],w:0.5,h:0.278}},
   grp:[['frame','Рама, панели и монитор'],['qtbox','Контроллер QT-BoX'],['chamber','Камеры'],['lift','Подъёмно-поворотное устройство'],['pump','Вакуумная система'],['gas','Газовая система']]}
 ];
-var ALU_MAKER='<b>Изготовитель:</b> ООО «Микродатчик», партнёр КвинтТех. <b>КвинтТех:</b> автоматизация и интеграция, разработка технологических процессов, совместное проектирование, наладка и тестирование.';
+var ALU_MAKER='<span class="alog md" role="img" aria-label="ООО «Микродатчик»" style="--ar:884/480;--u:url(assets/img/partners/microdatchik.png)"></span><b>Изготовитель:</b> ООО «Микродатчик», партнёр КвинтТех. <b>КвинтТех:</b> автоматизация и интеграция, разработка технологических процессов, совместное проектирование, наладка и тестирование.';
 
 (function(){
 var NB=' ';
