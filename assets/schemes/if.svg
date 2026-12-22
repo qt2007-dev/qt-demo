@@ -86,5 +86,5 @@
 <path d="M685 568H775" stroke="#f2bd3a" stroke-width="3"/><path d="M775 561L787 568L775 575Z" fill="#f2bd3a"/>
 <text x="801" y="562" fill="#f2bd3a" font-size="12" font-weight="700">Шина модулей</text><text x="801" y="578" fill="#9aa6b4" font-size="12">Ethernet 10BASE-T1S, CAN, питание</text>
 <circle cx="40" cy="648" r="5" fill="#2aa5e0"/><text x="52" y="652" fill="#9aa6b4" font-size="12">сигнал</text><circle cx="116" cy="648" r="5" fill="#ff6b6b"/><text x="128" y="652" fill="#9aa6b4" font-size="12">+24 В</text><circle cx="190" cy="648" r="5" fill="#8fa0b2"/><text x="202" y="652" fill="#9aa6b4" font-size="12">общий провод, PWR COM</text>
-<text x="1060" y="652" text-anchor="end" fill="#9aa6b4" font-size="12">Все интерфейсы с гальванической развязкой 5000 В. У RS-485 терминатор 120 Ом включается программно.</text>
+<text x="1060" y="652" text-anchor="end" fill="#9aa6b4" font-size="12">Все интерфейсы с гальванической развязкой 4000 В. У RS-485 терминатор 120 Ом включается программно.</text>
 <text x="40" y="684" fill="#9aa6b4" font-size="12">Контакты стороны Б внутри каждого разъёма идут в обратном порядке, как в паспорте модуля.</text></svg>
