@@ -1621,20 +1621,20 @@ document.addEventListener('visibilitychange',run);
     <tr><th>Связь между модулями</th><td>CAN FD, Ethernet 10BASE-T1S</td><td>Ethernet (Modbus TCP)</td><td>PiBridge</td><td>Собственная шина шасси</td><td>Боковой разъём (WBIO); модули WB-M по RS-485</td></tr>
     <tr><th>Отечественная элементная база</th><td>До 70 %, в отдельной линейке по запросу</td><td data-m="w">Нет</td><td data-m="w">Нет</td><td data-m="w">Нет</td><td>Не заявлено</td></tr>
     <tr><th>MQTT</th><td>Да</td><td data-m="e">Да</td><td data-m="e">Да</td><td data-m="e">Да</td><td data-m="e">Да</td></tr>
-    <tr><th>MQTT Sparkplug</th><td>Да, штатно и бесплатно</td><td data-m="w">Не штатно (через библиотеки CODESYS)</td><td data-m="w">Нет</td><td data-m="e">Да, через платный Ignition</td><td>Не заявлено</td></tr>
-    <tr><th>Буфер Sparkplug при потере связи (store-and-forward)</th><td>В разработке</td><td>Нет данных</td><td>Нет данных</td><td>Нет данных</td><td>Нет данных</td></tr>
+    <tr><th>MQTT Sparkplug</th><td>Да, штатно и бесплатно</td><td data-m="w">Не штатно (через библиотеки CODESYS)</td><td data-m="w">Нет</td><td data-m="e">Да, штатно (groov Manage) и через платный Ignition</td><td>Не заявлено</td></tr>
+    <tr><th>Буфер Sparkplug при потере связи (store-and-forward)</th><td>В разработке</td><td>Нет данных</td><td>Нет данных</td><td data-m="b">Да (groov Manage)</td><td>Нет данных</td></tr>
     <tr><th>Прогнозное обслуживание</th><td>Да, на Node</td><td data-m="w">Частично</td><td>Не заявлено</td><td data-m="e">Да, через Ignition</td><td>Не заявлено</td></tr>
     <tr><th>Открытая SCADA</th><td>Да (FUXA, Node-RED)</td><td data-m="w">Частично</td><td data-m="e">Да (Node-RED)</td><td data-m="e">Да (Node-RED)</td><td data-m="e">Да (Node-RED, Rapid SCADA)</td></tr>
     <tr><th>Веб-интерфейс на самом контроллере</th><td>Да (BOX Web, по IP, без внешнего сервера): брокер и TLS, сценарии, расписание. Сеть и прошивки позже. Один пароль, без разграничения прав</td><td>Да</td><td>Да (PiCtory)</td><td>Да (groov Manage)</td><td>Да</td></tr>
     <tr><th>Дисплей, кнопки, индикаторы (контроллер и модули ввода-вывода)</th><td>ЖК-дисплей и джойстик на Node, индикаторы и OLED-дисплей на модулях</td><td data-m="w">Только индикаторы</td><td data-m="w">Только индикаторы</td><td data-m="e">Сенсорный экран на контроллере, индикаторы</td><td data-m="w">Только индикаторы</td></tr>
-    <tr><th>Рабочая температура</th><td>0…+40 °C. Возможна доработка</td><td data-m="b">−40…+40 °C</td><td data-m="b">−25…+60 °C</td><td data-m="b">−20…+70 °C</td><td data-m="b">−40…+75 °C</td></tr>
-    <tr><th>Сертификаты</th><td>Не опубликованы. Возможна доработка</td><td>Уточняется</td><td data-m="b">CE, UKCA</td><td data-m="b">UL/cUL (Class 1 Div. 2), CE, ATEX, UKCA</td><td data-m="b">Реестры Минпромторга и Минцифры</td></tr>
+    <tr><th>Рабочая температура</th><td>0…+40 °C. Возможна доработка</td><td data-m="b">−40…+55 °C (ПЛК210-0х), −20…+55 °C (ПЛК210-1х)</td><td data-m="b">−25…+60 °C</td><td data-m="b">−20…+70 °C</td><td data-m="b">−40…+75 °C</td></tr>
+    <tr><th>Сертификаты</th><td>Не опубликованы. Возможна доработка</td><td>Уточняется</td><td data-m="b">CE, UKCA, UL</td><td data-m="b">UL/cUL (Class 1 Div. 2), CE, ATEX, UKCA</td><td data-m="b">Реестры Минпромторга и Минцифры</td></tr>
     <tr><th>OPC UA</th><td>В разработке</td><td data-m="b">Да (сервер)</td><td data-m="b">Да (сервер)</td><td data-m="b">Да (сервер)</td><td data-m="b">Да</td></tr>
     <tr><th>Среда по МЭК 61131-3</th><td>OpenPLC на Node (открытая). Возможна доработка</td><td data-m="e">CODESYS V3.5</td><td data-m="e">CODESYS</td><td data-m="e">CODESYS, PAC Control</td><td data-m="e">CODESYS, ISaGRAF, MasterSCADA 4D</td></tr>
-    <tr><th>Лицензии на среду исполнения</th><td>Не нужны</td><td>Уточняется</td><td data-m="w">CODESYS по лицензии</td><td data-m="w">CODESYS и Ignition по лицензии</td><td data-m="e">Для WB-Rules не нужны; CODESYS, ISaGRAF, MasterSCADA 4D по лицензии</td></tr>
+    <tr><th>Лицензии на среду исполнения</th><td>Не нужны</td><td>Уточняется</td><td data-m="w">CODESYS по лицензии</td><td data-m="w">CODESYS: бесплатная лицензия; Ignition по лицензии</td><td data-m="e">Для WB-Rules не нужны; CODESYS, ISaGRAF, MasterSCADA 4D по лицензии</td></tr>
     <tr><th>Предметные модули (DALI, учёт, СКУД)</th><td>Да, в одной системе</td><td data-m="w">Нет</td><td data-m="w">Нет</td><td data-m="w">Нет</td><td data-m="w">Частично: DALI-2 (шлюз WB‑DALI по RS‑485, 3 линии), учёт (счётчики WB‑MAP, класс 0,5S); СКУД нет</td></tr>
     <tr><th>Доработка под заказчика</th><td>Да, модули и прошивка</td><td>Нет данных</td><td>Да, по запросу KUNBUS</td><td>Нет данных</td><td>Нет данных</td></tr>
-  </tbody></table></div>
+  </tbody></table></div><p class="mleg">Сведения о контроллерах других производителей приведены по открытым материалам на 22.12.2026. «Не заявлено» и «Нет данных» означают, что в этих материалах мы сведений не нашли.</p>
 </div></section>
 </div><section style="padding-top:0"><div class="wrap"><div class="req"><div><h2>Запрос на контроллер</h2><p>Расскажите, что нужно автоматизировать, и мы подберём состав модулей.</p></div><div data-form="ctrl"></div></div></div></section>
 </div>
