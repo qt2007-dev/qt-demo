@@ -5,8 +5,8 @@
 <rect x="435" y="116" width="230" height="304.0" rx="12" fill="#0f161d" stroke="#3b5468" stroke-width="2"/>
 <text x="550.0" y="146" text-anchor="middle" fill="#f2bd3a" font-size="20" font-weight="800">TC</text>
 <rect x="536.0" y="158" width="28" height="50" rx="4" fill="#0a1118" stroke="#3b5468"/><path d="M542.0 170h16M542.0 180h12" stroke="#2aa5e0" stroke-width="2"/>
-<text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">Твердотельные реле SSR</text>
-<text x="669" y="106" fill="#9aa6b4" font-size="12">Измерительные входы</text>
+<text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">Сторона А: два разъёма, выходы SSR</text>
+<text x="669" y="106" fill="#9aa6b4" font-size="12">Сторона Б: два разъёма и разъём питания</text>
 <path d="M340 263.3333333333333H405V260H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="263.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M340 282.6666666666667H397V286H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="282.6666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M340 335.3333333333333H413V156H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="335.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
@@ -35,6 +35,7 @@
 <g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M961 292.0H970L978 299.0M961 306.0H970L978 299.0"/></g><circle cx="980" cy="299.0" r="3" fill="#f2bd3a" stroke="none"/><path d="M986 293.0q3 3 0 6q-3 3 0 6" stroke="#f2bd3a" stroke-width="1.4"/>
 <text x="776" y="294.5" fill="#e9edf2" font-size="13" font-weight="700">Термопара</text>
 <text x="776" y="311.5" fill="#9aa6b4" font-size="12" font-weight="400">J, K, N, R, S, T, B</text>
+<path d="M440 148V242" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/><path d="M440 252V346" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/>
 <circle cx="435" cy="156" r="4.5" fill="#2aa5e0"/>
 <text x="445" y="160" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">SSR B2</text>
 <circle cx="435" cy="182" r="4.5" fill="#2aa5e0"/>
@@ -51,6 +52,7 @@
 <text x="445" y="316" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">SSR B1</text>
 <circle cx="435" cy="338" r="4.5" fill="#2aa5e0"/>
 <text x="445" y="342" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">SSR A1</text>
+<path d="M660 148V242" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/><path d="M660 252V346" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/>
 <circle cx="665" cy="156" r="4.5" fill="#2aa5e0"/>
 <text x="655" y="160" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN1 IEXC4</text>
 <circle cx="665" cy="182" r="4.5" fill="#2aa5e0"/>
@@ -67,9 +69,9 @@
 <text x="655" y="316" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN2 IEXC2</text>
 <circle cx="665" cy="338" r="4.5" fill="#2aa5e0"/>
 <text x="655" y="342" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN2 IEXC1</text>
-<circle cx="483" cy="420.0" r="4.5" fill="#ff6b6b"/><circle cx="617" cy="420.0" r="4.5" fill="#8fa0b2"/>
-<text x="483" y="408.0" text-anchor="middle" fill="#e9edf2" font-size="11" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">+24 В</text><text x="617" y="408.0" text-anchor="middle" fill="#e9edf2" font-size="11" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">PWR COM</text>
-<path d="M483 420.0V474.0" stroke="#ff6b6b" stroke-width="2.2"/><path d="M617 420.0V474.0" stroke="#8fa0b2" stroke-width="2.2"/>
+
+
+<path d="M587 420.0V474.0" stroke="#ff6b6b" stroke-width="2.2"/><path d="M613 420.0V474.0" stroke="#ff6b6b" stroke-width="2.2"/><circle cx="487" cy="420.0" r="4.5" fill="#8fa0b2"/><circle cx="513" cy="420.0" r="4.5" fill="#8fa0b2"/><circle cx="587" cy="420.0" r="4.5" fill="#ff6b6b"/><circle cx="613" cy="420.0" r="4.5" fill="#ff6b6b"/><text x="500" y="408.0" text-anchor="middle" fill="#e9edf2" font-size="11" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">PWR COM ×2</text><text x="600" y="408.0" text-anchor="middle" fill="#e9edf2" font-size="11" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">+24 В ×2</text><path d="M487 420.0V474.0" stroke="#8fa0b2" stroke-width="2.2"/><path d="M513 420.0V474.0" stroke="#8fa0b2" stroke-width="2.2"/>
 <rect x="415" y="474.0" width="270" height="44" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/><text x="550.0" y="501.0" text-anchor="middle" fill="#e9edf2" font-size="13" font-weight="700">Блок питания 24 В</text>
 <path d="M685 496.0H775" stroke="#f2bd3a" stroke-width="3"/><path d="M775 489.0L787 496.0L775 503.0Z" fill="#f2bd3a"/>
 <text x="801" y="490.0" fill="#f2bd3a" font-size="12" font-weight="700">Шина модулей</text><text x="801" y="506.0" fill="#9aa6b4" font-size="12">Ethernet 10BASE-T1S, CAN, питание</text><text x="801" y="522.0" fill="#9aa6b4" font-size="12">к следующему модулю</text>

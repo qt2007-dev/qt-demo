@@ -5,8 +5,8 @@
 <rect x="435" y="116" width="230" height="392" rx="12" fill="#0f161d" stroke="#3b5468" stroke-width="2"/>
 <text x="550.0" y="146" text-anchor="middle" fill="#f2bd3a" font-size="20" font-weight="800">EM</text>
 <rect x="536.0" y="158" width="28" height="50" rx="4" fill="#0a1118" stroke="#3b5468"/><path d="M542.0 170h16M542.0 180h12" stroke="#2aa5e0" stroke-width="2"/>
-<text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">Калибровка (оптопары)</text>
-<text x="669" y="106" fill="#9aa6b4" font-size="12">Измерительные входы</text>
+<text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">Сторона А: два разъёма, оптопары CLK</text>
+<text x="669" y="106" fill="#9aa6b4" font-size="12">Сторона Б: три разъёма</text>
 <path d="M340 263.3333333333333H421V260H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="263.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M340 282.6666666666667H413V286H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="282.6666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M760 174.6H704.4166666666666V156H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="174.6" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
@@ -38,6 +38,7 @@
 <text x="776" y="390.0" fill="#e9edf2" font-size="13" font-weight="700">Трёхфазная сеть</text>
 <text x="776" y="407.0" fill="#9aa6b4" font-size="12" font-weight="400">N, C, B, A</text>
 <text x="776" y="424.0" fill="#9aa6b4" font-size="12" font-weight="400">5…580 В, 45…65 Гц</text>
+<path d="M440 148V242" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/><path d="M440 252V346" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/>
 <circle cx="435" cy="156" r="4.5" fill="#2aa5e0"/>
 <text x="445" y="160" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">CLK3 C</text>
 <circle cx="435" cy="182" r="4.5" fill="#2aa5e0"/>
@@ -54,6 +55,7 @@
 <text x="445" y="316" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">CLK2 C</text>
 <circle cx="435" cy="338" r="4.5" fill="#2aa5e0"/>
 <text x="445" y="342" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">CLK2 E</text>
+<path d="M660 148V242" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/><path d="M660 252V346" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/><path d="M660 356V450" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/>
 <circle cx="665" cy="156" r="4.5" fill="#2aa5e0"/>
 <text x="655" y="160" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">tr.coil PHB-</text>
 <circle cx="665" cy="182" r="4.5" fill="#2aa5e0"/>

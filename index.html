@@ -803,7 +803,7 @@ html[data-eff=light] .alud .a3t button[aria-pressed=true]{color:#0a0c10}
     </div>
   </div>
   </div>
-  <p class="fxn">Эмулятор работает прямо в браузере, ни к какому серверу страница не подключается. На макете верхняя лампа модуля горит, пока модуль на связи, нижняя показывает активные каналы или обмен по шине. Модель можно вращать мышью или пальцем. Точное назначение индикаторов на реальных модулях уточняется.</p>
+  <p class="fxn">Эмулятор работает прямо в браузере, ни к какому серверу страница не подключается. На каждом модуле макета две лампы. Лампа связи с Node: не горит, если у модуля нет питания, мигает красным, пока модуль не вышел на связь, и горит зелёным, когда связь есть. Лампа обмена по шине CAN вспыхивает на 0,1 с на каждый принятый пакет; в эмуляторе вспышка идёт при каждом обновлении данных модуля. Модель можно вращать мышью или пальцем.</p>
   <div class="need" data-r="e"><b>Другие протоколы:</b> OSDP и SEMI SECS/GEM HSMS подключаем по запросу. По запросу возможна и интеграция в MES. Оформим отдельным блоком.</div></div>
   <div data-r="m"><h2>Что это даёт заказчику</h2>
   <div class="g3">
@@ -2372,7 +2372,7 @@ const SPEC={
  step:[['Каналы','2 канала управления двухфазными шаговыми двигателями'],['Обратная связь','2 энкодера ABZ, оптических или магнитных'],['Управление','векторное (FOC), контроль момента, скорости и положения'],['ШИМ','25–100 кГц'],['Максимальное потребление','16 А'],['Изоляция цифровой части','2500 В'],['Температура','0…+55 °C, есть OLED-дисплей']],
  tc:[['Выходы','2 твердотельных реле: 5–500 В, рабочий ток 0,18 А'],['Входы','2: Pt100 (−199,9…500 °C), термопары J, K, N, R, S, T, B'],['Регулятор','встроенный ПИД, программируемый диапазон измерения'],['Точность','±0,3 % диапазона + 1 цифра, выборка 0,5 с'],['Потребление','до 500 мА'],['Изоляция цифровой части','2500 В'],['Подключают','нагреватели, контакторы, лампы накаливания, двигатели']]
 };
-const SCH={node:'assets/schemes/node.svg?v=20261205',di:'assets/schemes/di.svg?v=20261205',do:'assets/schemes/do.svg?v=20261205',ro:'assets/schemes/ro.svg?v=20261205',io:'assets/schemes/io.svg?v=20261205',if:'assets/schemes/if.svg?v=20261205',dali:'assets/schemes/dali.svg?v=20261205',em:'assets/schemes/em.svg?v=20261205',step:'assets/schemes/step.svg?v=20261205',tc:'assets/schemes/tc.svg?v=20261205'};const PAS={node:'assets/schemes/node.webp',di:'assets/schemes/di.webp',do:'assets/schemes/do.webp',ro:'assets/schemes/ro.webp',io:'assets/schemes/io.webp',if:'assets/schemes/if.webp',dali:'assets/schemes/dali.webp',em:'assets/schemes/em.webp',step:'assets/schemes/step.webp',tc:'assets/schemes/tc.webp'};
+const SCH={node:'assets/schemes/node.svg?v=20261222',di:'assets/schemes/di.svg?v=20261222',do:'assets/schemes/do.svg?v=20261222',ro:'assets/schemes/ro.svg?v=20261222',io:'assets/schemes/io.svg?v=20261222',if:'assets/schemes/if.svg?v=20261222',dali:'assets/schemes/dali.svg?v=20261222',em:'assets/schemes/em.svg?v=20261222',step:'assets/schemes/step.svg?v=20261222',tc:'assets/schemes/tc.svg?v=20261222'};const PAS={node:'assets/schemes/node.webp',di:'assets/schemes/di.webp',do:'assets/schemes/do.webp',ro:'assets/schemes/ro.webp',io:'assets/schemes/io.webp',if:'assets/schemes/if.webp',dali:'assets/schemes/dali.webp',em:'assets/schemes/em.webp',step:'assets/schemes/step.webp',tc:'assets/schemes/tc.webp'};
 const ORI=new THREE.Matrix4().makeBasis(new THREE.Vector3(0,1,0),new THREE.Vector3(0,0,1),new THREE.Vector3(1,0,0));
 const reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 let models=null;
@@ -2495,7 +2495,7 @@ async function viewer(canvas,host,o){
 const host=$('bx3Host');if(!host)return;
 const KEYS=['node','em','ro','di','if','io','dali','if','dali','do'];
 const TYPE={'box':'node','Energy meter':'em','8 Relay outputs':'ro','16 Digital inputs':'di','Interfaces':'if','8 IO':'io','DALI 2':'dali','16 Digital outputs':'do'};
-let BX={},leds=[],V=null,started=false;
+let BX={},leds=[],V=null,started=false,FL={},PS={};
 function glowTex(){const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d');const r=g.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(0.25,'rgba(255,255,255,0.7)');r.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=r;g.fillRect(0,0,64,64);const t=new THREE.CanvasTexture(c);return t;}
 function addLeds(v){
   const H=0.094,tex=glowTex();
@@ -2515,8 +2515,8 @@ function addLeds(v){
 }
 function byKey(){
   const m={},cnt={};
-  Object.keys(BX).filter(id=>id!=='node').sort().forEach(id=>{const k=TYPE[BX[id].type];if(!k)return;(m[k]=m[k]||[]).push(BX[id]);});
-  if(BX.node)m.node=[BX.node];
+  Object.keys(BX).filter(id=>id!=='node').sort().forEach(id=>{const k=TYPE[BX[id].type];if(!k)return;BX[id]._id=id;(m[k]=m[k]||[]).push(BX[id]);});
+  if(BX.node){BX.node._id='node';m.node=[BX.node];}
   return m;
 }
 function any(st,re){return Object.keys(st.values).some(k=>re.test(k)&&st.values[k]===true);}
@@ -2528,14 +2528,15 @@ function update(){
     const list=m[L.key]||[],i=used[L.key+'#'+L.idx]=(KEYS.slice(0,L.idx).filter(k=>k===L.key).length);
     const st=list[i];let on=false;
     if(L.key==='node'){on=L.n===0?!!(st&&st.online):offline;}
-    else if(st&&st.online){
-      if(L.n===0)on=true;
-      else if(L.key==='do')on=any(st,/^out\/\d+$/);
-      else if(L.key==='ro')on=any(st,/^(mr|ssr)\/\d+$/);
-      else if(L.key==='di')on=any(st,/^in\/\d+$/);
-      else if(L.key==='em')on=true;
-      else if(L.key==='io')on=Object.keys(st.values).some(k=>/^io\/\d+$/.test(k)&&st.values[k]);
-      else on=((t/(L.key==='if'?350:900)+L.idx)%2)<1;
+    else{
+      /* link lamp (n=0): off without power, red blink without link to Node, green with link.
+         CAN lamp (n=1): 100 ms flash on every update the module receives */
+      const pw=!!BX.node,lk=!!(st&&st.online);
+      if(L.n===0){
+        if(!pw)on=false;
+        else if(lk){on=true;L.glow.material.color.setHex(0x38e06a);}
+        else{on=Math.floor(t/500)%2===0;L.glow.material.color.setHex(0xff3a2a);}
+      }else on=!!(pw&&st&&(FL[st._id]||0)>t);
     }
     L.on=on;L.dim.visible=!on;L.glow.visible=on;
     if(on)L.glow.scale.setScalar(0.9+0.15*Math.sin(t/260+L.idx));
@@ -2569,7 +2570,10 @@ function drawDev(m){
   const h=cells.map(c=>'<div class="bxdv'+(c[3]?' wide':'')+'">'+c[2]+'<b>'+c[0]+'</b>'+c[1]+'</div>').join('');
   if(h!==drawDev.last){drawDev.last=h;$('bxDev').innerHTML=h;}
 }
-window.addEventListener('message',e=>{if(e.data&&e.data.type==='box-state'){BX=e.data.state||{};update();}});
+window.addEventListener('message',e=>{if(e.data&&e.data.type==='box-state'){
+  BX=e.data.state||{};const now=performance.now();let fl=false;
+  Object.keys(BX).forEach(id=>{const sg=JSON.stringify(BX[id].values||{});if(PS[id]!==sg){PS[id]=sg;FL[id]=now+100;fl=true;}});
+  update();if(fl)setTimeout(update,110);}});
 setInterval(update,200);
 new IntersectionObserver(async es=>{
   if(!es[0].isIntersecting||started)return;started=true;

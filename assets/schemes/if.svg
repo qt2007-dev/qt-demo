@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 678" width="1100" height="678" font-family="Manrope,'Helvetica Neue',Arial,sans-serif">
-<rect width="1100" height="678" fill="#0a1118"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 702" width="1100" height="702" font-family="Manrope,'Helvetica Neue',Arial,sans-serif">
+<rect width="1100" height="702" fill="#0a1118"/>
 <text x="40" y="46" fill="#e9edf2" font-size="24" font-weight="800">Схема подключения: модуль IF, внешние интерфейсы</text>
-<text x="40" y="72" fill="#9aa6b4" font-size="14">Три линии RS-485, один RS-232 и один CAN. Питание модуль получает по шине, клемм питания нет.</text>
+<text x="40" y="72" fill="#9aa6b4" font-size="14">Две линии RS-485, один RS-232 и один CAN. Внешнее питание 24 В: разъём на стороне Б.</text>
 <rect x="435" y="116" width="230" height="392" rx="12" fill="#0f161d" stroke="#3b5468" stroke-width="2"/>
 <text x="550.0" y="146" text-anchor="middle" fill="#f2bd3a" font-size="20" font-weight="800">IF</text>
 <rect x="536.0" y="158" width="28" height="50" rx="4" fill="#0a1118" stroke="#3b5468"/><path d="M542.0 170h16M542.0 180h12" stroke="#2aa5e0" stroke-width="2"/>
-<text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">RS-232 и CAN</text>
-<text x="669" y="106" fill="#9aa6b4" font-size="12">Три линии RS-485</text>
+<text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">Сторона А: RS-232 и CAN</text>
+<text x="669" y="106" fill="#9aa6b4" font-size="12">Сторона Б: две линии RS-485 и питание</text>
 <path d="M340 182.83333333333334H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="182.83333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M340 207.16666666666666H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="207.16666666666666" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M340 286.8333333333333H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="286.8333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
@@ -15,12 +15,12 @@
 <path d="M760 207.16666666666666H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="207.16666666666666" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M760 289.3333333333333H687V286H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="289.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M760 308.6666666666667H695V312H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="308.6666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 393.3333333333333H679V390H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="393.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
-<path d="M760 412.6666666666667H703V416H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="412.6666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 393.3333333333333H679V390H665" stroke="#8fa0b2" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="393.3333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
+<path d="M760 412.6666666666667H703V416H665" stroke="#ff6b6b" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="412.6666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <rect x="90" y="158.5" width="250" height="73" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
 <g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M110 187.0H138L134 203.0H114Z"/></g><circle cx="116" cy="192.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="120" cy="192.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="124" cy="192.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="128" cy="192.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="132" cy="192.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="118" cy="198.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="122" cy="198.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="126" cy="198.0" r="1.5" fill="#2aa5e0" stroke="none"/><circle cx="130" cy="198.0" r="1.5" fill="#2aa5e0" stroke="none"/>
 <text x="158" y="182.0" fill="#e9edf2" font-size="13" font-weight="700">Устройство RS-232</text>
-<text x="158" y="199.0" fill="#9aa6b4" font-size="12" font-weight="400">TX, RX и общий провод</text>
+<text x="158" y="199.0" fill="#9aa6b4" font-size="12" font-weight="400">TX и RX</text>
 <text x="158" y="216.0" fill="#9aa6b4" font-size="12" font-weight="400">до 15 м, 460 кбит/с</text>
 <rect x="90" y="262.5" width="250" height="73" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
 <g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M108 294.0H140M108 302.0H140M115 294.0V309.0M124 294.0V309.0M133 294.0V309.0"/></g><circle cx="115" cy="309.0" r="2" fill="#f2bd3a" stroke="none"/><circle cx="124" cy="309.0" r="2" fill="#f2bd3a" stroke="none"/><circle cx="133" cy="309.0" r="2" fill="#f2bd3a" stroke="none"/>
@@ -38,51 +38,53 @@
 <text x="776" y="311.5" fill="#9aa6b4" font-size="12" font-weight="400">Modbus RTU, OSDP</text>
 <rect x="760" y="374.0" width="250" height="58" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
 <g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></g><path d="M960 403.0C966 391.0 970 391.0 976 403.0S986 415.0 992 403.0" stroke="#e9edf2" stroke-width="1.7"/><path d="M960 403.0C966 415.0 970 415.0 976 403.0S986 391.0 992 403.0" stroke="#2aa5e0" stroke-width="1.7"/>
-<text x="776" y="398.5" fill="#e9edf2" font-size="13" font-weight="700">Третья линия RS-485</text>
-<text x="776" y="415.5" fill="#9aa6b4" font-size="12" font-weight="400">или DMX512</text>
-<circle cx="435" cy="156" r="4.5" fill="#8fa0b2"/>
-<text x="445" y="160" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS232 GND</text>
+<text x="776" y="398.5" fill="#e9edf2" font-size="13" font-weight="700">Блок питания 24 В</text>
+<text x="776" y="415.5" fill="#9aa6b4" font-size="12" font-weight="400">PWR COM и +24 В</text>
+<path d="M440 148V242" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/><path d="M440 252V346" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="435" cy="156" r="4.5" fill="#2aa5e0"/>
+<text x="445" y="160" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS232 TX</text>
 <circle cx="435" cy="182" r="4.5" fill="#2aa5e0"/>
-<text x="445" y="186" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS232-TX</text>
+<text x="445" y="186" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS232 TX</text>
 <circle cx="435" cy="208" r="4.5" fill="#2aa5e0"/>
-<text x="445" y="212" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS232-RX</text>
-<circle cx="435" cy="234" r="4.5" fill="#8fa0b2"/>
-<text x="445" y="238" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS232 GND</text>
-<circle cx="435" cy="260" r="4.5" fill="#8fa0b2"/>
-<text x="445" y="264" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">CAN GND</text>
+<text x="445" y="212" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS232 RX</text>
+<circle cx="435" cy="234" r="4.5" fill="#2aa5e0"/>
+<text x="445" y="238" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS232 RX</text>
+<circle cx="435" cy="260" r="4.5" fill="#2aa5e0"/>
+<text x="445" y="264" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">CAN P</text>
 <circle cx="435" cy="286" r="4.5" fill="#2aa5e0"/>
 <text x="445" y="290" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">CAN P</text>
 <circle cx="435" cy="312" r="4.5" fill="#2aa5e0"/>
 <text x="445" y="316" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">CAN N</text>
-<circle cx="435" cy="338" r="4.5" fill="#8fa0b2"/>
-<text x="445" y="342" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">CAN GND</text>
-<circle cx="665" cy="156" r="4.5" fill="#8fa0b2"/>
-<text x="655" y="160" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(1) GND</text>
+<circle cx="435" cy="338" r="4.5" fill="#2aa5e0"/>
+<text x="445" y="342" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">CAN N</text>
+<path d="M660 148V242" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/><path d="M660 252V346" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/><path d="M660 356V450" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/>
+<circle cx="665" cy="156" r="4.5" fill="#2aa5e0"/>
+<text x="655" y="160" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(1) B</text>
 <circle cx="665" cy="182" r="4.5" fill="#2aa5e0"/>
 <text x="655" y="186" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(1) B</text>
 <circle cx="665" cy="208" r="4.5" fill="#2aa5e0"/>
 <text x="655" y="212" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(1) A</text>
-<circle cx="665" cy="234" r="4.5" fill="#8fa0b2"/>
-<text x="655" y="238" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(1) GND</text>
-<circle cx="665" cy="260" r="4.5" fill="#8fa0b2"/>
-<text x="655" y="264" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(2) GND</text>
+<circle cx="665" cy="234" r="4.5" fill="#2aa5e0"/>
+<text x="655" y="238" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(1) A</text>
+<circle cx="665" cy="260" r="4.5" fill="#2aa5e0"/>
+<text x="655" y="264" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(2) B</text>
 <circle cx="665" cy="286" r="4.5" fill="#2aa5e0"/>
 <text x="655" y="290" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(2) B</text>
 <circle cx="665" cy="312" r="4.5" fill="#2aa5e0"/>
 <text x="655" y="316" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(2) A</text>
-<circle cx="665" cy="338" r="4.5" fill="#8fa0b2"/>
-<text x="655" y="342" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(2) GND</text>
+<circle cx="665" cy="338" r="4.5" fill="#2aa5e0"/>
+<text x="655" y="342" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(2) A</text>
 <circle cx="665" cy="364" r="4.5" fill="#8fa0b2"/>
-<text x="655" y="368" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(3) GND</text>
-<circle cx="665" cy="390" r="4.5" fill="#2aa5e0"/>
-<text x="655" y="394" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(3) B</text>
-<circle cx="665" cy="416" r="4.5" fill="#2aa5e0"/>
-<text x="655" y="420" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(3) A</text>
-<circle cx="665" cy="442" r="4.5" fill="#8fa0b2"/>
-<text x="655" y="446" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">RS485(3) GND</text>
-<text x="550.0" y="542" text-anchor="middle" fill="#9aa6b4" font-size="12">Питание и связь: по шине модулей (клеммы питания на модуле не выведены)</text>
+<text x="655" y="368" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">PWR COM</text>
+<circle cx="665" cy="390" r="4.5" fill="#8fa0b2"/>
+<text x="655" y="394" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">PWR COM</text>
+<circle cx="665" cy="416" r="4.5" fill="#ff6b6b"/>
+<text x="655" y="420" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">+24 В</text>
+<circle cx="665" cy="442" r="4.5" fill="#ff6b6b"/>
+<text x="655" y="446" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">+24 В</text>
+<text x="550.0" y="542" text-anchor="middle" fill="#9aa6b4" font-size="12">Связь с контроллером: по шине модулей. Питание 24 В: разъём стороны Б (PWR COM, +24 В)</text>
 <path d="M685 568H775" stroke="#f2bd3a" stroke-width="3"/><path d="M775 561L787 568L775 575Z" fill="#f2bd3a"/>
 <text x="801" y="562" fill="#f2bd3a" font-size="12" font-weight="700">Шина модулей</text><text x="801" y="578" fill="#9aa6b4" font-size="12">Ethernet 10BASE-T1S, CAN, питание</text>
 <circle cx="40" cy="648" r="5" fill="#2aa5e0"/><text x="52" y="652" fill="#9aa6b4" font-size="12">сигнал</text><circle cx="116" cy="648" r="5" fill="#ff6b6b"/><text x="128" y="652" fill="#9aa6b4" font-size="12">+24 В</text><circle cx="190" cy="648" r="5" fill="#8fa0b2"/><text x="202" y="652" fill="#9aa6b4" font-size="12">общий провод, PWR COM</text>
 <text x="1060" y="652" text-anchor="end" fill="#9aa6b4" font-size="12">Все интерфейсы с гальванической развязкой 5000 В. У RS-485 терминатор 120 Ом включается программно.</text>
-</svg>
+<text x="40" y="684" fill="#9aa6b4" font-size="12">Контакты стороны Б внутри каждого разъёма идут в обратном порядке, как в паспорте модуля.</text></svg>

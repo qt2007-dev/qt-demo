@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 603" width="1100" height="603" font-family="Manrope,'Helvetica Neue',Arial,sans-serif">
-<rect width="1100" height="603" fill="#0a1118"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 627" width="1100" height="627" font-family="Manrope,'Helvetica Neue',Arial,sans-serif">
+<rect width="1100" height="627" fill="#0a1118"/>
 <text x="40" y="46" fill="#e9edf2" font-size="24" font-weight="800">Схема подключения: модуль DI, 16 дискретных входов</text>
 <text x="40" y="72" fill="#9aa6b4" font-size="14">Вход −35…+35 В, порог 11 В вверх и 5 В вниз, до 200 кГц, ток до 2,35 мА. Четыре примера подключения.</text>
 <rect x="435" y="116" width="230" height="317" rx="12" fill="#0f161d" stroke="#3b5468" stroke-width="2"/>
 <text x="550.0" y="146" text-anchor="middle" fill="#f2bd3a" font-size="20" font-weight="800">DI</text>
 <rect x="536.0" y="158" width="28" height="50" rx="4" fill="#0a1118" stroke="#3b5468"/><path d="M542.0 170h16M542.0 180h12" stroke="#2aa5e0" stroke-width="2"/>
-<text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">Клеммы стороны А</text>
-<text x="669" y="106" fill="#9aa6b4" font-size="12">Клеммы стороны Б</text>
+<text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">Сторона А: два разъёма по 4 клеммы</text>
+<text x="669" y="106" fill="#9aa6b4" font-size="12">Сторона Б: два разъёма и разъём питания</text>
 <path d="M340 176.5H389V156H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="176.5" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M340 263.5H397V182H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="263.5" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M340 332.25H405V208H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="332.25" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
@@ -32,6 +32,7 @@
 <g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="967" y="160.0" width="18" height="18" rx="2"/><path d="M967 165.0H962M967 173.0H962M985 165.0H990M985 173.0H990M972 160.0V156.0M980 160.0V156.0M972 178.0V182.0M980 178.0V182.0"/></g>
 <text x="776" y="164.5" fill="#e9edf2" font-size="13" font-weight="700">Выход внешнего</text>
 <text x="776" y="181.5" fill="#9aa6b4" font-size="12" font-weight="400">логического устройства</text>
+<path d="M440 148V242" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/><path d="M440 252V346" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/>
 <circle cx="435" cy="156" r="4.5" fill="#2aa5e0"/>
 <text x="445" y="160" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN0</text>
 <circle cx="435" cy="182" r="4.5" fill="#2aa5e0"/>
@@ -48,29 +49,30 @@
 <text x="445" y="316" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN6</text>
 <circle cx="435" cy="338" r="4.5" fill="#2aa5e0"/>
 <text x="445" y="342" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN7</text>
+<path d="M660 148V242" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/><path d="M660 252V346" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/>
 <circle cx="665" cy="156" r="4.5" fill="#2aa5e0"/>
-<text x="655" y="160" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN8</text>
+<text x="655" y="160" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN11</text>
 <circle cx="665" cy="182" r="4.5" fill="#2aa5e0"/>
-<text x="655" y="186" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN9</text>
+<text x="655" y="186" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN10</text>
 <circle cx="665" cy="208" r="4.5" fill="#2aa5e0"/>
-<text x="655" y="212" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN10</text>
+<text x="655" y="212" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN9</text>
 <circle cx="665" cy="234" r="4.5" fill="#2aa5e0"/>
-<text x="655" y="238" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN11</text>
+<text x="655" y="238" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN8</text>
 <circle cx="665" cy="260" r="4.5" fill="#2aa5e0"/>
-<text x="655" y="264" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN12</text>
+<text x="655" y="264" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN15</text>
 <circle cx="665" cy="286" r="4.5" fill="#2aa5e0"/>
-<text x="655" y="290" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN13</text>
+<text x="655" y="290" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN14</text>
 <circle cx="665" cy="312" r="4.5" fill="#2aa5e0"/>
-<text x="655" y="316" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN14</text>
+<text x="655" y="316" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN13</text>
 <circle cx="665" cy="338" r="4.5" fill="#2aa5e0"/>
-<text x="655" y="342" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN15</text>
-<circle cx="483" cy="433" r="4.5" fill="#ff6b6b"/><circle cx="617" cy="433" r="4.5" fill="#8fa0b2"/>
-<text x="483" y="421" text-anchor="middle" fill="#e9edf2" font-size="11" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">+24 В</text><text x="617" y="421" text-anchor="middle" fill="#e9edf2" font-size="11" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">GND</text>
-<path d="M483 433V487" stroke="#ff6b6b" stroke-width="2.2"/><path d="M617 433V487" stroke="#8fa0b2" stroke-width="2.2"/>
+<text x="655" y="342" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">IN12</text>
+
+
+<path d="M587 433V487" stroke="#ff6b6b" stroke-width="2.2"/><path d="M613 433V487" stroke="#ff6b6b" stroke-width="2.2"/><circle cx="487" cy="433" r="4.5" fill="#8fa0b2"/><circle cx="513" cy="433" r="4.5" fill="#8fa0b2"/><circle cx="587" cy="433" r="4.5" fill="#ff6b6b"/><circle cx="613" cy="433" r="4.5" fill="#ff6b6b"/><text x="500" y="421.0" text-anchor="middle" fill="#e9edf2" font-size="11" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">PWR COM ×2</text><text x="600" y="421.0" text-anchor="middle" fill="#e9edf2" font-size="11" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">+24 В ×2</text><path d="M487 433V487" stroke="#8fa0b2" stroke-width="2.2"/><path d="M513 433V487" stroke="#8fa0b2" stroke-width="2.2"/>
 <rect x="415" y="487" width="270" height="44" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/><text x="550.0" y="514" text-anchor="middle" fill="#e9edf2" font-size="13" font-weight="700">Блок питания 24 В</text>
-<text x="550.0" y="553" text-anchor="middle" fill="#9aa6b4" font-size="12">Общий провод для всех входов: GND</text>
+<text x="550.0" y="553" text-anchor="middle" fill="#9aa6b4" font-size="12">Общий провод для всех входов: PWR COM</text>
 <path d="M685 509H775" stroke="#f2bd3a" stroke-width="3"/><path d="M775 502L787 509L775 516Z" fill="#f2bd3a"/>
 <text x="801" y="503" fill="#f2bd3a" font-size="12" font-weight="700">Шина модулей</text><text x="801" y="519" fill="#9aa6b4" font-size="12">Ethernet 10BASE-T1S, CAN, питание</text><text x="801" y="535" fill="#9aa6b4" font-size="12">к следующему модулю</text>
 <circle cx="40" cy="573" r="5" fill="#2aa5e0"/><text x="52" y="577" fill="#9aa6b4" font-size="12">сигнал</text><circle cx="116" cy="573" r="5" fill="#ff6b6b"/><text x="128" y="577" fill="#9aa6b4" font-size="12">+24 В</text><circle cx="190" cy="573" r="5" fill="#8fa0b2"/><text x="202" y="577" fill="#9aa6b4" font-size="12">общий провод, PWR COM</text>
 <text x="1060" y="577" text-anchor="end" fill="#9aa6b4" font-size="12">Схема-пример. Остальные каналы подключаются так же. Подробности: паспорт модуля.</text>
-</svg>
+<text x="40" y="609" fill="#9aa6b4" font-size="12">Контакты стороны Б внутри каждого разъёма идут в обратном порядке, как в паспорте модуля.</text></svg>

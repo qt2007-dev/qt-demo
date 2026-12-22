@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 678" width="1100" height="678" font-family="Manrope,'Helvetica Neue',Arial,sans-serif">
-<rect width="1100" height="678" fill="#0a1118"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 702" width="1100" height="702" font-family="Manrope,'Helvetica Neue',Arial,sans-serif">
+<rect width="1100" height="702" fill="#0a1118"/>
 <text x="40" y="46" fill="#e9edf2" font-size="24" font-weight="800">Схема подключения: модуль RO, реле</text>
 <text x="40" y="72" fill="#9aa6b4" font-size="14">2 механических реле NO/NC (250 В AC, до 5 А) и 6 твердотельных реле SSR.</text>
 <rect x="435" y="116" width="230" height="392" rx="12" fill="#0f161d" stroke="#3b5468" stroke-width="2"/>
 <text x="550.0" y="146" text-anchor="middle" fill="#f2bd3a" font-size="20" font-weight="800">RO</text>
 <rect x="536.0" y="158" width="28" height="50" rx="4" fill="#0a1118" stroke="#3b5468"/><path d="M542.0 170h16M542.0 180h12" stroke="#2aa5e0" stroke-width="2"/>
-<text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">Механические реле</text>
-<text x="669" y="106" fill="#9aa6b4" font-size="12">Твердотельные реле SSR</text>
+<text x="431" y="106" text-anchor="end" fill="#9aa6b4" font-size="12">Сторона А: два разъёма, реле MP2 и MP1</text>
+<text x="669" y="106" fill="#9aa6b4" font-size="12">Сторона Б: три разъёма, выходы SSR 0…5</text>
 <path d="M340 260.8333333333333H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="260.8333333333333" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M340 285.1666666666667H435" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="340" cy="285.1666666666667" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
 <path d="M760 211.33333333333334H695V208H665" stroke="#2aa5e0" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="760" cy="211.33333333333334" r="3.5" fill="#0a1118" stroke="#2aa5e0" stroke-width="2"/>
@@ -26,6 +26,7 @@
 <g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="964" y="285.0" width="24" height="16"/><path d="M959 293.0H964M988 293.0H993"/></g><text x="976" y="297.0" text-anchor="middle" fill="#f2bd3a" font-size="10" font-weight="800" stroke="none">K</text>
 <text x="776" y="288.5" fill="#e9edf2" font-size="13" font-weight="700">Контактор или реле</text>
 <text x="776" y="305.5" fill="#9aa6b4" font-size="12" font-weight="400">через SSR 3</text>
+<path d="M440 148V242" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/><path d="M440 252V346" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/>
 <circle cx="435" cy="156" r="4.5" fill="#2aa5e0"/>
 <text x="445" y="160" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">MP2 NO</text>
 <circle cx="435" cy="182" r="4.5" fill="#2aa5e0"/>
@@ -42,6 +43,7 @@
 <text x="445" y="316" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">MP1 COM</text>
 <circle cx="435" cy="338" r="4.5" fill="#2aa5e0"/>
 <text x="445" y="342" text-anchor="start" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">MP1 NC</text>
+<path d="M660 148V242" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/><path d="M660 252V346" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/><path d="M660 356V450" stroke="#6f8aa0" stroke-width="3" stroke-linecap="round"/>
 <circle cx="665" cy="156" r="4.5" fill="#2aa5e0"/>
 <text x="655" y="160" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">SSR B1</text>
 <circle cx="665" cy="182" r="4.5" fill="#2aa5e0"/>
@@ -71,4 +73,4 @@
 <text x="801" y="562" fill="#f2bd3a" font-size="12" font-weight="700">Шина модулей</text><text x="801" y="578" fill="#9aa6b4" font-size="12">Ethernet 10BASE-T1S, CAN, питание</text>
 <circle cx="40" cy="648" r="5" fill="#2aa5e0"/><text x="52" y="652" fill="#9aa6b4" font-size="12">сигнал</text><circle cx="116" cy="648" r="5" fill="#ff6b6b"/><text x="128" y="652" fill="#9aa6b4" font-size="12">+24 В</text><circle cx="190" cy="648" r="5" fill="#8fa0b2"/><text x="202" y="652" fill="#9aa6b4" font-size="12">общий провод, PWR COM</text>
 <text x="1060" y="652" text-anchor="end" fill="#9aa6b4" font-size="12">Схема-пример. Остальные каналы подключаются так же. Подробности: паспорт модуля.</text>
-</svg>
+<text x="40" y="684" fill="#9aa6b4" font-size="12">Порядок клемм как в паспорте: контакты в разъёмах стороны Б идут в обратном порядке (B1, A1, B0, A0).</text></svg>
