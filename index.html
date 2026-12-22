@@ -417,7 +417,7 @@ html[data-eff=light] .pagehead{background:linear-gradient(180deg,rgba(255,255,25
 html[data-eff=light] .tag.b{border-color:#9fc9de}html[data-eff=light] .chip{color:var(--text)}html[data-eff=light] .chip.on{color:#0a0c10}
 html[data-eff=light] .tw,html[data-eff=light] .cmp,html[data-eff=light] .tw.stk tr,html[data-eff=light] details,html[data-eff=light] .steps div,html[data-eff=light] .cr,html[data-eff=light] .dark-form,html[data-eff=light] footer{background:rgba(255,255,255,.92)}
 html[data-eff=light] .cmp .cmph>div{color:var(--text);background:rgba(0,0,0,.04)}html[data-eff=light] .cmp .cmph>div:last-child{color:#0a0c10!important}html[data-eff=light] .cmp .cmpl,html[data-eff=light] .cmp .cmpr>div:last-child{color:var(--text)!important}html[data-eff=light] .cmp .cmpr>div:nth-child(2)::before{color:var(--text)}
-html[data-eff=light] .alk,html[data-eff=light] .aihl p,html[data-eff=light] .aihl .cols div,html[data-eff=light] .ex-do p,html[data-eff=light] .msl,html[data-eff=light] .case dd,html[data-eff=light] .csubnav a,html[data-eff=light] .spec dd{color:var(--text)}html[data-eff=light] .csubnav a.on{color:#0a0c10}
+html[data-eff=light] .alk,html[data-eff=light] .aihl p,html[data-eff=light] .aihl .cols div,html[data-eff=light] .msl,html[data-eff=light] .case dd,html[data-eff=light] .csubnav a,html[data-eff=light] .spec dd{color:var(--text)}html[data-eff=light] .csubnav a.on{color:#0a0c10}
 html[data-eff=light] .aihl .cols div{background:rgba(255,255,255,.75)}html[data-eff=light] .aihl .ex{background:#f3efe2;color:#5a4400}
 html[data-eff=light] .tw.stk tbody th{color:var(--text)}html[data-eff=light] .tw.stk td[data-label]::before,html[data-eff=light] .mh,html[data-eff=light] .more-ex>summary span{color:var(--mute)}
 html[data-eff=light] .gap p{color:#5a4400}html[data-eff=light] .cfgwarn{color:#7a5200}html[data-eff=light] .legend button{color:#5a4400;border-color:#c9a23a}html[data-eff=light] .legend .sw{border-color:#c9a23a}
@@ -805,11 +805,6 @@ html[data-eff=light] .alud .a3t button[aria-pressed=true]{color:#0a0c10}
   <div class="need"><b>Нужно от вас:</b> примеры ваших интерфейсов (скриншоты или запись экрана). Добавим их в этот раздел рядом с примерами выше.</div>
   </div></section><section id="c-docs" style="padding-top:0"><div class="wrap">
   <div data-r="e"><h2>Интерактивная документация с эмулятором</h2>
-  <p class="sub" style="margin:0 0 4px;max-width:none">BOX Web, подключённый к эмулятору контроллера с Node и 9 модулями. Откройте «Устройство», выберите модуль и запишите metric, например выход DO: макет контроллера ответит.</p>
-  <div class="ex-do"><b>Пример: записать значение в канал DO</b>
-  <p>Каналы цифровых выходов называются out/0 … out/15. Чтобы включить канал 10, отправьте в topic команды metric со значением true. Попробуйте то же в эмуляторе ниже: во вкладке «Устройство» выберите модуль DO и запишите out/10.</p>
-  <pre>Topic:  spBv1.0/box/DCMD/{nodeID}/{deviceID}
-Metric: out/10 = true</pre></div>
 <div class="bxw" id="bxW">
   <div class="bxt"><span>Мануал и 3D-макет работают вместе. Границу между ними можно двигать.</span><button type="button" id="bxFs" aria-expanded="false">Развернуть</button><button type="button" id="bxWin">В отдельном окне</button></div>
   <div class="bxg">
@@ -821,7 +816,7 @@ Metric: out/10 = true</pre></div>
     </div>
   </div>
   </div>
-  <p class="fxn">Эмулятор работает прямо в браузере, ни к какому серверу страница не подключается. На каждом модуле макета две лампы. Слева зелёная лампа связи с Node: не горит, если у модуля нет питания, мигает красным, пока модуль не вышел на связь, и горит зелёным, когда связь есть. Справа синяя лампа обмена по шине CAN: вспыхивает на 0,1 с сразу у всех модулей на каждый пакет по шине. В эмуляторе пакеты CAN не воспроизводятся, поэтому вспышка идёт при каждом обновлении данных модулей. У Node левая лампа горит зелёным, пока она работает. Модель можно вращать мышью или пальцем.</p>
+  <p class="fxn">На каждом модуле макета две лампы. Слева зелёная лампа связи с Node: не горит, если у модуля нет питания, мигает красным, пока модуль не вышел на связь, и горит зелёным, когда связь есть. Справа синяя лампа обмена по шине CAN: вспыхивает на 0,1 с сразу у всех модулей на каждый пакет по шине. В эмуляторе пакеты CAN не воспроизводятся, поэтому вспышка идёт при каждом обновлении данных модулей. У Node левая лампа горит зелёным, пока она работает.</p>
   <div class="need" data-r="e"><b>Другие протоколы:</b> OSDP и SEMI SECS/GEM HSMS подключаем по запросу. По запросу возможна и интеграция в MES. Оформим отдельным блоком.</div></div>
   <div data-r="m"><h2>Что это даёт заказчику</h2>
   <div class="g3">
