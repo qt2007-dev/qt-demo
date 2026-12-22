@@ -29,8 +29,13 @@ function set(v,keep){if(on===v)return;on=v;auto=!keep;if(keep){try{localStorage.
 window.QTA={get on(){return on},gate:function(){return on||now()<until},idle:function(){return now()>=until},wake:wake,sub:function(f){subs.push(f)},toggle:function(){set(!on,true)},
 /* software WebGL (no hardware acceleration): stop animation unless the person chose otherwise */
 software:function(gl){try{var e=gl.getExtension('WEBGL_debug_renderer_info'),r=e?String(gl.getParameter(e.UNMASKED_RENDERER_WEBGL)):'';if(/swiftshader|llvmpipe|softpipe|software|basic render/i.test(r)){if(saved!=='on')set(false,false);return true}}catch(x){}return false},
-paint:paint};
-document.addEventListener('DOMContentLoaded',function(){paint();[].forEach.call(document.querySelectorAll('[data-anim-btn]'),function(b){b.addEventListener('click',function(){QTA.toggle()})})});
+paint:paint,
+/* one window can be animated on its own while the page-wide switch is off */
+local:function(el){if(!el||el.__btn)return el;var b=document.createElement('button');b.type='button';b.className='anim1';el.__btn=b;
+function show(){b.textContent=el.__anim?'❚❚ Остановить':'▶ Запустить анимацию';b.setAttribute('aria-pressed',el.__anim?'true':'false');el.classList.toggle('anim-local',!!el.__anim)}
+b.addEventListener('click',function(e){e.stopPropagation();el.__anim=!el.__anim;show();wake(900)});
+subs.push(function(){el.__anim=false;show()});show();el.appendChild(b);return el}};
+document.addEventListener('DOMContentLoaded',function(){[].forEach.call(document.querySelectorAll('.scada'),function(w){var t=w.querySelector('.sc-top');if(!t)return;QTA.local(w);t.appendChild(w.__btn)});paint();[].forEach.call(document.querySelectorAll('[data-anim-btn]'),function(b){b.addEventListener('click',function(){QTA.toggle()})})});
 paint()})();</script>
 <style>
 /* Идея: тёмная «лаборатория» на фирменной подложке; видео в шапке главной, 3D-контроллер вращается рядом с заголовком */
@@ -391,6 +396,15 @@ html[data-eff=light] .btn.ghost{background:transparent;color:var(--text);border-
 .thbtn:hover{border-color:var(--gold)}
 .animb svg{width:16px;height:16px;fill:currentColor;display:block}.animb .al{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.animb .ic-play{display:none}.animb.off .ic-play{display:block}.animb.off .ic-pause{display:none}.animb.off{border-color:var(--gold)}
 html[data-anim=off] *,html[data-anim=off] *::before,html[data-anim=off] *::after{animation-play-state:paused!important}
+html[data-anim=off] .anim-local,html[data-anim=off] .anim-local *,html[data-anim=off] .anim-local *::before,html[data-anim=off] .anim-local *::after{animation-play-state:running!important}
+.anim1{display:none;font:700 14px/1 var(--display);color:#14100a;background:var(--gold);border:0;border-radius:999px;padding:11px 18px;cursor:pointer;white-space:nowrap;box-shadow:0 4px 18px rgba(0,0,0,.45);z-index:6}
+html[data-anim=off] .anim1{display:inline-block}
+.an3d>.anim1{position:absolute;left:50%;bottom:12px;transform:translateX(-50%)}
+.anald{position:relative}.anald>.anim1{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);font-size:16px;padding:14px 24px}
+.anald.anim-local>.anim1{top:auto;bottom:10px;transform:translateX(-50%);font-size:13px;padding:8px 14px}
+.scada.anim-local .anald>.anim1{display:none}
+.sc-top>.anim1{margin-left:8px;font-size:12px;padding:8px 12px;box-shadow:none}
+
 
 html[data-eff=light] :is(.hero,.fxv,.nrd,.oplv,#sbrView,.hav,.scada,.aldw,.hero3d){--ink:#07090c;--panel:#0f161d;--line:#1f2933;--text:#e9edf2;--mute:#9aa6b4;--gold:#f2bd3a;--blue:#2aa5e0;color:var(--text)}
 html[data-eff=light] .seg button{color:var(--text)}html[data-eff=light] .seg button.on{color:#0a0c10}
@@ -2462,8 +2476,9 @@ async function viewer(canvas,host,o){
   const P=new THREE.Matrix4(),Pi=new THREE.Matrix4(),R=new THREE.Matrix4(),T=new THREE.Matrix4();
   let vis=true,tPrev=0;new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)QTA.wake(600)}).observe(host);
   QTA.sub(()=>QTA.wake(600));
+  host.classList.add('an3d');QTA.local(host);
   (function tick(tn){
-    requestAnimationFrame(tick);if(!vis||document.hidden||!QTA.gate())return;if(QTA.idle()&&tn-tPrev<33)return;const dt=Math.min((tn-tPrev)/1000||0.016,0.1);tPrev=tn;
+    requestAnimationFrame(tick);if(!vis||document.hidden||!(QTA.gate()||host.__anim))return;if(QTA.idle()&&tn-tPrev<33)return;const dt=Math.min((tn-tPrev)/1000||0.016,0.1);tPrev=tn;
     const dk=V.exT-V.exK;if(Math.abs(dk)>0.0005){V.exK+=dk*0.07;place();}else V.exK=V.exT;
     const e=V.exK;
     V.insts.forEach((i,idx)=>{
@@ -2679,14 +2694,18 @@ function draw(){
   if(p.t==='A'||p.t==='B'){cx.strokeStyle='rgba(255,255,255,.35)';cx.lineWidth=1;cx.beginPath();cx.arc(p.x,p.y,r+1.6,0,6.2832);cx.stroke()}}
  cx.globalAlpha=1}
 function frame(t){
- requestAnimationFrame(frame);if(!vis||document.hidden||!QTA.gate())return;
- var dt=Math.min((t-last)/1000||0,.05);last=t;if(run&&QTA.on)tick(dt*speed);draw()}
+ requestAnimationFrame(frame);if(!vis||document.hidden)return;var sw=box.closest('.scada'),live=QTA.on||box.__anim||!!(sw&&sw.__anim);
+ if(!live&&!QTA.gate()&&drawn===cv.clientWidth&&ran)return;
+ var dt=Math.min((t-last)/1000||0,.05);last=t;
+ if(!ran&&!live){for(var q=0;q<230;q++)tick(.05)}ran=true;
+ if(run&&live)tick(dt*speed);draw();drawn=cv.clientWidth}
+var box=document.createElement('div'),ran=false,drawn=-1;box.className='anald';cv.parentNode.insertBefore(box,cv);box.appendChild(cv);QTA.local(box);
 reset();
 if(false){run=false;$(P+'Play').textContent='Пуск';$(P+'Play').classList.remove('on')}
 if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis&&fitW!==innerWidth){fitW=innerWidth;fitCap()}}).observe(cv);else vis=true;setInterval(function(){if(!vis&&cv.offsetParent!==null){var r=cv.getBoundingClientRect();vis=r.bottom>0&&r.top<innerHeight}},500);
 requestAnimationFrame(frame);
 $(P+'Play').onclick=function(e){run=!run;e.target.textContent=run?'Пауза':'Пуск';e.target.classList.toggle('on',run)};
-$(P+'Re').onclick=function(){reset()};function fitCap(){var c=$(P+'Cap');if(!c)return;var cur=c.textContent;c.style.minHeight='0';var m=0;PH.forEach(function(p){c.textContent=p.t;m=Math.max(m,c.offsetHeight)});c.textContent=cur;if(m>0)c.style.minHeight=m+'px'}
+$(P+'Re').onclick=function(){reset();ran=false;drawn=-1};function fitCap(){var c=$(P+'Cap');if(!c)return;var cur=c.textContent;c.style.minHeight='0';var m=0;PH.forEach(function(p){c.textContent=p.t;m=Math.max(m,c.offsetHeight)});c.textContent=cur;if(m>0)c.style.minHeight=m+'px'}
 var fcw=innerWidth;window.addEventListener('resize',function(){if(innerWidth!==fcw){fcw=innerWidth;fitCap()}});setTimeout(fitCap,300);
 window['aldGo_'+P]=function(){fitCap();reset();run=true;$(P+'Play').textContent='Пауза';$(P+'Play').classList.add('on')};
 [[P+'S1',1],[P+'S2',2],[P+'S4',4]].forEach(function(a){$(a[0]).onclick=function(){speed=a[1];[P+'S1',P+'S2',P+'S4'].forEach(function(i){$(i).classList.toggle('on',i===a[0])})}});
@@ -3060,10 +3079,10 @@ function AluViewer(host){
     v.normalize();cam.position.copy(ctl.target).addScaledVector(v,Math.min(ctl.maxDistance,Math.max(ctl.minDistance,d)));
   }
   function resize(){const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;R.setSize(w,h,false);aspect=w/h;cam.aspect=aspect;cam.updateProjectionMatrix();place(true);}
-  const ro=new ResizeObserver(resize);ro.observe(host);
+  const ro=new ResizeObserver(resize);ro.observe(host);host.classList.add('an3d');QTA.local(host);
   let tPrev=0;const io=new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)QTA.wake(600)});io.observe(host);QTA.sub(()=>QTA.wake(600));
   function tick(tn){
-    if(!alive)return;raf=requestAnimationFrame(tick);if(!vis||document.hidden||!QTA.gate())return;if(QTA.idle()&&tn-tPrev<33)return;tPrev=tn;
+    if(!alive)return;raf=requestAnimationFrame(tick);if(!vis||document.hidden||!(QTA.gate()||host.__anim))return;if(QTA.idle()&&tn-tPrev<33)return;tPrev=tn;
     const de=exT-ex;if(Math.abs(de)>0.0008){ex+=de*0.09;place(true);}else ex=exT;
     gh+=(ghT-gh)*0.12;
     for(const k in G){
@@ -3137,7 +3156,7 @@ function AluViewer(host){
     zoom(f){const v=cam.position.clone().sub(ctl.target),d=Math.min(ctl.maxDistance,Math.max(ctl.minDistance,v.length()*f));cam.position.copy(ctl.target).addScaledVector(v.normalize(),d);},
     reset(){ctl.target.copy(C0);place(false);ctl.update();},
     destroy(){
-      alive=false;cancelAnimationFrame(raf);ro.disconnect();io.disconnect();ctl.dispose();
+      alive=false;cancelAnimationFrame(raf);if(host.__btn){host.__btn.remove();host.__btn=null;host.__anim=false;}ro.disconnect();io.disconnect();ctl.dispose();
       sc.traverse(o=>{if(o.isMesh){o.geometry.dispose();}});screens.forEach(q=>{if(q.tex)q.tex.dispose();q.mat.dispose();});for(const k in G)G[k].mats.forEach(m=>m.dispose());
       if(sc.environment)sc.environment.dispose();pm.dispose();R.dispose();R.forceContextLoss();canvas.remove();
     }
