@@ -505,6 +505,24 @@ html[data-eff=light] .prz-cols td[data-m=p]{background:rgba(242,189,58,.16)}
 #legalDlg .lh{display:flex;justify-content:flex-end;padding:10px 12px 0}
 #legalDlg .lb{padding:0 24px 24px;overflow:auto;flex:1;min-height:0;text-align:left}
 #legalDlg p{margin:0 0 10px}#legalDlg h1{font-size:24px;line-height:1.2;margin:0 0 8px}#legalDlg h2{font-size:17px;margin:22px 0 6px}#legalDlg p,#legalDlg li{font-size:14.5px;line-height:1.6;text-align:left;hyphens:manual}
+.qn{position:fixed;right:16px;bottom:16px;z-index:50;width:min(330px,calc(100vw - 24px));background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.28);font-size:13.5px;line-height:1.4;text-align:left}
+.qn[hidden]{display:none}
+.qn-h{display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px}
+.qn-h button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:34px}
+.qn-t{flex:1;text-align:left;font-weight:700!important;padding:0}
+.qn-x{width:34px;border-radius:8px;opacity:.7;font-size:18px!important}
+.qn-x:hover{opacity:1}
+.qn-b{padding:0 14px 12px;max-height:45vh;overflow:auto}
+.qn-b a{display:flex;padding:5px 0;color:inherit;text-decoration:none}
+.qn-b a:hover span{text-decoration:underline}
+.qn-b a i{flex:0 0 18px;font-style:normal;color:var(--gold)}
+html[data-eff=light] .qn-b a i{color:#8a5a00}
+.qn-b a.done{color:var(--mute)}
+.qn-s{margin:8px 0 2px;color:var(--mute);font-size:12.5px}
+.qn-min .qn-b{display:none}
+.qn-min{width:auto;max-width:calc(100vw - 24px)}
+@media(max-width:600px){.qn{right:12px;bottom:12px}}
+@media print{.qn{display:none!important}}
 #ckBar{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:880px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--panel);box-shadow:0 8px 30px rgba(0,0,0,.35)}
 #ckBar[hidden]{display:none}
 #ckBar p{flex:1 1 360px;margin:0;font-size:13.5px;line-height:1.5;text-align:left;hyphens:manual}
@@ -788,7 +806,7 @@ html[data-eff=light] .alud .a3t button[aria-pressed=true]{color:#0a0c10}
   <div class="need"><b>Нужно от вас:</b> настоящие правила совместимости: сколько модулей каждого типа можно ставить, лимиты питания и шины, обязательные сочетания. Сейчас действует единственное ограничение: не более 16 модулей расширения. Правила лежат в одном месте кода, подставим ваши.</div>
 </div></section>
 <section style="padding-top:0"><div class="wrap">
-  <h2>Экран управления под ваш объект</h2><p class="sub" style="margin:0 0 14px">Управлять можно из готовой SCADA-системы. А можно заказать экран у нас: нарисуем его под вашу задачу, с вашими помещениями, оборудованием и названиями кнопок. Ниже пример, как это может выглядеть; показания на нём условные. Как такие же экраны выглядят в FUXA, Node-RED и других системах, показано на странице <a href="#ctrl/integr">«Интеграции и SCADA»</a>.</p>
+  <h2 id="c-screen">Экран управления под ваш объект</h2><p class="sub" style="margin:0 0 14px">Управлять можно из готовой SCADA-системы. А можно заказать экран у нас: нарисуем его под вашу задачу, с вашими помещениями, оборудованием и названиями кнопок. Ниже пример, как это может выглядеть; показания на нём условные. Как такие же экраны выглядят в FUXA, Node-RED и других системах, показано на странице <a href="#ctrl/integr">«Интеграции и SCADA»</a>.</p>
   <div id="scSlotM"><div class="scada"><div class="sc-top"><b>Пример дизайна экрана под заказчика</b><div class="seg" id="scTabs"><button data-t="l">Освещение</button><button data-t="h">Нагрев</button><button data-t="e">Энергия</button><button class="on" data-t="a">Установка ALD</button></div><span class="live">● демонстрация, значения симулируются</span></div><div class="sc-body" id="scBody" hidden></div><div id="scAld" style="padding:14px 20px 26px"><div class="aldw" style="border:0;padding:0;background:none">
     <canvas id="aldCv" aria-label="Анимация цикла атомно-слоевого осаждения в реакционной камере"></canvas>
     <div class="ald-st" id="aldSt"><div>1. Прекурсор A</div><div>2. Продувка</div><div>3. Прекурсор B</div><div>4. Продувка</div></div>
@@ -2889,7 +2907,7 @@ document.addEventListener('click',function(e){
 <p>Оператор может обновлять эту политику. Актуальная версия всегда размещена по этому адресу.</p>
 </template>
 <dialog id="legalDlg" aria-label="Согласие на обработку персональных данных"><div class="lh"><button type="button" class="btn ghost" id="legalX">Закрыть</button></div><div class="lb" id="legalBody"></div></dialog>
-<div id="ckBar" role="region" aria-label="Уведомление о cookie" hidden><p>Сайт сохраняет в браузере настройки интерфейса. С вашего согласия мы также подключаем счётчик «Яндекс Метрика»: он использует cookie и IP-адрес, которые считаются персональными данными. Подробнее в <a href="#consent" data-legal="consent">согласии</a> и <a href="#privacy" data-legal="privacy">политике обработки данных</a>.</p><div class="btns"><button type="button" class="btn" id="ckYes">Принять</button><button type="button" class="btn ghost" id="ckNo">Только необходимые</button></div></div>
+<div id="ckBar" role="region" aria-label="Уведомление о cookie" hidden><p>Сайт сохраняет в браузере настройки интерфейса и отметки о просмотренных разделах, эти данные никуда не отправляются. С вашего согласия мы также подключаем счётчик «Яндекс Метрика»: он использует cookie и IP-адрес, которые считаются персональными данными. Подробнее в <a href="#consent" data-legal="consent">согласии</a> и <a href="#privacy" data-legal="privacy">политике обработки данных</a>.</p><div class="btns"><button type="button" class="btn" id="ckYes">Принять</button><button type="button" class="btn ghost" id="ckNo">Только необходимые</button></div></div>
 <script>(function(){
 var KEY='qt_cookie_choice';
 // Analytics loaders run only after the visitor pressed "Принять". Add counter loaders here, e.g. Yandex Metrika.
@@ -2909,6 +2927,100 @@ document.getElementById('legalBody').addEventListener('click',function(e){var a=
 document.getElementById('legalX').addEventListener('click',function(){dlg.close?dlg.close():dlg.removeAttribute('open')});
 dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
 apply();
+})();</script>
+<script>(function(){
+/* What changed since the last visit, and a short route for first-time visitors.
+   Everything stays in this browser (localStorage), nothing is sent anywhere. */
+/* Add an entry only for changes a visitor would care about. d: publication time, r: route,
+   id: element to scroll to, who: 'e' engineer, 'm' manager, '' both. Newest first. */
+var CHANGES=[
+ {d:'2026-12-22T17:02:00+03:00',r:'ctrl',id:'c-screen',who:'',t:'Контроллер: пример экрана управления под заказчика'},
+ {d:'2026-12-22T16:36:00+03:00',r:'ctrl/modules',id:'mod-wiegand',who:'',t:'Модули: добавлен Wiegand для контроля доступа'},
+ {d:'2026-12-22T15:39:00+03:00',r:'ctrl/compare',id:'',who:'',t:'Сравнение с аналогами: уточнили таблицу'}
+];
+var PATHS={
+ e:[['ctrl/modules','Модули и конфигуратор'],['ctrl/protocol','Протокол и эмулятор'],['ctrl/integr','Интеграции и SCADA']],
+ m:[['ctrl','Что даёт контроллер'],['ctrl/compare','Сравнение с аналогами'],['req','Запрос']]
+};
+var KEY='qt_visits',demo=(/[?&]news=(back|first)/.exec(location.search)||[])[1],st=null;
+try{localStorage.setItem(KEY+'_t','1');localStorage.removeItem(KEY+'_t');st=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return}
+var now=Date.now();
+if(demo)st=demo==='back'?{first:0,ack:Date.parse('2026-12-21T00:00:00+03:00'),seen:{ctrl:1}}:null;
+var isNew=!st||!st.first&&!demo;
+if(!st||typeof st!=='object')st={first:now,ack:now,seen:{}};
+st.seen=st.seen||{};
+function save(){if(!demo)try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+save();
+
+var box=document.createElement('aside');
+box.className='qn';box.hidden=true;box.setAttribute('aria-label','Что посмотреть на сайте');
+box.innerHTML='<div class="qn-h"><button type="button" class="qn-t" aria-expanded="true"></button><button type="button" class="qn-x" aria-label="Закрыть">×</button></div><div class="qn-b"></div>';
+document.body.appendChild(box);
+var title=box.querySelector('.qn-t'),body=box.querySelector('.qn-b');
+var narrow=matchMedia('(max-width:600px)'),open=!narrow.matches,ready=false,shownNews=false,shut=false,pages=0;
+
+function cur(){var a=(location.hash||'#home').slice(1).split('/');var h=a[0]||'home';return h==='ctrl'&&a[1]?h+'/'+a[1]:h}
+function role(){return document.body.dataset.role==='m'?'m':'e'}
+function news(){var r=role();return CHANGES.filter(function(c){var d=Date.parse(c.d);return d>st.ack&&d<=Date.now()&&(!c.who||c.who===r)&&!(st.seen[c.r]>d)})}
+function unseen(){return PATHS[role()].filter(function(p){return !st.seen[p[0]]})}
+function set(v,cls){title.textContent=v;title.setAttribute('aria-expanded',String(open));box.classList.toggle('qn-min',!open);body.innerHTML=cls}
+function link(route,id,mark,text,done){return '<a href="#'+route+'" data-id="'+id+'"'+(done?' class="done"':'')+'><i>'+mark+'</i><span>'+text+'</span></a>'}
+
+function draw(){
+  var n=news(),left=unseen(),html='';
+  var hi=cur().split('/')[0];
+  if(!ready||shut){box.hidden=true;return}
+  if(n.length){
+    shownNews=true;
+    html=n.slice(0,3).map(function(c){return link(c.r,c.id,'•',c.t)}).join('');
+    var rest=left.filter(function(p){return !n.some(function(c){return c.r===p[0]})});
+    if(rest.length)html+='<div class="qn-s">Ещё не смотрели</div>'+rest.slice(0,3).map(function(p){return link(p[0],'','○',p[1])}).join('');
+    set('С вашего прошлого визита',html);
+  }else if(!st.closed&&left.length&&!shownNews&&(hi==='home'||hi==='ctrl')){
+    html=PATHS[role()].map(function(p){var d=!!st.seen[p[0]];return link(p[0],'',d?'✓':'○',p[1],d)}).join('');
+    set(left.length<PATHS[role()].length?'Осталось посмотреть: '+left.length:'С чего начать',html);
+  }else{box.hidden=true;return}
+  box.hidden=false;
+}
+
+/* appear only after the cookie choice, and for newcomers only once they started exploring */
+var t0=now,armed=false;
+function arm(){
+  if(ready)return;
+  var bar=document.getElementById('ckBar');if(bar&&!bar.hidden)return;
+  if(isNew&&!demo&&!(Date.now()-t0>8000&&(pages>1||scrollY>innerHeight)))return;
+  ready=true;draw();
+}
+setInterval(arm,1000);
+
+/* a page counts as viewed after five seconds on screen */
+var timer=null;
+function watch(){
+  clearTimeout(timer);var at=cur();
+  timer=setTimeout(function done(){
+    if(document.hidden){timer=setTimeout(done,2000);return}
+    st.seen[at]=Date.now();save();draw();
+  },5000);
+}
+addEventListener('hashchange',function(){pages+=1;if(narrow.matches)open=false;watch();draw();arm()});
+pages=1;watch();
+
+title.addEventListener('click',function(){open=!open;draw()});
+box.querySelector('.qn-x').addEventListener('click',function(){
+  if(news().length)st.ack=Date.now();
+  st.closed=1;shut=true;save();draw();
+});
+body.addEventListener('click',function(e){
+  var a=e.target.closest('a');if(!a)return;
+  e.preventDefault();
+  var want=a.getAttribute('href'),id=a.dataset.id;
+  if(narrow.matches)open=false;
+  if(id)window.__pend=id;
+  if(location.hash===want){if(window.__pend){var t=document.getElementById(window.__pend);window.__pend=null;if(t)t.scrollIntoView({behavior:'smooth'})}else scrollTo({top:0,behavior:'smooth'})}
+  else location.hash=want;
+  draw();
+});
+new MutationObserver(draw).observe(document.body,{attributes:true,attributeFilter:['data-role']});
 })();</script>
 <script type="module">
 import * as THREE from 'three';
