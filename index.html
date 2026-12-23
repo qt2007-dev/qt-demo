@@ -873,12 +873,12 @@ html[data-eff=light] .alud .a3t button[aria-pressed=true]{color:#0a0c10}
     <tr><th>DI</th><td>16 дискретных входов</td></tr><tr><th>DO</th><td>16 дискретных выходов</td></tr>
     <tr><th>RO</th><td>2 реле и 6 твердотельных реле</td></tr><tr><th>IO</th><td>8 универсальных каналов с ПИД-регулированием</td></tr>
     <tr><th>IF</th><td>3 × RS-485 (Modbus RTU, OSDP, DMX512), RS-232, CAN (ревизия 1: 2 × RS-485)</td></tr><tr><th>DALI</th><td>2 канала DALI-2</td></tr>
-    <tr><th>EM</th><td>Трёхфазный счётчик электроэнергии</td></tr><tr><th>STEP</th><td>2 шаговых двигателя</td></tr><tr><th>TC</th><td>2 входа Pt100 или термопары, 2 твердотельных реле (SSR), ПИД</td></tr>
+    <tr><th>EM</th><td>Трёхфазный счётчик электроэнергии</td></tr><tr><th>STEP</th><td>2 шаговых двигателя</td></tr><tr><th>TC</th><td>2 входа Pt100 или термопары, 2 твердотельных реле (SSR), ПИД. Под заказ</td></tr>
     <tr><th>Wiegand</th><td>Контроль доступа: 2 канала Wiegand, 2 реле, 2 входа кнопок</td></tr>
   </tbody></table></div>
-  <div class="card" id="mod-wiegand" style="margin-top:16px"><h3>Модуль Wiegand</h3><dl class="spec"><dt>Питание</dt><dd>24 В, ток до 200 мА</dd><dt>Считыватели</dt><dd>2 канала Wiegand</dd><dt>Реле</dt><dd>2 механических, NO/NC: 250 В AC (максимум 400 В), до 5 А</dd><dt>Кнопки</dt><dd>2 входа</dd><dt>Режимы</dt><dd>дверь на вход и выход, турникет, шлагбаум, шлюз, две двери на вход</dd><dt>Ключи</dt><dd>список разрешённых ключей хранится в модуле и меняется по MQTT</dd><dt>Изоляция</dt><dd>цифровая часть, 4000 В</dd><dt>Индикация</dt><dd>OLED-дисплей</dd><dt>Шина модулей</dt><dd>Ethernet 10BASE-T1S, CAN</dd></dl><p class="sub" style="margin:10px 0 0;max-width:none">Контроль доступа по OSDP можно построить и на модуле IF (RS-485, по запросу). В 3D-сборку модуль Wiegand пока не добавлен.</p><button class="btn ghost sm" type="button" style="margin-top:12px" onclick="openScheme('wiegand')">Схема подключения и паспорт</button></div>
+  <div class="card" id="mod-wiegand" style="margin-top:16px"><h3>Модуль Wiegand</h3><p class="sub" style="margin:0 0 10px">Поставляется под заказ.</p><dl class="spec"><dt>Питание</dt><dd>24 В, ток до 200 мА</dd><dt>Считыватели</dt><dd>2 канала Wiegand</dd><dt>Реле</dt><dd>2 механических, NO/NC: 250 В AC (максимум 400 В), до 5 А</dd><dt>Кнопки</dt><dd>2 входа</dd><dt>Режимы</dt><dd>дверь на вход и выход, турникет, шлагбаум, шлюз, две двери на вход</dd><dt>Ключи</dt><dd>список разрешённых ключей хранится в модуле и меняется по MQTT</dd><dt>Изоляция</dt><dd>цифровая часть, 4000 В</dd><dt>Индикация</dt><dd>OLED-дисплей</dd><dt>Шина модулей</dt><dd>Ethernet 10BASE-T1S, CAN</dd></dl><p class="sub" style="margin:10px 0 0;max-width:none">Контроль доступа по OSDP можно построить и на модуле IF (RS-485, по запросу).</p><button class="btn ghost sm" type="button" style="margin-top:12px" onclick="openScheme('wiegand')">Схема подключения и паспорт</button></div>
   <div class="dlrow"><a href="https://qtsolar.com/wp-content/uploads/2025/12/qt-box-technical-information.pdf" target="_blank" rel="noopener">Схема подключения и характеристики (PDF)</a></div>
-  <div class="need"><b>Нужно от вас:</b> правила совместимости модулей для конфигуратора (сколько модулей каждого типа, питание, ограничения шины) и что из линейки серийное, а что в разработке. Ещё нужна 3D-модель модуля Wiegand, чтобы добавить его в конфигуратор.</div>
+  <div class="need"><b>Нужно от вас:</b> правила совместимости модулей для конфигуратора (сколько модулей каждого типа, питание, ограничения шины) и что из линейки серийное, а что в разработке. Для Wiegand и TC в 3D пока стоят заглушки: нужны их настоящие 3D-модели.</div>
   </div></section></div><div class="csub" data-sub="protocol"><div class="pagehead"><div class="wrap"><div class="eyebrow">QT-BOX</div><h1>Протокол BOX</h1><p>Как Node описывает модули и публикует данные. Живой эмулятор с документацией на главной странице раздела.</p></div></div><section data-r="m" style="padding-top:0"><div class="wrap"><div class="card"><h3>Технические подробности для инженеров</h3><p>На этой странице таблицы и описание протокола. Переключитесь в режим «Я инженер», чтобы их увидеть.</p><div class="cta"><button class="btn" type="button" onclick="setRole('e')">Показать для инженера</button></div></div></div></section><section id="c-proto" style="padding-top:0"><div class="wrap">
   <div data-r="e"><h2>Протокол BOX</h2>
   <p class="sub">Node (модуль NODE) публикует данные модулей по Sparkplug B 3.0 поверх MQTT: каждый модуль виден как отдельный Device. Полезная нагрузка кодируется в protobuf. Node сообщает о появлении и состоянии Device, принимает команды и события, исполняет сценарии, расписание и cron.</p>
@@ -2208,16 +2208,18 @@ function bgKick(){if(!bgv.paused){['pointerdown','touchend','keydown','click'].f
 /* конфигуратор */
 (function(){
   var RULES={maxExt:16};
-  var M=[['di','DI','16 дискретных входов',{di:16}],['do','DO','16 дискретных выходов',{dout:16}],['ro','RO','2 реле и 6 твердотельных реле',{relay:2,ssr:6}],['io','IO','8 универсальных каналов с ПИД',{io:8}],['if','IF','3 × RS-485, RS-232, CAN',{rs:3}],['dali','DALI','2 шины DALI',{dali:2}],['em','EM','Трёхфазный счётчик электроэнергии',{em:1}],['step','STEP','2 шаговых двигателя',{step:2}],['tc','TC','2 канала терморегулирования',{tc:2}]];
+  var M=[['di','DI','16 дискретных входов',{di:16}],['do','DO','16 дискретных выходов',{dout:16}],['ro','RO','2 реле и 6 твердотельных реле',{relay:2,ssr:6}],['io','IO','8 универсальных каналов с ПИД',{io:8}],['if','IF','3 × RS-485, RS-232, CAN',{rs:3}],['dali','DALI','2 шины DALI',{dali:2}],['em','EM','Трёхфазный счётчик электроэнергии',{em:1}],['step','STEP','2 шаговых двигателя',{step:2}],['tc','TC','2 канала терморегулирования, под заказ',{tc:2}],['wiegand','Wiegand','2 канала считывателей Wiegand, под заказ',{wg:2}]];
   var C={};M.forEach(function(m){C[m[0]]=0});
-  var LB={di:'дискретных входов',dout:'дискретных выходов',relay:'реле',ssr:'твердотельных реле',io:'универсальных каналов с ПИД',rs:'линий RS-485',dali:'шин DALI',em:'трёхфазный счётчик',step:'шаговых двигателей',tc:'каналов терморегулирования'};
+  var LB={di:'дискретных входов',dout:'дискретных выходов',relay:'реле',ssr:'твердотельных реле',io:'универсальных каналов с ПИД',rs:'линий RS-485',dali:'шин DALI',em:'трёхфазный счётчик',step:'шаговых двигателей',tc:'каналов терморегулирования',wg:'каналов считывателей Wiegand'};
+  var PL={di:['дискретный вход','дискретных входа'],dout:['дискретный выход','дискретных выхода'],relay:['реле','реле'],ssr:['твердотельное реле','твердотельных реле'],io:['универсальный канал с ПИД','универсальных канала с ПИД'],rs:['линия RS-485','линии RS-485'],dali:['шина DALI','шины DALI'],em:['трёхфазный счётчик','трёхфазных счётчика'],step:['шаговый двигатель','шаговых двигателя'],tc:['канал терморегулирования','канала терморегулирования'],wg:['канал считывателей Wiegand','канала считывателей Wiegand']};
+  function plur(n,one,few,many){var a=n%10,b=n%100;return a===1&&b!==11?one:a>1&&a<5&&(b<12||b>14)?few:many}
   function total(){return M.reduce(function(s,m){return s+C[m[0]]},0)}
   function draw(){
     $('cfgRows').innerHTML=M.map(function(m){return '<div class="cr"><b>'+m[1]+'</b><div class="qty"><button type="button" data-k="'+m[0]+'" data-d="-1" aria-label="Убрать '+m[1]+'">−</button><span>'+C[m[0]]+'</span><button type="button" data-k="'+m[0]+'" data-d="1" aria-label="Добавить '+m[1]+'">+</button></div><small>'+m[2]+'</small></div>'}).join('');
     var list=['node'];M.forEach(function(m){for(var i=0;i<C[m[0]];i++)list.push(m[0])});window.cfgList=list;if(window.cfgSet)window.cfgSet(list);
     var n=total(),sum={};M.forEach(function(m){for(var k in m[3])sum[k]=(sum[k]||0)+m[3][k]*C[m[0]]});
-    var items=Object.keys(sum).filter(function(k){return sum[k]}).map(function(k){return '<li><b>'+sum[k]+'</b> '+LB[k]+'</li>'}).join('');
-    $('cfgSum').innerHTML='<div class="cfgsum"><b>NODE + '+n+' '+(n===1?'модуль':'модулей')+' расширения</b>, ширина на рейке около '+(50+25*n)+' мм'+(items?'<ul>'+items+'</ul>':'')+'</div>';
+    var items=Object.keys(sum).filter(function(k){return sum[k]}).map(function(k){return '<li><b>'+sum[k]+'</b> '+plur(sum[k],PL[k][0],PL[k][1],LB[k])+'</li>'}).join('');
+    $('cfgSum').innerHTML='<div class="cfgsum"><b>NODE + '+n+' '+plur(n,'модуль','модуля','модулей')+' расширения</b>, ширина на рейке около '+(50+25*n)+' мм'+(items?'<ul>'+items+'</ul>':'')+'</div>';
     $('cfgWarn').textContent=n>=RULES.maxExt?'Достигнут предел: '+RULES.maxExt+' модулей расширения.':'';
   }
   $('cfgRows').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=b.dataset.k,d=+b.dataset.d;if(d>0&&total()>=RULES.maxExt)return;if(d<0&&C[k]<=0)return;C[k]+=d;draw()});
@@ -2369,7 +2371,7 @@ const $=id=>document.getElementById(id);
 /* the logo on stickers and device screens follows the site language: ru/ holds the Russian wordmark, the folder root the English one */
 const LP=document.documentElement.lang==='en'?'':'ru/';
 const GL={main:'assets/models/main.glb',ext:'assets/models/ext.glb'};
-const STK={};['node','di','do','ro','io','if','dali','em','step','tc'].forEach(k=>{STK[k]='assets/stickers/'+LP+k+'.jpg';});
+const STK={};['node','di','do','ro','io','if','dali','em','step','tc','wiegand'].forEach(k=>{STK[k]='assets/stickers/'+LP+k+'.jpg';});
 const ASP={node:390/802};
 /* screen windows on the stickers in source pixels [x0,y0,x1,y1,W,H]; screenshots are laid exactly into them */
 const SRC={node:[130,420,1042,1642,1170,2406],di:[113,420,423,1713,537,2406],do:[116,420,426,1713,540,2406],em:[111,420,423,1713,537,2406],if:[116,420,426,1713,540,2406],io:[116,420,426,1713,537,2406],ro:[111,420,423,1713,537,2406],step:[116,420,426,1713,540,2406],dali:[115,420,427,1713,537,2406]};
@@ -2378,7 +2380,7 @@ const NSC={ok:'node-1-ok',warn:'node-2-warning',alarm1:'node-3-alarm-1of2',alarm
 const texCache={};
 function scrTex(url){if(!texCache[url]){const t=new THREE.TextureLoader().load(url);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;texCache[url]=t;}return texCache[url];}
 const FACE={main:{y:106.3,z1:50,cover:'NAUO16',piv:[0.0476,0.1030],shift:0},ext:{y:112.9,z1:25,cover:'NAUO15',piv:[0.0476,0.1096],shift:0.0066}};
-const ORDER=['node','di','do','ro','io','if','dali','em','step','tc'];
+const ORDER=['node','di','do','ro','io','if','dali','em','step','tc','wiegand'];
 const INFO={
  node:['NODE','Главный модуль: шлюз и контроллер верхнего уровня. Принимает данные модулей и публикует их в MQTT (Sparkplug B). Сценарии, события и расписание работают на самой Node.'],
  di:['DI','16 дискретных входов. Контроль состояния датчиков и контактов.'],
@@ -2389,7 +2391,8 @@ const INFO={
  dali:['DALI','Два канала DALI-2 для управления освещением, до 128 устройств на канал.'],
  em:['EM','Трёхфазный счётчик электроэнергии.'],
  step:['STEP','Управление двумя шаговыми двигателями.'],
- tc:['TC','Термоконтроллер: 2 входа Pt100 или термопары, 2 твердотельных реле, встроенный ПИД.']
+ tc:['TC','Термоконтроллер: 2 входа Pt100 или термопары, 2 твердотельных реле, встроенный ПИД. Поставляется под заказ.'],
+ wiegand:['Wiegand','Контроль доступа: 2 канала Wiegand для считывателей, 2 реле и 2 входа кнопок. Поставляется под заказ.']
 };
 const SPEC={
  node:[['Питание','24 В, ток до 2 А'],['Шина модулей','Ethernet 10BASE-T1S, CAN FD'],['Процессорный модуль','4× Cortex-A76 2,4 ГГц или 4× Cortex-A72 1,5 ГГц; Linux (два варианта)'],['Память','A76: ОЗУ 4–16 ГБ, ПЗУ 16–64 ГБ; A72: ОЗУ 2–8 ГБ, ПЗУ 8–32 ГБ'],['Связь','Wi-Fi 2,4 и 5 ГГц, Bluetooth 5.0, NFC, 2 × Ethernet 1 Гбит/⁠с'],['Порты','USB-A ×2, USB-C, HDMI, NanoSIM, microSD'],['Опции','LoRa, GNSS, GSM: в нескольких вариантах сборки'],['Интерфейс пользователя','ЖК-дисплей и джойстик, часы реального времени с резервным питанием'],['Температура','0…+55 °C']],
@@ -2401,7 +2404,8 @@ const SPEC={
  dali:[['Питание','24 В, ток до 1,2 А'],['Каналы','2 линии DALI-2, до 250 мА на линию'],['Устройства','до 128 на линию: 64 светильника и 64 датчика'],['Длина линии','до 300 м при сечении 1,5 мм²'],['Защита','от короткого замыкания'],['Изоляция цифровой части','3700 В'],['Температура','0…+55 °C, есть OLED-дисплей']],
  em:[['Напряжение','межфазное 5…400 В, фазное 5…580 В, 45…65 Гц'],['Ток','через измерительные трансформаторы, зависит от трансформатора'],['Разрешающая способность: энергия','активная и реактивная 0,1–0,2 %'],['Разрешающая способность: ток, напряжение, мощность','0,1–0,5 % и 0,2–0,5 %'],['Частота','разрешение 0,001 Гц'],['Каналы калибровки','2 (оптопары)'],['Изоляция цифровой части','5000 В'],['Температура','0…+55 °C, есть OLED-дисплей']],
  step:[['Каналы','2 канала управления двухфазными шаговыми двигателями'],['Обратная связь','2 энкодера ABZ, оптических или магнитных'],['Управление','векторное (FOC), контроль момента, скорости и положения'],['ШИМ','25–100 кГц'],['Максимальное потребление','16 А'],['Изоляция цифровой части','2500 В'],['Температура','0…+55 °C, есть OLED-дисплей']],
- tc:[['Выходы','2 твердотельных реле: 5–500 В, рабочий ток 0,18 А'],['Входы','2: Pt100 (−199,9…500 °C), термопары J, K, N, R, S, T, B'],['Регулятор','встроенный ПИД, программируемый диапазон измерения'],['Точность','±0,3 % диапазона + 1 цифра, выборка 0,5 с'],['Потребление','до 500 мА'],['Изоляция цифровой части','2500 В'],['Подключают','нагреватели, контакторы, лампы накаливания, двигатели']]
+ tc:[['Выходы','2 твердотельных реле: 5–500 В, рабочий ток 0,18 А'],['Входы','2: Pt100 (−199,9…500 °C), термопары J, K, N, R, S, T, B'],['Регулятор','встроенный ПИД, программируемый диапазон измерения'],['Точность','±0,3 % диапазона + 1 цифра, выборка 0,5 с'],['Потребление','до 500 мА'],['Изоляция цифровой части','2500 В'],['Подключают','нагреватели, контакторы, лампы накаливания, двигатели']],
+ wiegand:[['Питание','24 В, ток до 200 мА'],['Считыватели','2 канала Wiegand'],['Реле','2 механических, NO/NC: 250 В AC (максимум 400 В AC), ток до 5 А'],['Кнопки','2 входа для кнопок выхода или открытия'],['Режимы прохода','дверь на вход и выход, турникет, шлагбаум, шлюз, две входные двери'],['Изоляция цифровой части','4000 В'],['Шина','Ethernet 10BASE-T1S, CAN']]
 };
 const SCH={wiegand:'assets/schemes/wiegand.svg?v=20261223',node:'assets/schemes/node.svg?v=20261223',di:'assets/schemes/di.svg?v=20261223',do:'assets/schemes/do.svg?v=20261223',ro:'assets/schemes/ro.svg?v=20261223',io:'assets/schemes/io.svg?v=20261223',if:'assets/schemes/if.svg?v=20261223',dali:'assets/schemes/dali.svg?v=20261223',em:'assets/schemes/em.svg?v=20261223',step:'assets/schemes/step.svg?v=20261223',tc:'assets/schemes/tc.svg?v=20261223'};const PAS={node:'assets/schemes/node.webp',wiegand:'assets/schemes/wiegand.webp',di:'assets/schemes/di.webp',do:'assets/schemes/do.webp',ro:'assets/schemes/ro.webp',io:'assets/schemes/io.webp',if:'assets/schemes/if.webp',dali:'assets/schemes/dali.webp',em:'assets/schemes/em.webp',step:'assets/schemes/step.webp',tc:'assets/schemes/tc.webp'};
 const ORI=new THREE.Matrix4().makeBasis(new THREE.Vector3(0,1,0),new THREE.Vector3(0,0,1),new THREE.Vector3(1,0,0));
@@ -2934,6 +2938,7 @@ apply();
 /* Add an entry only for changes a visitor would care about. d: publication time, r: route,
    id: element to scroll to, who: 'e' engineer, 'm' manager, '' both. Newest first. */
 var CHANGES=[
+ {d:'2026-12-23T12:00:00+03:00',r:'ctrl/modules',id:'cfgSec',who:'e',t:'Модули: Wiegand появился в 3D и конфигураторе'},
  {d:'2026-12-22T17:02:00+03:00',r:'ctrl',id:'c-screen',who:'',t:'Контроллер: пример экрана управления под заказчика'},
  {d:'2026-12-22T16:36:00+03:00',r:'ctrl/modules',id:'mod-wiegand',who:'',t:'Модули: добавлен Wiegand для контроля доступа'},
  {d:'2026-12-22T15:39:00+03:00',r:'ctrl/compare',id:'',who:'',t:'Сравнение с аналогами: уточнили таблицу'}
