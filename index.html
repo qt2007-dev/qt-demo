@@ -714,7 +714,7 @@ html[data-eff=light] .alud .a3t button[aria-pressed=true]{color:#0a0c10}
   <!-- indicators confirmed by customer -->
 </div></section>
 <section style="padding-top:0"><div class="wrap">
-  <h2>С какими задачами к нам приходят</h2>
+  <h2 id="dev-tasks">С какими задачами к нам приходят</h2>
   <p class="sub">Десятки наших изделий выпускаются серийно и работают в России, Казахстане, Киргизии и странах Европы.</p>
   <div class="g3">
     <div class="card"><h3>Есть идея или ТЗ, но нет своего отдела разработки</h3><p>Берём задачу под ключ: от технического задания до изделия.</p></div>
@@ -735,7 +735,7 @@ html[data-eff=light] .alud .a3t button[aria-pressed=true]{color:#0a0c10}
   </div>
 </div></section>
 <section data-r="e" style="padding-top:0"><div class="wrap">
-  <h2>Что умеем</h2>
+  <h2 id="dev-skills">Что умеем</h2>
   <div class="g3">
     <div class="card"><h3>Обработка данных и ПО</h3><ul><li>ARM Cortex-M0…M7/M33…M85 и Cortex-A5x…A7x</li><li>AMD/Xilinx Artix…Virtex и Zynq 7000…Zynq UltraScale+/RFSoC</li><li>Память DDR4/DDR5, Flash, eMMC, microSD, SSD</li><li>FreeRTOS, ThreadX, Linux</li><li>Обновление ПО по воздуху, шифрование, ЭЦП, VPN</li><li>Защита от сбоев: целостность данных, сторожевой таймер</li></ul></div>
     <div class="card"><h3>Связь</h3><ul><li>Wi-Fi, Bluetooth/BLE, Mesh/802.15.4/ZigBee/Matter, LoRa</li><li>GSM, 2G/3G/4G/5G, LTE-M, NB-IoT</li><li>NFC и RFID, ГЛОНАСС/GPS/BeiDou/Galileo</li><li>Антенны и антенные решётки 100 МГц…15 ГГц</li><li>Ethernet, CAN, USB 2.0…USB4/Thunderbolt, RS-485</li></ul></div>
@@ -749,7 +749,7 @@ html[data-eff=light] .alud .a3t button[aria-pressed=true]{color:#0a0c10}
   <div class="need"><b>Нужно от вас:</b> фото или рендеры каждого изделия, актуальные кейсы за 2019–2026 годы и разрешение называть заказчиков. Сейчас заказчики описаны обезличенно.</div>
 </div></section>
 <section data-r="m" style="padding-top:0"><div class="wrap">
-  <h2>Модели сотрудничества</h2>
+  <h2 id="dev-models">Модели сотрудничества</h2>
   <div class="g4">
     <div class="card"><h3>Полное изготовление</h3><p>ТЗ, разработка, испытания, документация, поиск производителя, сопровождение серии, отладка партии.</p></div>
     <div class="card"><h3>Разработка без производства</h3><p>ТЗ, разработка, испытания и вся документация. Производите сами или через подрядчика.</p></div>
@@ -1668,7 +1668,7 @@ document.addEventListener('visibilitychange',run);
 
 <!-- руководитель -->
 <section class="prz-sec" data-r="m"><div class="wrap">
-  <h2>Что получает предприятие</h2>
+  <h2 id="prz-value">Что получает предприятие</h2>
   <p class="sub">Приборы работают и без ИИ, поэтому внедрение можно начинать с одного стенда.</p>
   <div class="g4"><div class="card prz-card"><h3>Меньше затрат на оснащение</h3><p>Одно устройство функционально заменяет 8–12 приборов, включая источники-измерители и коммутационную стойку. Новые функции поставляются обновлением ПО, без замены аппаратуры.</p></div><div class="card prz-card"><h3>Быстрее переналадка и подготовка испытаний</h3><p>Переход на новое изделие занимает минуты вместо перестановки приборов и кабелей. Программа и проект методики готовятся за часы вместо недель (утверждение по процедурам предприятия).</p></div><div class="card prz-card"><h3>Меньше ручного труда</h3><p>Инженер формулирует задачу словами, ИИ-агент «Дирижёр» строит план, проверяет его и готовит протокол. Один специалист управляет десятками стендов.</p></div><div class="card prz-card"><h3>Прозрачность и аудит</h3><p>Каждый результат воспроизводим: запрос, программа, версии ПО и калибровок, исходные данные и протокол хранятся с цифровой подписью и автоматически передаются в MES/ERP.</p></div><div class="card prz-card"><h3>Безопасность и метрология</h3><p>Данные и ИИ остаются внутри предприятия, опасные режимы блокируются аппаратно, приборы относятся к средствам измерений утверждённого типа.</p></div><div class="card prz-card"><h3>Защита вложений</h3><p>Платформа растёт вместе с задачами: новые приборы добавляются обновлением ПО или разрабатываются самим предприятием, а модули источников-измерителей переставляются между моделями <span class="nw">Призма-Х</span> и <span class="nw">Призма-М</span>.</p></div><div class="card prz-card"><h3>Простое внедрение</h3><p>Приборы работают и без ИИ, через ПО и API, поэтому внедрение можно начинать с одного стенда. Для моделей У и Л ИИ-агент встроен в прибор или работает на ПК пользователя, для П, Х и М на сервере заказчика или на сервере из отдельной поставки.</p></div><a class="card prz-card dir" href="#req" data-kind="prizma"><h3>Расширенное описание</h3><p>Технические и метрологические характеристики, типовые применения и бизнес-модель предоставляем по запросу.</p><span class="p">Запросить описание</span></a></div>
 </div></section>
@@ -1691,7 +1691,7 @@ document.addEventListener('visibilitychange',run);
   <div class="g4"><div class="card prz-card"><h3>Приёмка партии</h3><div class="prz-q">«Проверь партию №117 по ТУ 12.345, отчёт в MES к 18:00»</div><p>Агент выбирает приборы и режимы, инженер утверждает методику, протокол с вердиктами «годен/брак» уходит в MES.</p></div><div class="card prz-card"><h3>Разбор брака</h3><div class="prz-q">«Почему снизился выход годных на стенде 3 за смену?»</div><p>Агент сопоставляет протоколы, дрейф калибровок и температуру, предлагает перекалибровку и сам оформляет заявку на поверку или ТО.</p></div><div class="card prz-card"><h3>Новое изделие</h3><div class="prz-q">«Подготовь испытания нового усилителя по его ТУ»</div><p>Программа и проект методики готовы за часы, без смены стоек приборов.</p></div><div class="card prz-card"><h3>НИОКР</h3><div class="prz-q">«Охарактеризуй петлю регулирования DC-DC-модуля и предложи компенсацию»</div><p>План эксперимента, измерения и отчёт с рекомендациями.</p></div><div class="card prz-card"><h3>Входной контроль</h3><div class="prz-q">«Сравни партии транзисторов от двух поставщиков по разбросу параметров»</div><p>Агент измеряет выборку, сравнивает партии и даёт рекомендацию для закупки.</p></div><div class="card prz-card"><h3>Ресурсные испытания</h3><div class="prz-q">«Запусти 72-часовой прогон 20 источников питания; при выходе за допуск останови и сообщи»</div><p>Испытание идёт без присутствия персонала, отклонения фиксируются в журнале.</p></div><div class="card prz-card"><h3>Подготовка к аудиту</h3><div class="prz-q">«Собери протоколы по изделию за квартал для заказчика»</div><p>Агент формирует пакет с версиями методик, калибровок и цифровыми подписями.</p></div><div class="card prz-card"><h3>Обучение</h3><p>На учебной модели агент объясняет студенту, что видно на экране и как настроить прибор.</p></div></div>
 </div></section>
 <section class="prz-sec" data-r="m" style="padding-top:0"><div class="wrap">
-  <h2>Безопасность</h2>
+  <h2 id="prz-m-safe">Безопасность</h2>
   <div class="g4"><div class="card prz-card"><h3>Данные остаются у вас</h3><p>Данные, протоколы и ИИ на промышленных моделях остаются внутри предприятия. Подключение внешних облачных сервисов по умолчанию запрещено.</p></div><div class="card prz-card"><h3>ИИ не управляет оборудованием напрямую</h3><p>Опасные режимы блокируются аппаратно, и агент не может эти блокировки снять. Методики и критерии годности утверждает человек.</p></div><div class="card prz-card"><h3>Защита и журнал</h3><p>Доверенная загрузка ПО, шифрование и полный журнал действий.</p></div><div class="card prz-card"><h3>Для гособоронзаказа и КИИ</h3><p>Сертифицированная российская криптография.</p></div></div>
 </div></section>
 
@@ -1712,7 +1712,7 @@ document.addEventListener('visibilitychange',run);
 
 </div></section>
 <section class="prz-sec" data-r="e" style="padding-top:0"><div class="wrap">
-  <h2>Приборы, SMU и in-situ</h2>
+  <h2 id="prz-e-dev">Приборы, SMU и in-situ</h2>
   <div class="g2">
     <div class="card prz-card"><h3>Библиотека приборов (20+)</h3><div class="prz-lib"><span class="tag b">осциллограф и регистратор</span><span class="tag b">спектроанализатор</span><span class="tag b">генератор произвольной формы</span><span class="tag b">анализатор АЧХ/ФЧХ</span><span class="tag b">векторный анализатор цепей</span><span class="tag b">синхронный детектор</span><span class="tag b">фазометр</span><span class="tag b">ПИД</span><span class="tag b">цифровые фильтры</span><span class="tag b">логический и протокольный анализ</span><span class="tag b">измеритель коэффициента шума</span><span class="tag b">измеритель фазовых шумов</span><span class="tag b">LCR-метр</span><span class="tag b">рефлектометр</span><span class="tag b">стабилизация лазера</span><span class="tag b">нейросетевой фильтр в ПЛИС</span></div></div>
     <div class="card prz-card"><h3>SMU</h3><p>Четырёхквадрантные каналы (кроме У): развёртки ВАХ, ограничение тока и напряжения, Кельвин, импульсы. У <span class="nw">Призма-Х</span> модули трёх типов: прецизионные (до 0,1 фА, C-V), сильноточные (импульсы до 20 А) и 4-канальные. Те же модули ставятся в <span class="nw">Призма-М</span>. Выше ±42 В только с блокировкой.</p></div>
@@ -1735,7 +1735,7 @@ document.addEventListener('visibilitychange',run);
   </div>
 </div></section>
 <section class="prz-sec" data-r="e" style="padding-top:0"><div class="wrap">
-  <h2>Метрология и интеграция</h2>
+  <h2 id="prz-e-metro">Метрология и интеграция</h2>
   <div class="g2">
     <div class="card prz-card"><h3>Метрология</h3><p>Измерительный тракт относится к средствам измерений утверждённого типа. Метрологически значимое ПО идентифицируется по ГОСТ Р 8.654, калибровка учитывает маршруты коммутатора, перед сменой выполняется самопроверка по замкнутой петле (loopback).</p></div>
     <div class="card prz-card"><h3>Интеграция</h3><p>OPC UA, REST/MQTT в MES/ERP, SECS/GEM HSMS для полупроводниковых линий.</p></div>
@@ -1754,7 +1754,7 @@ document.addEventListener('visibilitychange',run);
   <p>Вместе с партнёрами в консорциуме подбираем, поставляем и запускаем технологическое и измерительное оборудование для полупроводниковых производств, включая сборку и корпусирование, а также поставляем материалы и комплектующие. Отдельно изготавливаем вакуумные узлы и установки под задачу заказчика, ремонтируем и восстанавливаем оборудование.</p>
   <div class="cta"><a class="btn" href="#micro-form" data-scroll="micro-form">Заполнить опросник</a></div></div></div>
 <section><div class="wrap">
-  <h2>Консорциум: поставка и запуск линий</h2>
+  <h2 id="micro-cons">Консорциум: поставка и запуск линий</h2>
   <p class="sub">КвинтТех и партнёры поставляют и внедряют технологическое оборудование для микроэлектроники и радиотехники. Объём контрактов консорциума: более 3 млрд ₽. Наше отличие: собственная инженерная школа. Кроме поставки оборудования и материалов мы разрабатываем технологические процессы, сопровождаем FAT и SAT и выводим производственную линию на стабильные параметры.</p>
   <div class="g2">
     <div class="card"><h3>Технологическое оборудование</h3><ul><li>Полупроводниковое оборудование разных классов: имплантеры, установки сборки и корпусирования</li><li>Эпитаксиальные системы: A3B5 (аналоги установок Aixtron), LP/RPCVD SiGe</li><li>Литографическое оборудование, в том числе китайские литографы с электронным пучком 100 кВ, возможна организация демопоказа</li><li>Новое и восстановленное оборудование с сохранением гарантии</li><li>Прямая работа с поставщиками из Европы, США, Японии, КНР и ЮВА, подбор технически обоснованных альтернатив</li></ul></div>
@@ -1779,7 +1779,7 @@ document.addEventListener('visibilitychange',run);
   <div class="cta" style="margin-top:16px"><a class="btn" href="#micro-form" data-scroll="micro-form">Запросить спецификации</a></div>
 </div></section>
 <section data-r="e" style="padding-top:0"><div class="wrap">
-  <h2>Примеры характеристик</h2>
+  <h2 id="micro-specs">Примеры характеристик</h2>
   <p class="sub">Значения из описаний производителей, это ориентиры для первичного подбора. Точные параметры фиксируются в технических требованиях и предложении.</p>
   <h3>Комплекс измерения, маркировки и упаковки</h3>
   <div class="tw"><table><thead><tr><th>Параметр</th><th>Значение</th></tr></thead><tbody>
@@ -1831,7 +1831,7 @@ document.addEventListener('visibilitychange',run);
     <div class="gap" style="margin-top:16px"><h3>Эмулятор установки ALD</h3><p>Анимация цикла осаждения уже показана на примере экрана SCADA. Собственный эмулятор установки добавим позже.</p></div>
 </div></section>
 <section style="padding-top:0"><div class="wrap">
-  <h2>Связь установки с заводской системой</h2>
+  <h2 id="micro-link">Связь установки с заводской системой</h2>
   <p class="sub">Для установок возможна поддержка SEMI SECS/GEM HSMS, чтобы заводская система могла запускать рецепты и получать данные процесса. По запросу возможна и интеграция в MES: выпуск, состояние и события оборудования попадают в систему управления производством. Состав обмена согласуем на предпроекте.</p>
 </div></section>
 <section style="padding-top:0"><div class="wrap">
@@ -2938,9 +2938,17 @@ var CHANGES=[
  {d:'2026-12-22T16:36:00+03:00',r:'ctrl/modules',id:'mod-wiegand',who:'',t:'Модули: добавлен Wiegand для контроля доступа'},
  {d:'2026-12-22T15:39:00+03:00',r:'ctrl/compare',id:'',who:'',t:'Сравнение с аналогами: уточнили таблицу'}
 ];
+/* Routes per section. An item with an id is a block of a long page, without it a page of its own. */
 var PATHS={
- e:[['ctrl/modules','Модули и конфигуратор'],['ctrl/protocol','Протокол и эмулятор'],['ctrl/integr','Интеграции и SCADA']],
- m:[['ctrl','Что даёт контроллер'],['ctrl/compare','Сравнение с аналогами'],['req','Запрос']]
+ home:{title:'Что вас интересует?',e:[['dev','','Разработка электроники'],['ctrl','','Контроллер QT-BoX'],['micro','','Микроэлектроника'],['prizma','','Приборы «Призма»']]},
+ ctrl:{e:[['ctrl/modules','','Модули и конфигуратор'],['ctrl/protocol','','Протокол и эмулятор'],['ctrl/integr','','Интеграции и SCADA']],
+       m:[['ctrl','','Что даёт контроллер'],['ctrl/compare','','Сравнение с аналогами'],['req','','Запрос']]},
+ dev:{e:[['dev','dev-skills','Что умеем'],['dev','dev-works','Примеры работ'],['dev','dev-form','Анкета на разработку']],
+      m:[['dev','dev-tasks','С какими задачами приходят'],['dev','dev-models','Модели сотрудничества'],['dev','dev-form','Анкета на разработку']]},
+ micro:{e:[['micro','micro-specs','Характеристики оборудования'],['micro','micro-ald','Установки ALD'],['micro','micro-link','Связь с заводской системой']],
+        m:[['micro','micro-cons','Консорциум'],['micro','micro-ald','Установки ALD'],['micro','micro-form','Опросник']]},
+ prizma:{e:[['prizma','prz-e-arch','Архитектура'],['prizma','prz-e-dev','Приборы и SMU'],['prizma','prz-e-metro','Метрология и интеграция']],
+         m:[['prizma','prz-value','Что получает предприятие'],['prizma','prz-m-line','Линейка и цены'],['prizma','prz-m-safe','Безопасность']]}
 };
 var KEY='qt_visits',demo=(/[?&]news=(back|first)/.exec(location.search)||[])[1],st=null;
 try{localStorage.setItem(KEY+'_t','1');localStorage.removeItem(KEY+'_t');st=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return}
@@ -2962,23 +2970,24 @@ var narrow=matchMedia('(max-width:600px)'),open=!narrow.matches,ready=false,show
 function cur(){var a=(location.hash||'#home').slice(1).split('/');var h=a[0]||'home';return h==='ctrl'&&a[1]?h+'/'+a[1]:h}
 function role(){return document.body.dataset.role==='m'?'m':'e'}
 function news(){var r=role();return CHANGES.filter(function(c){var d=Date.parse(c.d);return d>st.ack&&d<=Date.now()&&(!c.who||c.who===r)&&!(st.seen[c.r]>d)})}
-function unseen(){return PATHS[role()].filter(function(p){return !st.seen[p[0]]})}
+function path(){var P=PATHS[cur().split('/')[0]];return P?P[role()]||P.e:[]}
+function key(p){return p[1]?p[0]+'#'+p[1]:p[0]}
+function unseen(){return path().filter(function(p){return !st.seen[key(p)]})}
 function set(v,cls){title.textContent=v;title.setAttribute('aria-expanded',String(open));box.classList.toggle('qn-min',!open);body.innerHTML=cls}
 function link(route,id,mark,text,done){return '<a href="#'+route+'" data-id="'+id+'"'+(done?' class="done"':'')+'><i>'+mark+'</i><span>'+text+'</span></a>'}
 
 function draw(){
-  var n=news(),left=unseen(),html='';
-  var hi=cur().split('/')[0];
+  var n=news(),left=unseen(),all=path(),html='',home=cur()==='home';
   if(!ready||shut){box.hidden=true;return}
   if(n.length){
     shownNews=true;
     html=n.slice(0,3).map(function(c){return link(c.r,c.id,'•',c.t)}).join('');
-    var rest=left.filter(function(p){return !n.some(function(c){return c.r===p[0]})});
-    if(rest.length)html+='<div class="qn-s">Ещё не смотрели</div>'+rest.slice(0,3).map(function(p){return link(p[0],'','○',p[1])}).join('');
+    var rest=left.filter(function(p){return !n.some(function(c){return c.r===p[0]&&(!p[1]||c.id===p[1])})});
+    if(rest.length)html+='<div class="qn-s">Ещё не смотрели</div>'+rest.slice(0,3).map(function(p){return link(p[0],p[1],'○',p[2])}).join('');
     set('С вашего прошлого визита',html);
-  }else if(!st.closed&&left.length&&!shownNews&&(hi==='home'||hi==='ctrl')){
-    html=PATHS[role()].map(function(p){var d=!!st.seen[p[0]];return link(p[0],'',d?'✓':'○',p[1],d)}).join('');
-    set(left.length<PATHS[role()].length?'Осталось посмотреть: '+left.length:'С чего начать',html);
+  }else if(!st.closed&&left.length&&!shownNews){
+    html=all.map(function(p){var d=!!st.seen[key(p)];return link(p[0],p[1],d?'✓':'○',p[2],d)}).join('');
+    set(home?PATHS.home.title:left.length<all.length?'Осталось посмотреть: '+left.length:'С чего начать',html);
   }else{box.hidden=true;return}
   box.hidden=false;
 }
@@ -2992,6 +3001,19 @@ function arm(){
   ready=true;draw();
 }
 setInterval(arm,1000);
+
+/* a block of a long page counts as viewed after four seconds on screen */
+var held={};
+setInterval(function(){
+  if(document.hidden)return;
+  path().forEach(function(p){
+    var k=key(p),el=p[1]&&document.getElementById(p[1]);if(!el||st.seen[k])return;
+    var r=(el.closest('section')||el).getBoundingClientRect(),h=innerHeight;
+    var on=el.offsetParent!==null&&Math.min(r.bottom,h)-Math.max(r.top,0)>=Math.min(r.height,h)*0.5;
+    held[k]=on?(held[k]||0)+1:0;
+    if(held[k]>=4){st.seen[k]=Date.now();save();draw()}
+  });
+},1000);
 
 /* a page counts as viewed after five seconds on screen */
 var timer=null;
