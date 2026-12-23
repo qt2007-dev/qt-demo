@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 702" width="1100" height="702" font-family="Manrope,'Helvetica Neue',Arial,sans-serif">
 <rect width="1100" height="702" fill="#0a1118"/>
 <text x="40" y="46" fill="#e9edf2" font-size="24" font-weight="800">Схема подключения: модуль IF, внешние интерфейсы</text>
-<text x="40" y="72" fill="#9aa6b4" font-size="14">Две линии RS-485, один RS-232 и один CAN. Внешнее питание 24 В: разъём на стороне Б.</text>
+<text x="40" y="72" fill="#9aa6b4" font-size="14">Три линии RS-485 (на схеме показаны две), один RS-232 и один CAN. Внешнее питание 24 В: разъём на стороне Б.</text>
 <rect x="435" y="116" width="230" height="392" rx="12" fill="#0f161d" stroke="#3b5468" stroke-width="2"/>
 <text x="550.0" y="146" text-anchor="middle" fill="#f2bd3a" font-size="20" font-weight="800">IF</text>
 <rect x="536.0" y="158" width="28" height="50" rx="4" fill="#0a1118" stroke="#3b5468"/><path d="M542.0 170h16M542.0 180h12" stroke="#2aa5e0" stroke-width="2"/>
@@ -26,7 +26,7 @@
 <g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M108 294.0H140M108 302.0H140M115 294.0V309.0M124 294.0V309.0M133 294.0V309.0"/></g><circle cx="115" cy="309.0" r="2" fill="#f2bd3a" stroke="none"/><circle cx="124" cy="309.0" r="2" fill="#f2bd3a" stroke="none"/><circle cx="133" cy="309.0" r="2" fill="#f2bd3a" stroke="none"/>
 <text x="158" y="286.0" fill="#e9edf2" font-size="13" font-weight="700">Устройство CAN</text>
 <text x="158" y="303.0" fill="#9aa6b4" font-size="12" font-weight="400">CAN P и CAN N</text>
-<text x="158" y="320.0" fill="#9aa6b4" font-size="12" font-weight="400">до 1–5 Мбит/с</text>
+<text x="158" y="320.0" fill="#9aa6b4" font-size="12" font-weight="400">до 1 Мбит/с</text>
 <rect x="760" y="158.5" width="250" height="73" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/>
 <g fill="none" stroke="#e9edf2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="963" y="183.0" width="26" height="24" rx="3"/><rect x="968" y="187.0" width="16" height="7" rx="1"/></g><circle cx="970" cy="201.0" r="1.6" fill="#2aa5e0" stroke="none"/><circle cx="976" cy="201.0" r="1.6" fill="#2aa5e0" stroke="none"/><circle cx="982" cy="201.0" r="1.6" fill="#f2bd3a" stroke="none"/>
 <text x="776" y="182.0" fill="#e9edf2" font-size="13" font-weight="700">Счётчик, датчик RS-485</text>
@@ -84,7 +84,7 @@
 <text x="655" y="446" text-anchor="end" fill="#e9edf2" font-size="12" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace">+24 В</text>
 <text x="550.0" y="542" text-anchor="middle" fill="#9aa6b4" font-size="12">Связь с контроллером: по шине модулей. Питание 24 В: разъём стороны Б (PWR COM, +24 В)</text>
 <path d="M685 568H775" stroke="#f2bd3a" stroke-width="3"/><path d="M775 561L787 568L775 575Z" fill="#f2bd3a"/>
-<text x="801" y="562" fill="#f2bd3a" font-size="12" font-weight="700">Шина модулей</text><text x="801" y="578" fill="#9aa6b4" font-size="12">Ethernet 10BASE-T1S, CAN, питание</text>
+<text x="801" y="562" fill="#f2bd3a" font-size="12" font-weight="700">Шина модулей</text><text x="801" y="578" fill="#9aa6b4" font-size="12">Ethernet 10BASE-T1S, CAN FD, питание</text>
 <circle cx="40" cy="648" r="5" fill="#2aa5e0"/><text x="52" y="652" fill="#9aa6b4" font-size="12">сигнал</text><circle cx="116" cy="648" r="5" fill="#ff6b6b"/><text x="128" y="652" fill="#9aa6b4" font-size="12">+24 В</text><circle cx="190" cy="648" r="5" fill="#8fa0b2"/><text x="202" y="652" fill="#9aa6b4" font-size="12">общий провод, PWR COM</text>
 <text x="1060" y="652" text-anchor="end" fill="#9aa6b4" font-size="12">Все интерфейсы с гальванической развязкой 4000 В. У RS-485 терминатор 120 Ом включается программно.</text>
 <text x="40" y="684" fill="#9aa6b4" font-size="12">Контакты стороны Б внутри каждого разъёма идут в обратном порядке, как в паспорте модуля.</text></svg>

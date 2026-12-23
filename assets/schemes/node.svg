@@ -64,7 +64,7 @@
 <rect x="415" y="586.0" width="270" height="44" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/><text x="550.0" y="613.0" text-anchor="middle" fill="#e9edf2" font-size="13" font-weight="700">Блок питания 24 В</text>
 <text x="550.0" y="652.0" text-anchor="middle" fill="#9aa6b4" font-size="12">Контроллер питается от своего БП 24 В, ток потребления до 2 А. Модули расширения: отдельный БП.</text>
 <path d="M685 608.0H775" stroke="#f2bd3a" stroke-width="3"/><path d="M775 601.0L787 608.0L775 615.0Z" fill="#f2bd3a"/>
-<text x="801" y="602.0" fill="#f2bd3a" font-size="12" font-weight="700">Шина модулей</text><text x="801" y="618.0" fill="#9aa6b4" font-size="12">Ethernet 10BASE-T1S, CAN, питание</text><text x="801" y="634.0" fill="#9aa6b4" font-size="12">к следующему модулю</text>
+<text x="801" y="602.0" fill="#f2bd3a" font-size="12" font-weight="700">Шина модулей</text><text x="801" y="618.0" fill="#9aa6b4" font-size="12">Ethernet 10BASE-T1S, CAN FD, питание</text><text x="801" y="634.0" fill="#9aa6b4" font-size="12">к следующему модулю</text>
 <circle cx="40" cy="672.0" r="5" fill="#2aa5e0"/><text x="52" y="676.0" fill="#9aa6b4" font-size="12">сигнал</text><circle cx="116" cy="672.0" r="5" fill="#ff6b6b"/><text x="128" y="676.0" fill="#9aa6b4" font-size="12">+24 В</text><circle cx="190" cy="672.0" r="5" fill="#8fa0b2"/><text x="202" y="676.0" fill="#9aa6b4" font-size="12">общий провод, PWR COM</text>
 <text x="1060" y="676.0" text-anchor="end" fill="#9aa6b4" font-size="12">Варианты сборки: основной, +LoRa/GNSS, +GSM/GNSS, +LoRa+GSM/GNSS. Подробности: паспорт модуля.</text>
 </svg>

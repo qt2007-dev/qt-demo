@@ -72,7 +72,7 @@
 <rect x="415" y="487" width="270" height="44" rx="10" fill="#0f161d" stroke="#3b5468" stroke-width="1.5"/><text x="550.0" y="514" text-anchor="middle" fill="#e9edf2" font-size="13" font-weight="700">Блок питания 24 В</text>
 <text x="550.0" y="553" text-anchor="middle" fill="#9aa6b4" font-size="12">Общий провод для всех входов: PWR COM</text>
 <path d="M685 509H775" stroke="#f2bd3a" stroke-width="3"/><path d="M775 502L787 509L775 516Z" fill="#f2bd3a"/>
-<text x="801" y="503" fill="#f2bd3a" font-size="12" font-weight="700">Шина модулей</text><text x="801" y="519" fill="#9aa6b4" font-size="12">Ethernet 10BASE-T1S, CAN, питание</text><text x="801" y="535" fill="#9aa6b4" font-size="12">к следующему модулю</text>
+<text x="801" y="503" fill="#f2bd3a" font-size="12" font-weight="700">Шина модулей</text><text x="801" y="519" fill="#9aa6b4" font-size="12">Ethernet 10BASE-T1S, CAN FD, питание</text><text x="801" y="535" fill="#9aa6b4" font-size="12">к следующему модулю</text>
 <circle cx="40" cy="573" r="5" fill="#2aa5e0"/><text x="52" y="577" fill="#9aa6b4" font-size="12">сигнал</text><circle cx="116" cy="573" r="5" fill="#ff6b6b"/><text x="128" y="577" fill="#9aa6b4" font-size="12">+24 В</text><circle cx="190" cy="573" r="5" fill="#8fa0b2"/><text x="202" y="577" fill="#9aa6b4" font-size="12">общий провод, PWR COM</text>
 <text x="1060" y="577" text-anchor="end" fill="#9aa6b4" font-size="12">Схема-пример. Остальные каналы подключаются так же. Подробности: паспорт модуля.</text>
 <text x="40" y="609" fill="#9aa6b4" font-size="12">Контакты стороны Б внутри каждого разъёма идут в обратном порядке, как в паспорте модуля.</text></svg>
