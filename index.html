@@ -836,17 +836,17 @@ html[data-eff=light] .alud .a3t button[aria-pressed=true]{color:#0a0c10}
   </div></section><section id="c-docs" style="padding-top:0"><div class="wrap">
   <div data-r="e"><h2>Интерактивная документация с эмулятором</h2>
 <div class="bxw" id="bxW">
-  <div class="bxt"><span>Мануал и 3D-макет работают вместе. Границу между ними можно двигать.</span><button type="button" id="bxFs" aria-expanded="false">Развернуть</button><button type="button" id="bxWin">В отдельном окне</button></div>
+  <div class="bxt"><span>Мануал и 3D-модель работают вместе. Границу между ними можно двигать.</span><button type="button" id="bxFs" aria-expanded="false">Развернуть</button><button type="button" id="bxWin">В отдельном окне</button></div>
   <div class="bxg">
     <div class="bxl"><iframe id="bxFrame" title="BOX Web: интерактивная документация с эмулятором контроллера" loading="lazy"></iframe><div class="bxh" id="bxH" role="separator" aria-orientation="horizontal" tabindex="0" aria-label="Изменить высоту мануала"></div></div>
-    <div class="bxs" id="bxS" role="separator" aria-orientation="vertical" tabindex="0" aria-label="Изменить ширину: мануал и 3D-макет" aria-valuemin="35" aria-valuemax="80" aria-valuenow="61"></div>
+    <div class="bxs" id="bxS" role="separator" aria-orientation="vertical" tabindex="0" aria-label="Изменить ширину: мануал и 3D-модель" aria-valuemin="35" aria-valuemax="80" aria-valuenow="61"></div>
     <div class="bxr">
-      <div class="bx3" id="bx3Host"><canvas id="bx3Cv" aria-label="3D-макет контроллера: индикаторы модулей отвечают на состояние эмулятора"></canvas><div class="ld" id="bx3Ld">Загрузка 3D-модели…</div></div>
+      <div class="bx3" id="bx3Host"><canvas id="bx3Cv" aria-label="3D-модель контроллера: индикаторы модулей отвечают на состояние эмулятора"></canvas><div class="ld" id="bx3Ld">Загрузка 3D-модели…</div></div>
       <div class="bxd"><h4>Подключено к модулям</h4><div class="bus"></div><div class="bxdg" id="bxDev"></div></div>
     </div>
   </div>
   </div>
-  <p class="fxn">На каждом модуле макета две лампы. Слева зелёная лампа связи с Node: не горит, если у модуля нет питания, мигает красным, пока модуль не вышел на связь, и горит зелёным, когда связь есть. Справа синяя лампа обмена по шине CAN FD: вспыхивает на 0,1 с сразу у всех модулей на каждый пакет по шине. В эмуляторе пакеты CAN FD не воспроизводятся, поэтому вспышка идёт при каждом обновлении данных модулей. У Node левая лампа горит зелёным, пока она работает.</p>
+  <p class="fxn">На каждом модуле модели две лампы. Слева зелёная лампа связи с Node: не горит, если у модуля нет питания, мигает красным, пока модуль не вышел на связь, и горит зелёным, когда связь есть. Справа синяя лампа обмена по шине CAN FD: вспыхивает на 0,1 с сразу у всех модулей на каждый пакет по шине. В эмуляторе пакеты CAN FD не воспроизводятся, поэтому вспышка идёт при каждом обновлении данных модулей. У Node левая лампа горит зелёным, пока она работает.</p>
   </div>
   <div data-r="m"><h2>Что это даёт заказчику</h2>
   <div class="g3">
@@ -2543,7 +2543,7 @@ async function viewer(canvas,host,o){
   return V;
 }
 
-/* 3D-макет рядом с интерактивной документацией: лампы модулей и подключённые устройства по состоянию эмулятора */
+/* 3D-модель рядом с интерактивной документацией: лампы модулей и подключённые устройства по состоянию эмулятора */
 (function(){
 const host=$('bx3Host');if(!host)return;
 const KEYS=['node','em','ro','di','if','io','dali','if','dali','do'];
@@ -2790,7 +2790,7 @@ S.addEventListener('keydown',function(e){var v=+S.getAttribute('aria-valuenow')|
 function setH(px){px=Math.max(420,Math.min(1600,px));W.style.setProperty('--bxh',Math.round(px)+'px');fit()}
 drag(H,function(e){var r=FR.getBoundingClientRect();setH(e.clientY-r.top)});
 H.addEventListener('keydown',function(e){var h=FR.getBoundingClientRect().height,d={ArrowUp:-40,ArrowDown:40}[e.key];if(!d)return;e.preventDefault();setH(h+d)});
-if(pop){document.title='BOX Web: мануал и 3D-макет';N.style.display='none';document.body.appendChild(W);full(true);F.textContent='Закрыть окно';root.classList.add('bxpop')}
+if(pop){document.title='BOX Web: мануал и 3D-модель';N.style.display='none';document.body.appendChild(W);full(true);F.textContent='Закрыть окно';root.classList.add('bxpop')}
 })();
 </script>
 <script>window.__canPop=function(){return /^(https?|file):$/.test(location.protocol)&&location.origin!=='null'&&!/claude|anthropic/i.test(location.hostname)};</script>
