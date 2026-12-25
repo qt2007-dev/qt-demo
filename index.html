@@ -2977,13 +2977,28 @@ document.addEventListener('click',function(e){
 var KEY='qt_cookie_choice';
 // Analytics loaders run only after the visitor pressed "Принять". Add counter loaders here, e.g. Yandex Metrika.
 window.QT_COUNTERS=window.QT_COUNTERS||[];
+// Yandex Metrika runs on the production domain only, never on the demo or a local copy. Webvisor stays off: it would record what visitors type.
+var YM=42610384,YM_HOSTS=['qtsolar.com','www.qtsolar.com'];
+window.QT_COUNTERS.push(function(){
+  if(YM_HOSTS.indexOf(location.hostname)<0)return;
+  window.ym=window.ym||function(){(window.ym.a=window.ym.a||[]).push(arguments)};window.ym.l=+new Date();
+  var t=document.createElement('script');t.async=true;t.src='https://mc.yandex.ru/metrika/tag.js';document.head.appendChild(t);
+  window.ym(YM,'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,trackHash:true});
+});
+// Withdrawing consent: remove the counter's cookies and storage, then reload so that the loaded script stops.
+function dropCounter(){
+  try{Object.keys(localStorage).forEach(function(k){if(/^_ym/.test(k))localStorage.removeItem(k)})}catch(e){}
+  var h=location.hostname.replace(/^www\./,'');
+  document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(!/^_ym/.test(n))return;
+    ['','; domain='+h,'; domain=.'+h].forEach(function(d){document.cookie=n+'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/'+d})});
+}
 function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
 function set(v){try{localStorage.setItem(KEY,v)}catch(e){}}
 var bar=document.getElementById('ckBar');
 function runCounters(){if(runCounters.done)return;runCounters.done=true;window.QT_COUNTERS.forEach(function(f){try{f()}catch(e){}})}
 function apply(){var c=get();bar.hidden=!!c;if(c==='all')runCounters()}
 document.getElementById('ckYes').addEventListener('click',function(){set('all');apply()});
-document.getElementById('ckNo').addEventListener('click',function(){set('necessary');apply()});
+document.getElementById('ckNo').addEventListener('click',function(){set('necessary');apply();dropCounter();if(window.ym&&runCounters.done)location.reload()});
 document.getElementById('ckOpen').addEventListener('click',function(e){e.preventDefault();bar.hidden=false});
 var dlg=document.getElementById('legalDlg'),body=document.getElementById('legalBody');
 function openLegal(kind){var t=kind==='privacy'?'tplPrivacy':'tplConsent';body.innerHTML=document.getElementById(t).innerHTML;dlg.setAttribute('aria-label',kind==='privacy'?'Политика обработки персональных данных':'Согласие на обработку персональных данных');body.scrollTop=0;if(!dlg.open){if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}}
